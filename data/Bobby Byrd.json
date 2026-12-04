@@ -1,6 +1,6 @@
 {
   "source": "Bobby Byrd",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "4553",
@@ -11,6 +11,46 @@
         {
           "names": [
             "Sex Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13738",
+      "names": [
+        "I Got You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13744",
+      "names": [
+        "Licking Stick - Licking Stick"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
           ]
         }
       ],
@@ -35,17 +75,20 @@
     {
       "name": "James Brown",
       "targetId": "James Brown",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "4553"
+        "4553",
+        "13738",
+        "13744"
       ]
     },
     {
       "name": "John Jabo Starks",
       "targetId": "John Jabo Starks",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4553"
+        "4553",
+        "13744"
       ]
     },
     {
@@ -78,6 +121,79 @@
       "trackCount": 1,
       "tracks": [
         "4553"
+      ]
+    },
+    {
+      "name": "Nat Jones",
+      "targetId": "Nat Jones",
+      "trackCount": 1,
+      "tracks": [
+        "13738"
+      ]
+    },
+    {
+      "name": "Maceo Parker",
+      "targetId": "Maceo Parker",
+      "trackCount": 2,
+      "tracks": [
+        "13738",
+        "13744"
+      ]
+    },
+    {
+      "name": "Eldee Williams",
+      "targetId": "Eldee Williams",
+      "trackCount": 1,
+      "tracks": [
+        "13738"
+      ]
+    },
+    {
+      "name": "Bernard Odum",
+      "targetId": "Bernard Odum",
+      "trackCount": 1,
+      "tracks": [
+        "13738"
+      ]
+    },
+    {
+      "name": "Melvin Parker",
+      "targetId": "Melvin Parker",
+      "trackCount": 1,
+      "tracks": [
+        "13738"
+      ]
+    },
+    {
+      "name": "Pee Wee Ellis",
+      "targetId": "Pee Wee Ellis",
+      "trackCount": 1,
+      "tracks": [
+        "13744"
+      ]
+    },
+    {
+      "name": "St. Clair Pinckney",
+      "targetId": "St. Clair Pinckney",
+      "trackCount": 1,
+      "tracks": [
+        "13744"
+      ]
+    },
+    {
+      "name": "Jimmy Nolen",
+      "targetId": "Jimmy Nolen",
+      "trackCount": 1,
+      "tracks": [
+        "13744"
+      ]
+    },
+    {
+      "name": "Tim Drummond",
+      "targetId": "Tim Drummond",
+      "trackCount": 1,
+      "tracks": [
+        "13744"
       ]
     }
   ]

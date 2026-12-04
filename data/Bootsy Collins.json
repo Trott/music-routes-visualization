@@ -1,6 +1,6 @@
 {
   "source": "Bootsy Collins",
-  "trackCount": 8,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "34",
@@ -166,16 +166,57 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13735",
+      "names": [
+        "In Time"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Roots Revisited"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Maceo Parker"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13785",
+      "names": [
+        "Big Enough"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Bernie Worrell",
       "targetId": "Bernie Worrell",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "34",
-        "139"
+        "139",
+        "13785"
       ]
     },
     {
@@ -431,9 +472,11 @@
     {
       "name": "Maceo Parker",
       "targetId": "Maceo Parker",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13069"
+        "13069",
+        "13735",
+        "13785"
       ]
     },
     {
@@ -466,6 +509,30 @@
       "trackCount": 1,
       "tracks": [
         "13482"
+      ]
+    },
+    {
+      "name": "Keith Richards",
+      "targetId": "Keith Richards",
+      "trackCount": 1,
+      "tracks": [
+        "13785"
+      ]
+    },
+    {
+      "name": "Steve Jordan",
+      "targetId": "Steve Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "13785"
+      ]
+    },
+    {
+      "name": "Sarah Dash",
+      "targetId": "Sarah Dash",
+      "trackCount": 1,
+      "tracks": [
+        "13785"
       ]
     }
   ]

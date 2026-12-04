@@ -1,6 +1,6 @@
 {
   "source": "John Jabo Starks",
-  "trackCount": 1,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "4553",
@@ -11,6 +11,106 @@
         {
           "names": [
             "Sex Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13742",
+      "names": [
+        "Get It Together"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13744",
+      "names": [
+        "Licking Stick - Licking Stick"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13751",
+      "names": [
+        "Doing It to Death"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Fred Wesley & The JB's"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13752",
+      "names": [
+        "Papa Don't Take No Mess, Pt. 1"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13753",
+      "names": [
+        "Stoned to the Bone, Pt. 1"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
           ]
         }
       ],
@@ -35,17 +135,23 @@
     {
       "name": "James Brown",
       "targetId": "James Brown",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "4553"
+        "4553",
+        "13742",
+        "13744",
+        "13751",
+        "13752",
+        "13753"
       ]
     },
     {
       "name": "Bobby Byrd",
       "targetId": "Bobby Byrd",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4553"
+        "4553",
+        "13744"
       ]
     },
     {
@@ -75,9 +181,160 @@
     {
       "name": "Darryl Hassan Jamison",
       "targetId": "Darryl Hassan Jamison",
+      "trackCount": 2,
+      "tracks": [
+        "4553",
+        "13751"
+      ]
+    },
+    {
+      "name": "Waymon Reed",
+      "targetId": "Waymon Reed",
       "trackCount": 1,
       "tracks": [
-        "4553"
+        "13742"
+      ]
+    },
+    {
+      "name": "Joe Dupars",
+      "targetId": "Joe Dupars",
+      "trackCount": 1,
+      "tracks": [
+        "13742"
+      ]
+    },
+    {
+      "name": "Levi Rasbury",
+      "targetId": "Levi Rasbury",
+      "trackCount": 1,
+      "tracks": [
+        "13742"
+      ]
+    },
+    {
+      "name": "Pee Wee Ellis",
+      "targetId": "Pee Wee Ellis",
+      "trackCount": 2,
+      "tracks": [
+        "13742",
+        "13744"
+      ]
+    },
+    {
+      "name": "Maceo Parker",
+      "targetId": "Maceo Parker",
+      "trackCount": 5,
+      "tracks": [
+        "13742",
+        "13744",
+        "13751",
+        "13752",
+        "13753"
+      ]
+    },
+    {
+      "name": "Eldee Williams",
+      "targetId": "Eldee Williams",
+      "trackCount": 2,
+      "tracks": [
+        "13742",
+        "13751"
+      ]
+    },
+    {
+      "name": "St. Clair Pinckney",
+      "targetId": "St. Clair Pinckney",
+      "trackCount": 5,
+      "tracks": [
+        "13742",
+        "13744",
+        "13751",
+        "13752",
+        "13753"
+      ]
+    },
+    {
+      "name": "Jimmy Nolen",
+      "targetId": "Jimmy Nolen",
+      "trackCount": 5,
+      "tracks": [
+        "13742",
+        "13744",
+        "13751",
+        "13752",
+        "13753"
+      ]
+    },
+    {
+      "name": "Alphonso \"Country\" Kellum",
+      "targetId": "Alphonso \"Country\" Kellum",
+      "trackCount": 1,
+      "tracks": [
+        "13742"
+      ]
+    },
+    {
+      "name": "Bernard Odum",
+      "targetId": "Bernard Odum",
+      "trackCount": 1,
+      "tracks": [
+        "13742"
+      ]
+    },
+    {
+      "name": "Tim Drummond",
+      "targetId": "Tim Drummond",
+      "trackCount": 1,
+      "tracks": [
+        "13744"
+      ]
+    },
+    {
+      "name": "Fred Wesley",
+      "targetId": "Fred Wesley",
+      "trackCount": 3,
+      "tracks": [
+        "13751",
+        "13752",
+        "13753"
+      ]
+    },
+    {
+      "name": "Jerone \"Jasaan\" Sanford",
+      "targetId": "Jerone \"Jasaan\" Sanford",
+      "trackCount": 2,
+      "tracks": [
+        "13751",
+        "13753"
+      ]
+    },
+    {
+      "name": "Ike Oakley",
+      "targetId": "Ike Oakley",
+      "trackCount": 3,
+      "tracks": [
+        "13751",
+        "13752",
+        "13753"
+      ]
+    },
+    {
+      "name": "Hearlon \"Cheese\" Martin",
+      "targetId": "Hearlon \"Cheese\" Martin",
+      "trackCount": 3,
+      "tracks": [
+        "13751",
+        "13752",
+        "13753"
+      ]
+    },
+    {
+      "name": "Fred Thomas",
+      "targetId": "Fred Thomas",
+      "trackCount": 2,
+      "tracks": [
+        "13751",
+        "13753"
       ]
     }
   ]
