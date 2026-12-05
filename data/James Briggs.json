@@ -1,6 +1,6 @@
 {
   "source": "James Briggs",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "1061",
@@ -21,23 +21,45 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13834",
+      "names": [
+        "Pink Pants!"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hi-Five Soup!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Aquabats"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Chad Larson",
       "targetId": "Chad Larson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1061"
+        "1061",
+        "13834"
       ]
     },
     {
       "name": "Christian Jacobs",
       "targetId": "Christian Jacobs",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1061"
+        "1061",
+        "13834"
       ]
     },
     {
@@ -78,6 +100,30 @@
       "trackCount": 1,
       "tracks": [
         "1061"
+      ]
+    },
+    {
+      "name": "Matt Chapman",
+      "targetId": "Matt Chapman",
+      "trackCount": 1,
+      "tracks": [
+        "13834"
+      ]
+    },
+    {
+      "name": "Ian Fowles",
+      "targetId": "Ian Fowles",
+      "trackCount": 1,
+      "tracks": [
+        "13834"
+      ]
+    },
+    {
+      "name": "Ricky Falomir",
+      "targetId": "Ricky Falomir",
+      "trackCount": 1,
+      "tracks": [
+        "13834"
       ]
     }
   ]

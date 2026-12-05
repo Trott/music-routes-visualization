@@ -1,6 +1,6 @@
 {
   "source": "Robert Weston",
-  "trackCount": 10,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "7049",
@@ -201,13 +201,33 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13833",
+      "names": [
+        "Genuine Lulabelle"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Excellent Italian Greyhound"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Shellac"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Steve Albini",
       "targetId": "Steve Albini",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "7049",
         "7050",
@@ -218,13 +238,14 @@
         "7055",
         "7056",
         "7057",
-        "7058"
+        "7058",
+        "13833"
       ]
     },
     {
       "name": "Todd Trainer",
       "targetId": "Todd Trainer",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "7049",
         "7050",
@@ -235,7 +256,24 @@
         "7055",
         "7056",
         "7057",
-        "7058"
+        "7058",
+        "13833"
+      ]
+    },
+    {
+      "name": "Matt Chapman",
+      "targetId": "Matt Chapman",
+      "trackCount": 1,
+      "tracks": [
+        "13833"
+      ]
+    },
+    {
+      "name": "Ken Nordine",
+      "targetId": "Ken Nordine",
+      "trackCount": 1,
+      "tracks": [
+        "13833"
       ]
     }
   ]
