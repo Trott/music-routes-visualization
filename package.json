@@ -3,7 +3,10 @@
   "version": "0.0.0",
   "description": "Visualization for music-routes-data",
   "scripts": {
-    "test": "standard",
+    "test": "npm run lint && npm run format:check",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "build": "rm -rf data/* && node _tools/createDataFiles.js",
     "deploy": "npm update && npm run build && git add data package-lock.json && git commit -m 'Update data' && git push"
   },
@@ -14,9 +17,12 @@
     "url": "https://github.com/Trott/music-routes-visualization.git"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "graceful-fs": "^4.2.12",
     "minimist": "^1.2.8",
     "music-routes-data": "^6.0.10",
-    "standard": "^17.1.2"
+    "prettier": "^3.10.2"
   }
 }
