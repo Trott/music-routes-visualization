@@ -1,6 +1,6 @@
 {
   "source": "Chris Grady",
-  "trackCount": 19,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "548",
@@ -381,6 +381,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13860",
+      "names": [
+        "Talking At The Same Time"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad As Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13861",
+      "names": [
+        "Hell Broke Luce"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad As Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13862",
+      "names": [
+        "New Year's Eve"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad As Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -430,10 +490,13 @@
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 2,
+      "trackCount": 5,
       "tracks": [
         "4874",
-        "4875"
+        "4875",
+        "13860",
+        "13861",
+        "13862"
       ]
     },
     {
@@ -455,9 +518,11 @@
     {
       "name": "Marc Ribot",
       "targetId": "Marc Ribot",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "4875"
+        "4875",
+        "13860",
+        "13861"
       ]
     },
     {
@@ -515,9 +580,10 @@
     {
       "name": "Charlie Musselwhite",
       "targetId": "Charlie Musselwhite",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4875"
+        "4875",
+        "13861"
       ]
     },
     {
@@ -666,7 +732,7 @@
     {
       "name": "Gino Robair",
       "targetId": "Gino Robair",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "9367",
         "9368",
@@ -679,7 +745,8 @@
         "9375",
         "9376",
         "9377",
-        "9378"
+        "9378",
+        "13860"
       ]
     },
     {
@@ -763,6 +830,100 @@
       "tracks": [
         "9379",
         "9380"
+      ]
+    },
+    {
+      "name": "Patrick Warren",
+      "targetId": "Patrick Warren",
+      "trackCount": 2,
+      "tracks": [
+        "13860",
+        "13862"
+      ]
+    },
+    {
+      "name": "Ben Jaffe",
+      "targetId": "Ben Jaffe",
+      "trackCount": 3,
+      "tracks": [
+        "13860",
+        "13861",
+        "13862"
+      ]
+    },
+    {
+      "name": "David Hidalgo",
+      "targetId": "David Hidalgo",
+      "trackCount": 2,
+      "tracks": [
+        "13860",
+        "13862"
+      ]
+    },
+    {
+      "name": "James Whiton",
+      "targetId": "James Whiton",
+      "trackCount": 1,
+      "tracks": [
+        "13860"
+      ]
+    },
+    {
+      "name": "Clint Maedgen",
+      "targetId": "Clint Maedgen",
+      "trackCount": 3,
+      "tracks": [
+        "13860",
+        "13861",
+        "13862"
+      ]
+    },
+    {
+      "name": "Augie Meyers",
+      "targetId": "Augie Meyers",
+      "trackCount": 1,
+      "tracks": [
+        "13860"
+      ]
+    },
+    {
+      "name": "Will Bernard",
+      "targetId": "Will Bernard",
+      "trackCount": 1,
+      "tracks": [
+        "13861"
+      ]
+    },
+    {
+      "name": "Flea",
+      "targetId": "Flea",
+      "trackCount": 1,
+      "tracks": [
+        "13861"
+      ]
+    },
+    {
+      "name": "Casey Waits",
+      "targetId": "Casey Waits",
+      "trackCount": 1,
+      "tracks": [
+        "13861"
+      ]
+    },
+    {
+      "name": "Keith Richards",
+      "targetId": "Keith Richards",
+      "trackCount": 1,
+      "tracks": [
+        "13861"
+      ]
+    },
+    {
+      "name": "Zack Sumner",
+      "targetId": "Zack Sumner",
+      "trackCount": 1,
+      "tracks": [
+        "13862"
       ]
     }
   ]
