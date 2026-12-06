@@ -4,7 +4,8 @@
   "description": "Visualization for music-routes-data",
   "scripts": {
     "test": "standard",
-    "build": "rm -rf data/* && node _tools/createDataFiles.js"
+    "build": "rm -rf data/* && node _tools/createDataFiles.js",
+    "deploy": "npm update && npm run build && git add data package-lock.json && git commit -m 'Update data' && git push"
   },
   "author": "Rich Trott <rtrott@gmail.com> (https://github.com/Trott)",
   "license": "MIT",
