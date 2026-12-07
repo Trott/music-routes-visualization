@@ -1,6 +1,6 @@
 {
   "source": "Victoria Bergsman",
-  "trackCount": 11,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "10922",
@@ -221,7 +221,52 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13892",
+      "names": [
+        "Young Folks"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Writer's Block"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bjorn and John"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Peter Morén",
+      "targetId": "Peter Morén",
+      "trackCount": 1,
+      "tracks": [
+        "13892"
+      ]
+    },
+    {
+      "name": "Björn Yttling",
+      "targetId": "Björn Yttling",
+      "trackCount": 1,
+      "tracks": [
+        "13892"
+      ]
+    },
+    {
+      "name": "John Eriksson",
+      "targetId": "John Eriksson",
+      "trackCount": 1,
+      "tracks": [
+        "13892"
+      ]
+    }
+  ]
 }

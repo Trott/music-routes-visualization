@@ -1,6 +1,6 @@
 {
   "source": "Ethan Iverson",
-  "trackCount": 10,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "12755",
@@ -201,13 +201,38 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13864",
+      "names": [
+        "As This Moment Slips Away"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Bad Plus Joshua Redman"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Bad Plus"
+          ]
+        },
+        {
+          "names": [
+            "Joshua Redman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Reid Anderson",
       "targetId": "Reid Anderson",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "12755",
         "12756",
@@ -218,13 +243,14 @@
         "12761",
         "12762",
         "12763",
-        "12764"
+        "12764",
+        "13864"
       ]
     },
     {
       "name": "David King",
       "targetId": "David King",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "12755",
         "12756",
@@ -235,7 +261,16 @@
         "12761",
         "12762",
         "12763",
-        "12764"
+        "12764",
+        "13864"
+      ]
+    },
+    {
+      "name": "Joshua Redman",
+      "targetId": "Joshua Redman",
+      "trackCount": 1,
+      "tracks": [
+        "13864"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Jack Rose",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "9031",
@@ -21,7 +21,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13926",
+      "names": [
+        "Linden Ave Stomp"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Opium Musick"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Rose"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Glenn Jones",
+      "targetId": "Glenn Jones",
+      "trackCount": 1,
+      "tracks": [
+        "13926"
+      ]
+    }
+  ]
 }

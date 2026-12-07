@@ -1,0 +1,64 @@
+{
+  "source": "Glenn Jones",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "13926",
+      "names": [
+        "Linden Ave Stomp"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Opium Musick"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Rose"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13927",
+      "names": [
+        "The Orca Grande Cement Factory at Victorville"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Wanting"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Glenn Jones"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Jack Rose",
+      "targetId": "Jack Rose",
+      "trackCount": 1,
+      "tracks": [
+        "13926"
+      ]
+    },
+    {
+      "name": "Chris Corsano",
+      "targetId": "Chris Corsano",
+      "trackCount": 1,
+      "tracks": [
+        "13927"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "source": "Pete Candoli",
-  "trackCount": 5,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "9530",
@@ -98,6 +98,26 @@
         {
           "names": [
             "Henry Mancini"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13913",
+      "names": [
+        "Only the Lonely"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Frank Sinatra Sings for Only the Lonely"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Sinatra"
           ]
         }
       ]
@@ -215,13 +235,14 @@
     {
       "name": "Milt Bernhart",
       "targetId": "Milt Bernhart",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
-        "9534"
+        "9534",
+        "13913"
       ]
     },
     {
@@ -330,6 +351,30 @@
         "9532",
         "9533",
         "9534"
+      ]
+    },
+    {
+      "name": "Frank Sinatra",
+      "targetId": "Frank Sinatra",
+      "trackCount": 1,
+      "tracks": [
+        "13913"
+      ]
+    },
+    {
+      "name": "Arthur Gleghorn",
+      "targetId": "Arthur Gleghorn",
+      "trackCount": 1,
+      "tracks": [
+        "13913"
+      ]
+    },
+    {
+      "name": "Al Viola",
+      "targetId": "Al Viola",
+      "trackCount": 1,
+      "tracks": [
+        "13913"
       ]
     }
   ]

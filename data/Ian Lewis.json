@@ -1,6 +1,6 @@
 {
   "source": "Ian Lewis",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "8107",
@@ -31,6 +31,26 @@
         {
           "names": [
             "Bad Boys"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Inner Circle"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13929",
+      "names": [
+        "Love Is the Drug"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Reggae Thing"
           ]
         }
       ],
@@ -74,10 +94,11 @@
     {
       "name": "Roger Lewis (Inner Circle)",
       "targetId": "Roger Lewis (Inner Circle)",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "8107",
-        "8108"
+        "8108",
+        "13929"
       ]
     },
     {
@@ -87,6 +108,22 @@
       "tracks": [
         "8107",
         "8108"
+      ]
+    },
+    {
+      "name": "Jacob Miller",
+      "targetId": "Jacob Miller",
+      "trackCount": 1,
+      "tracks": [
+        "13929"
+      ]
+    },
+    {
+      "name": "Neal Schon",
+      "targetId": "Neal Schon",
+      "trackCount": 1,
+      "tracks": [
+        "13929"
       ]
     }
   ]

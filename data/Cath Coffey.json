@@ -1,6 +1,6 @@
 {
   "source": "Cath Coffey",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "3304",
@@ -21,6 +21,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13920",
+      "names": [
+        "Soul Food"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Quixotic"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Martina Topley-Bird"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -30,6 +50,22 @@
       "trackCount": 1,
       "tracks": [
         "3304"
+      ]
+    },
+    {
+      "name": "Martina Topley-Bird",
+      "targetId": "Martina Topley-Bird",
+      "trackCount": 1,
+      "tracks": [
+        "13920"
+      ]
+    },
+    {
+      "name": "Pete Lockett",
+      "targetId": "Pete Lockett",
+      "trackCount": 1,
+      "tracks": [
+        "13920"
       ]
     }
   ]

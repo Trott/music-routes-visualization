@@ -1,6 +1,6 @@
 {
   "source": "Eban Schletter",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "12940",
@@ -21,7 +21,44 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13868",
+      "names": [
+        "Ride Along Sparks Nevada"
+      ],
+      "releases": [
+        {
+          "names": [
+            "A Thrilling Adventure in Music"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eban Schletter"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Sara Watkins",
+      "targetId": "Sara Watkins",
+      "trackCount": 1,
+      "tracks": [
+        "13868"
+      ]
+    },
+    {
+      "name": "Sean Watkins",
+      "targetId": "Sean Watkins",
+      "trackCount": 1,
+      "tracks": [
+        "13868"
+      ]
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "source": "Dag \"Hell\" Hofer",
-  "trackCount": 10,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "8288",
@@ -201,13 +201,33 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13916",
+      "names": [
+        "Out of Control"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Metal Avenger"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Thor"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Hampus Klang",
       "targetId": "Hampus Klang",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "8288",
         "8289",
@@ -218,7 +238,8 @@
         "8294",
         "8295",
         "8296",
-        "8297"
+        "8297",
+        "13916"
       ]
     },
     {
@@ -270,6 +291,22 @@
         "8295",
         "8296",
         "8297"
+      ]
+    },
+    {
+      "name": "Jon Mikl Thor",
+      "targetId": "Jon Mikl Thor",
+      "trackCount": 1,
+      "tracks": [
+        "13916"
+      ]
+    },
+    {
+      "name": "Jussi Lehtisalo",
+      "targetId": "Jussi Lehtisalo",
+      "trackCount": 1,
+      "tracks": [
+        "13916"
       ]
     }
   ]

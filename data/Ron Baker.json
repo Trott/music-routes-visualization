@@ -1,6 +1,6 @@
 {
   "source": "Ron Baker",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "10944",
@@ -41,6 +41,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13869",
+      "names": [
+        "Then Came You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "New and Improved"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Spinners"
+          ]
+        },
+        {
+          "names": [
+            "Dionne Warwick"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -56,28 +81,31 @@
     {
       "name": "Larry Washington",
       "targetId": "Larry Washington",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "10944",
-        "10945"
+        "10945",
+        "13869"
       ]
     },
     {
       "name": "Thom Bell",
       "targetId": "Thom Bell",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "10944",
-        "10945"
+        "10945",
+        "13869"
       ]
     },
     {
       "name": "Earl Young",
       "targetId": "Earl Young",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "10944",
-        "10945"
+        "10945",
+        "13869"
       ]
     },
     {
@@ -123,6 +151,22 @@
       "tracks": [
         "10944",
         "10945"
+      ]
+    },
+    {
+      "name": "Dionne Warwick",
+      "targetId": "Dionne Warwick",
+      "trackCount": 1,
+      "tracks": [
+        "13869"
+      ]
+    },
+    {
+      "name": "Bobby Eli",
+      "targetId": "Bobby Eli",
+      "trackCount": 1,
+      "tracks": [
+        "13869"
       ]
     }
   ]

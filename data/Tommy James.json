@@ -1,6 +1,6 @@
 {
   "source": "Tommy James",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "12426",
@@ -21,6 +21,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13898",
+      "names": [
+        "Draggin' the Line II"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Alive"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tommy James"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -38,6 +58,22 @@
       "trackCount": 1,
       "tracks": [
         "12426"
+      ]
+    },
+    {
+      "name": "T.O.N.E-z",
+      "targetId": "T.O.N.E-z",
+      "trackCount": 1,
+      "tracks": [
+        "13898"
+      ]
+    },
+    {
+      "name": "Steve Van Zandt",
+      "targetId": "Steve Van Zandt",
+      "trackCount": 1,
+      "tracks": [
+        "13898"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Dizzy Gillespie",
-  "trackCount": 17,
+  "trackCount": 18,
   "tracks": [
     {
       "_id": "1642",
@@ -406,6 +406,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13886",
+      "names": [
+        "Come On with the \"Come On\""
+      ],
+      "releases": [
+        {
+          "names": [
+            "1940"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cab Calloway and His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -704,6 +724,22 @@
         "9252",
         "9253",
         "9254"
+      ]
+    },
+    {
+      "name": "Cab Calloway",
+      "targetId": "Cab Calloway",
+      "trackCount": 1,
+      "tracks": [
+        "13886"
+      ]
+    },
+    {
+      "name": "Chu Berry",
+      "targetId": "Chu Berry",
+      "trackCount": 1,
+      "tracks": [
+        "13886"
       ]
     }
   ]

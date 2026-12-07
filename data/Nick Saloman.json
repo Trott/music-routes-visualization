@@ -1,6 +1,6 @@
 {
   "source": "Nick Saloman",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "10294",
@@ -26,7 +26,44 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13885",
+      "names": [
+        "He'd Be a Diamond"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live at the Great American Music Hall"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Bevis Frond"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Adrian Shaw",
+      "targetId": "Adrian Shaw",
+      "trackCount": 1,
+      "tracks": [
+        "13885"
+      ]
+    },
+    {
+      "name": "Andy Ward",
+      "targetId": "Andy Ward",
+      "trackCount": 1,
+      "tracks": [
+        "13885"
+      ]
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "source": "Scott Reeder",
-  "trackCount": 11,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "3756",
@@ -221,6 +221,41 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13865",
+      "names": [
+        "From Can to Can't"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sound City - Real to Reel"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Corey Taylor"
+          ]
+        },
+        {
+          "names": [
+            "Dave Grohl"
+          ]
+        },
+        {
+          "names": [
+            "Rick Nielsen"
+          ]
+        },
+        {
+          "names": [
+            "Scott Reeder"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -276,6 +311,30 @@
         "3764",
         "3765",
         "3766"
+      ]
+    },
+    {
+      "name": "Corey Taylor",
+      "targetId": "Corey Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "13865"
+      ]
+    },
+    {
+      "name": "Dave Grohl",
+      "targetId": "Dave Grohl",
+      "trackCount": 1,
+      "tracks": [
+        "13865"
+      ]
+    },
+    {
+      "name": "Rick Nielsen",
+      "targetId": "Rick Nielsen",
+      "trackCount": 1,
+      "tracks": [
+        "13865"
       ]
     }
   ]

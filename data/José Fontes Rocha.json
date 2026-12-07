@@ -1,6 +1,6 @@
 {
   "source": "José Fontes Rocha",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "7503",
@@ -18,6 +18,31 @@
         {
           "names": [
             "Cristina Branco"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13882",
+      "names": [
+        "Povo que lavas no rio"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Encontro"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Amália Rodrigues"
+          ]
+        },
+        {
+          "names": [
+            "Don Byas"
           ]
         }
       ]
@@ -43,9 +68,26 @@
     {
       "name": "Joel Pina",
       "targetId": "Joel Pina",
+      "trackCount": 2,
+      "tracks": [
+        "7503",
+        "13882"
+      ]
+    },
+    {
+      "name": "Amália Rodrigues",
+      "targetId": "Amália Rodrigues",
       "trackCount": 1,
       "tracks": [
-        "7503"
+        "13882"
+      ]
+    },
+    {
+      "name": "Don Byas",
+      "targetId": "Don Byas",
+      "trackCount": 1,
+      "tracks": [
+        "13882"
       ]
     }
   ]

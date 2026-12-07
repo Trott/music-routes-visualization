@@ -1,6 +1,6 @@
 {
   "source": "David Gray",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "10282",
@@ -26,7 +26,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13873",
+      "names": [
+        "Full Steam"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Draw the Line"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "David Gray"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Annie Lennox",
+      "targetId": "Annie Lennox",
+      "trackCount": 1,
+      "tracks": [
+        "13873"
+      ]
+    }
+  ]
 }

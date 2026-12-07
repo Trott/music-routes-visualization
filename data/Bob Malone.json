@@ -1,0 +1,44 @@
+{
+  "source": "Bob Malone",
+  "trackCount": 1,
+  "tracks": [
+    {
+      "_id": "13874",
+      "names": [
+        "Who'll Stop the Rain"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wrote a Song for Everyone"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "John Fogerty"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "John Fogerty",
+      "targetId": "John Fogerty",
+      "trackCount": 1,
+      "tracks": [
+        "13874"
+      ]
+    },
+    {
+      "name": "Bob Seger",
+      "targetId": "Bob Seger",
+      "trackCount": 1,
+      "tracks": [
+        "13874"
+      ]
+    }
+  ]
+}

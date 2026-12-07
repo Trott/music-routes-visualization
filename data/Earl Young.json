@@ -1,7 +1,27 @@
 {
   "source": "Earl Young",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
+    {
+      "_id": "10806",
+      "names": [
+        "When Will I See You Again"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The 70's - 1974 - CD 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Three Degrees"
+          ]
+        }
+      ]
+    },
     {
       "_id": "10944",
       "names": [
@@ -41,9 +61,58 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13869",
+      "names": [
+        "Then Came You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "New and Improved"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Spinners"
+          ]
+        },
+        {
+          "names": [
+            "Dionne Warwick"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
+    {
+      "name": "Sheila Ferguson",
+      "targetId": "Sheila Ferguson",
+      "trackCount": 1,
+      "tracks": [
+        "10806"
+      ]
+    },
+    {
+      "name": "Valerie Holiday",
+      "targetId": "Valerie Holiday",
+      "trackCount": 1,
+      "tracks": [
+        "10806"
+      ]
+    },
+    {
+      "name": "Fayette Pinkney",
+      "targetId": "Fayette Pinkney",
+      "trackCount": 1,
+      "tracks": [
+        "10806"
+      ]
+    },
     {
       "name": "Vince Montana",
       "targetId": "Vince Montana",
@@ -56,28 +125,31 @@
     {
       "name": "Larry Washington",
       "targetId": "Larry Washington",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "10944",
-        "10945"
+        "10945",
+        "13869"
       ]
     },
     {
       "name": "Thom Bell",
       "targetId": "Thom Bell",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "10944",
-        "10945"
+        "10945",
+        "13869"
       ]
     },
     {
       "name": "Ron Baker",
       "targetId": "Ron Baker",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "10944",
-        "10945"
+        "10945",
+        "13869"
       ]
     },
     {
@@ -123,6 +195,22 @@
       "tracks": [
         "10944",
         "10945"
+      ]
+    },
+    {
+      "name": "Dionne Warwick",
+      "targetId": "Dionne Warwick",
+      "trackCount": 1,
+      "tracks": [
+        "13869"
+      ]
+    },
+    {
+      "name": "Bobby Eli",
+      "targetId": "Bobby Eli",
+      "trackCount": 1,
+      "tracks": [
+        "13869"
       ]
     }
   ]

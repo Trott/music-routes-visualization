@@ -1,6 +1,6 @@
 {
   "source": "Oscar Brown, Jr.",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "10321",
@@ -21,7 +21,65 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13906",
+      "names": [
+        "Laia Ladaia"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Finding a New Friend"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Oscar Brown, Jr."
+          ]
+        },
+        {
+          "names": [
+            "Luiz Henrique"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Luiz Henrique",
+      "targetId": "Luiz Henrique",
+      "trackCount": 1,
+      "tracks": [
+        "13906"
+      ]
+    },
+    {
+      "name": "Dom Um Romão",
+      "targetId": "Dom Um Romão",
+      "trackCount": 1,
+      "tracks": [
+        "13906"
+      ]
+    },
+    {
+      "name": "Don Payne",
+      "targetId": "Don Payne",
+      "trackCount": 1,
+      "tracks": [
+        "13906"
+      ]
+    },
+    {
+      "name": "Sivuca",
+      "targetId": "Sivuca",
+      "trackCount": 1,
+      "tracks": [
+        "13906"
+      ]
+    }
+  ]
 }

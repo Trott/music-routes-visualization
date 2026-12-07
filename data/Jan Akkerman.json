@@ -1,6 +1,6 @@
 {
   "source": "Jan Akkerman",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13103",
@@ -26,6 +26,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13902",
+      "names": [
+        "Silmarillion"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Meditation"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Scott"
+          ]
+        },
+        {
+          "names": [
+            "Jan Akkerman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -43,6 +68,38 @@
       "trackCount": 1,
       "tracks": [
         "13103"
+      ]
+    },
+    {
+      "name": "Tony Scott",
+      "targetId": "Tony Scott",
+      "trackCount": 1,
+      "tracks": [
+        "13902"
+      ]
+    },
+    {
+      "name": "Cees Schrama",
+      "targetId": "Cees Schrama",
+      "trackCount": 1,
+      "tracks": [
+        "13902"
+      ]
+    },
+    {
+      "name": "Wim Essed",
+      "targetId": "Wim Essed",
+      "trackCount": 1,
+      "tracks": [
+        "13902"
+      ]
+    },
+    {
+      "name": "Bruno Castellucci",
+      "targetId": "Bruno Castellucci",
+      "trackCount": 1,
+      "tracks": [
+        "13902"
       ]
     }
   ]

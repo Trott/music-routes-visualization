@@ -1,6 +1,6 @@
 {
   "source": "Lee \"Scratch\" Perry",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "10304",
@@ -41,7 +41,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13871",
+      "names": [
+        "Books of Moses"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Revelation"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lee \"Scratch\" Perry"
+          ]
+        }
+      ]
     }
   ],
-  "targets": []
+  "targets": [
+    {
+      "name": "Keith Richards",
+      "targetId": "Keith Richards",
+      "trackCount": 1,
+      "tracks": [
+        "13871"
+      ]
+    }
+  ]
 }

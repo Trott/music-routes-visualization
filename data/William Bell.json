@@ -1,6 +1,6 @@
 {
   "source": "William Bell",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "10291",
@@ -41,6 +41,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13894",
+      "names": [
+        "Poison in the Well"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This Is Where I Live"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "William Bell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -51,6 +71,22 @@
       "tracks": [
         "10291",
         "10292"
+      ]
+    },
+    {
+      "name": "John Leventhal",
+      "targetId": "John Leventhal",
+      "trackCount": 1,
+      "tracks": [
+        "13894"
+      ]
+    },
+    {
+      "name": "Shawn Pelton",
+      "targetId": "Shawn Pelton",
+      "trackCount": 1,
+      "tracks": [
+        "13894"
       ]
     }
   ]

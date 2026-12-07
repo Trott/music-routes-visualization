@@ -1,6 +1,6 @@
 {
   "source": "Bill Keliher",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13345",
@@ -21,31 +21,54 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13875",
+      "names": [
+        "Colony of Birchmen"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blood Mountain"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mastodon"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Brann Dailor",
       "targetId": "Brann Dailor",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13345"
+        "13345",
+        "13875"
       ]
     },
     {
       "name": "Brent Hinds",
       "targetId": "Brent Hinds",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13345"
+        "13345",
+        "13875"
       ]
     },
     {
       "name": "Troy Sanders",
       "targetId": "Troy Sanders",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13345"
+        "13345",
+        "13875"
       ]
     },
     {
@@ -54,6 +77,14 @@
       "trackCount": 1,
       "tracks": [
         "13345"
+      ]
+    },
+    {
+      "name": "Josh Homme",
+      "targetId": "Josh Homme",
+      "trackCount": 1,
+      "tracks": [
+        "13875"
       ]
     }
   ]
