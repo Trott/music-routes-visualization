@@ -1,6 +1,6 @@
 {
   "source": "Taylor York",
-  "trackCount": 3,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "9418",
@@ -61,6 +61,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13957",
+      "names": [
+        "Roses/Lotus/Violet/Iris"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Petals for Armor"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hayley Williams"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -105,11 +125,20 @@
     {
       "name": "Hayley Williams",
       "targetId": "Hayley Williams",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "9418",
         "9419",
-        "9420"
+        "9420",
+        "13957"
+      ]
+    },
+    {
+      "name": "Phoebe Bridgers",
+      "targetId": "Phoebe Bridgers",
+      "trackCount": 1,
+      "tracks": [
+        "13957"
       ]
     }
   ]

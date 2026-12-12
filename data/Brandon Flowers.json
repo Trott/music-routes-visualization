@@ -1,6 +1,6 @@
 {
   "source": "Brandon Flowers",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "4161",
@@ -11,6 +11,26 @@
         {
           "names": [
             "Sawdust"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Killers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13962",
+      "names": [
+        "Runaway Horses"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Pressure Machine"
           ]
         }
       ],
@@ -35,17 +55,19 @@
     {
       "name": "Dave Keuning",
       "targetId": "Dave Keuning",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4161"
+        "4161",
+        "13962"
       ]
     },
     {
       "name": "Ronnie Vannucci",
       "targetId": "Ronnie Vannucci",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4161"
+        "4161",
+        "13962"
       ]
     },
     {
@@ -78,6 +100,14 @@
       "trackCount": 1,
       "tracks": [
         "4161"
+      ]
+    },
+    {
+      "name": "Phoebe Bridgers",
+      "targetId": "Phoebe Bridgers",
+      "trackCount": 1,
+      "tracks": [
+        "13962"
       ]
     }
   ]

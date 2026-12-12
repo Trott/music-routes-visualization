@@ -1,6 +1,6 @@
 {
   "source": "Matt Berninger",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "9333",
@@ -26,6 +26,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13952",
+      "names": [
+        "7 O'Clock News/Silent Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "If We Make It Through December"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Phoebe Bridgers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13963",
+      "names": [
+        "Laugh Track"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Laugh Track"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The National"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -40,9 +80,10 @@
     {
       "name": "Aaron Dessner",
       "targetId": "Aaron Dessner",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9333"
+        "9333",
+        "13963"
       ]
     },
     {
@@ -56,17 +97,60 @@
     {
       "name": "Bryan Devendorf",
       "targetId": "Bryan Devendorf",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9333"
+        "9333",
+        "13963"
       ]
     },
     {
       "name": "Scott Devendorf",
       "targetId": "Scott Devendorf",
+      "trackCount": 2,
+      "tracks": [
+        "9333",
+        "13963"
+      ]
+    },
+    {
+      "name": "Phoebe Bridgers",
+      "targetId": "Phoebe Bridgers",
+      "trackCount": 2,
+      "tracks": [
+        "13952",
+        "13963"
+      ]
+    },
+    {
+      "name": "Fiona Apple",
+      "targetId": "Fiona Apple",
       "trackCount": 1,
       "tracks": [
-        "9333"
+        "13952"
+      ]
+    },
+    {
+      "name": "James McAlister",
+      "targetId": "James McAlister",
+      "trackCount": 1,
+      "tracks": [
+        "13963"
+      ]
+    },
+    {
+      "name": "Thomas Bartlett",
+      "targetId": "Thomas Bartlett",
+      "trackCount": 1,
+      "tracks": [
+        "13963"
+      ]
+    },
+    {
+      "name": "Lisa Hannigan",
+      "targetId": "Lisa Hannigan",
+      "trackCount": 1,
+      "tracks": [
+        "13963"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "John Doe",
-  "trackCount": 22,
+  "trackCount": 23,
   "tracks": [
     {
       "_id": "3196",
@@ -441,6 +441,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13958",
+      "names": [
+        "Killer"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Stranger in the Alps"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Phoebe Bridgers"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -579,6 +599,14 @@
       "trackCount": 1,
       "tracks": [
         "3542"
+      ]
+    },
+    {
+      "name": "Phoebe Bridgers",
+      "targetId": "Phoebe Bridgers",
+      "trackCount": 1,
+      "tracks": [
+        "13958"
       ]
     }
   ]
