@@ -1,6 +1,6 @@
 {
   "source": "Beck",
-  "trackCount": 19,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "647",
@@ -381,6 +381,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "13975",
+      "names": [
+        "The Golden Age"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sea Change"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Beck"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13976",
+      "names": [
+        "Paper Tiger"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sea Change"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Beck"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "13977",
+      "names": [
+        "Strange Invitation"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jack-Ass"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Beck"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -421,7 +481,7 @@
     {
       "name": "Joey Waronker",
       "targetId": "Joey Waronker",
-      "trackCount": 8,
+      "trackCount": 10,
       "tracks": [
         "653",
         "654",
@@ -430,7 +490,9 @@
         "659",
         "2539",
         "3701",
-        "9813"
+        "9813",
+        "13975",
+        "13976"
       ]
     },
     {
@@ -923,9 +985,12 @@
     {
       "name": "Justin Meldal-Johnsen",
       "targetId": "Justin Meldal-Johnsen",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "13879"
+        "13879",
+        "13975",
+        "13976",
+        "13977"
       ]
     },
     {
@@ -934,6 +999,71 @@
       "trackCount": 1,
       "tracks": [
         "13879"
+      ]
+    },
+    {
+      "name": "Smokey Hormel",
+      "targetId": "Smokey Hormel",
+      "trackCount": 2,
+      "tracks": [
+        "13975",
+        "13977"
+      ]
+    },
+    {
+      "name": "Roger Manning",
+      "targetId": "Roger Manning",
+      "trackCount": 1,
+      "tracks": [
+        "13975"
+      ]
+    },
+    {
+      "name": "James Gadson",
+      "targetId": "James Gadson",
+      "trackCount": 1,
+      "tracks": [
+        "13976"
+      ]
+    },
+    {
+      "name": "Jason Falkner",
+      "targetId": "Jason Falkner",
+      "trackCount": 1,
+      "tracks": [
+        "13976"
+      ]
+    },
+    {
+      "name": "Nigel Godrich",
+      "targetId": "Nigel Godrich",
+      "trackCount": 1,
+      "tracks": [
+        "13976"
+      ]
+    },
+    {
+      "name": "David Campbell",
+      "targetId": "David Campbell",
+      "trackCount": 1,
+      "tracks": [
+        "13977"
+      ]
+    },
+    {
+      "name": "Jon Clarke",
+      "targetId": "Jon Clarke",
+      "trackCount": 1,
+      "tracks": [
+        "13977"
+      ]
+    },
+    {
+      "name": "Sid Page",
+      "targetId": "Sid Page",
+      "trackCount": 1,
+      "tracks": [
+        "13977"
       ]
     }
   ]
