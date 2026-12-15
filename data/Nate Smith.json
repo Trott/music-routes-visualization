@@ -1,6 +1,6 @@
 {
   "source": "Nate Smith",
-  "trackCount": 4,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "13616",
@@ -81,6 +81,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14146",
+      "names": [
+        "Hero Town"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Flyers Live at Madison Square Garden"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Fearless Flyers"
+          ]
+        },
+        {
+          "names": [
+            "Eddie Barbash"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -95,12 +120,13 @@
     {
       "name": "Joe Dart",
       "targetId": "Joe Dart",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "13616",
         "13700",
         "14014",
-        "14015"
+        "14015",
+        "14146"
       ]
     },
     {
@@ -139,21 +165,23 @@
     {
       "name": "Cory Wong",
       "targetId": "Cory Wong",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "13700",
         "14014",
-        "14015"
+        "14015",
+        "14146"
       ]
     },
     {
       "name": "Mark Lettieri",
       "targetId": "Mark Lettieri",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "13700",
         "14014",
-        "14015"
+        "14015",
+        "14146"
       ]
     },
     {
@@ -163,6 +191,14 @@
       "tracks": [
         "14014",
         "14015"
+      ]
+    },
+    {
+      "name": "Eddie Barbash",
+      "targetId": "Eddie Barbash",
+      "trackCount": 1,
+      "tracks": [
+        "14146"
       ]
     }
   ]

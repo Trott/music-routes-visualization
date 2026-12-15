@@ -1,6 +1,6 @@
 {
   "source": "Joe Newman",
-  "trackCount": 7,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "2253",
@@ -141,6 +141,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14114",
+      "names": [
+        "Groovin'"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mr. Blues Plays Lady Soul"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hank Crawford"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14116",
+      "names": [
+        "Ain't No Way"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mr. Blues Plays Lady Soul"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hank Crawford"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -247,9 +287,11 @@
     {
       "name": "Benny Powell",
       "targetId": "Benny Powell",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "2253"
+        "2253",
+        "14114",
+        "14116"
       ]
     },
     {
@@ -288,9 +330,11 @@
     {
       "name": "Frank Wess",
       "targetId": "Frank Wess",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "2253"
+        "2253",
+        "14114",
+        "14116"
       ]
     },
     {
@@ -320,12 +364,14 @@
     {
       "name": "Bernard Purdie",
       "targetId": "Bernard Purdie",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "9097",
         "9098",
         "9099",
-        "9100"
+        "9100",
+        "14114",
+        "14116"
       ]
     },
     {
@@ -347,13 +393,15 @@
     {
       "name": "Seldon Powell",
       "targetId": "Seldon Powell",
-      "trackCount": 5,
+      "trackCount": 7,
       "tracks": [
         "9096",
         "9097",
         "9098",
         "9099",
-        "9100"
+        "9100",
+        "14114",
+        "14116"
       ]
     },
     {
@@ -435,6 +483,96 @@
         "9098",
         "9099",
         "9100"
+      ]
+    },
+    {
+      "name": "Hank Crawford",
+      "targetId": "Hank Crawford",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "David \"Fathead\" Newman",
+      "targetId": "David \"Fathead\" Newman",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Paul Griffin",
+      "targetId": "Paul Griffin",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Eric Gale",
+      "targetId": "Eric Gale",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Bernie Glow",
+      "targetId": "Bernie Glow",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Ernie Royal",
+      "targetId": "Ernie Royal",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Snooky Young",
+      "targetId": "Snooky Young",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Jimmy Cleveland",
+      "targetId": "Jimmy Cleveland",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
+      ]
+    },
+    {
+      "name": "Pepper Adams",
+      "targetId": "Pepper Adams",
+      "trackCount": 2,
+      "tracks": [
+        "14114",
+        "14116"
       ]
     }
   ]

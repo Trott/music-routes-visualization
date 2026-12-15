@@ -1,6 +1,6 @@
 {
   "source": "Jon Batiste",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "13672",
@@ -18,6 +18,101 @@
         {
           "names": [
             "Vulfpeck"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14139",
+      "names": [
+        "Jump Up (Live on The Late Show with Stephen Colbert)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Late Show with Stephen Colbert"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Elvis Costello"
+          ]
+        },
+        {
+          "names": [
+            "Jon Batiste"
+          ]
+        },
+        {
+          "names": [
+            "Louis Cato"
+          ]
+        },
+        {
+          "names": [
+            "Stephen Colbert"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14140",
+      "names": [
+        "Hello, Goodbye (Live on The Late Show with Stephen Colbert)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Late Show with Stephen Colbert"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Paul McCartney"
+          ]
+        },
+        {
+          "names": [
+            "Elvis Costello"
+          ]
+        },
+        {
+          "names": [
+            "Jon Batiste"
+          ]
+        },
+        {
+          "names": [
+            "Louis Cato"
+          ]
+        },
+        {
+          "names": [
+            "Stephen Colbert"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14141",
+      "names": [
+        "Believe in Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "NPR Music Field Recordings"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jon Batiste and Stay Human"
           ]
         }
       ]
@@ -67,17 +162,20 @@
     {
       "name": "Ibanda Ruhumbika",
       "targetId": "Ibanda Ruhumbika",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13672"
+        "13672",
+        "14141"
       ]
     },
     {
       "name": "Louis Cato",
       "targetId": "Louis Cato",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13672"
+        "13672",
+        "14139",
+        "14140"
       ]
     },
     {
@@ -91,9 +189,60 @@
     {
       "name": "Joe Saylor",
       "targetId": "Joe Saylor",
+      "trackCount": 2,
+      "tracks": [
+        "13672",
+        "14141"
+      ]
+    },
+    {
+      "name": "Elvis Costello",
+      "targetId": "Elvis Costello",
+      "trackCount": 2,
+      "tracks": [
+        "14139",
+        "14140"
+      ]
+    },
+    {
+      "name": "Stephen Colbert",
+      "targetId": "Stephen Colbert",
+      "trackCount": 2,
+      "tracks": [
+        "14139",
+        "14140"
+      ]
+    },
+    {
+      "name": "Paul McCartney",
+      "targetId": "Paul McCartney",
       "trackCount": 1,
       "tracks": [
-        "13672"
+        "14140"
+      ]
+    },
+    {
+      "name": "Eddie Barbash",
+      "targetId": "Eddie Barbash",
+      "trackCount": 1,
+      "tracks": [
+        "14141"
+      ]
+    },
+    {
+      "name": "Barry Stephenson",
+      "targetId": "Barry Stephenson",
+      "trackCount": 1,
+      "tracks": [
+        "14141"
+      ]
+    },
+    {
+      "name": "Jamison Ross",
+      "targetId": "Jamison Ross",
+      "trackCount": 1,
+      "tracks": [
+        "14141"
       ]
     }
   ]

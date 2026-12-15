@@ -1,6 +1,6 @@
 {
   "source": "Chuck Rainey",
-  "trackCount": 21,
+  "trackCount": 25,
   "tracks": [
     {
       "_id": "275",
@@ -466,6 +466,91 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14106",
+      "names": [
+        "Push Push"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Push Push"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Herbie Mann"
+          ]
+        },
+        {
+          "names": [
+            "Duane Allman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14111",
+      "names": [
+        "A Man Without a Dream"
+      ],
+      "releases": [
+        {
+          "names": [
+            "A Man Without a Dream / Tears, Tears, Tears"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ben E. King"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14112",
+      "names": [
+        "Woodward Avenue"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Yusef Lateef's Detroit: Latitude 42° 30′ Longitude 83°"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Yusef Lateef"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14113",
+      "names": [
+        "Russell and Elliot"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Yusef Lateef's Detroit: Latitude 42° 30′ Longitude 83°"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Yusef Lateef"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -800,12 +885,16 @@
     {
       "name": "Bernard Purdie",
       "targetId": "Bernard Purdie",
-      "trackCount": 4,
+      "trackCount": 8,
       "tracks": [
         "2652",
         "4530",
         "4534",
-        "12275"
+        "12275",
+        "14106",
+        "14111",
+        "14112",
+        "14113"
       ]
     },
     {
@@ -918,9 +1007,10 @@
     {
       "name": "Cornell Dupree",
       "targetId": "Cornell Dupree",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4534"
+        "4534",
+        "14106"
       ]
     },
     {
@@ -1069,6 +1159,183 @@
         "13427",
         "13430",
         "13431"
+      ]
+    },
+    {
+      "name": "Herbie Mann",
+      "targetId": "Herbie Mann",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Duane Allman",
+      "targetId": "Duane Allman",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Ralph MacDonald",
+      "targetId": "Ralph MacDonald",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Richard Tee",
+      "targetId": "Richard Tee",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Dave Burns",
+      "targetId": "Dave Burns",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Art Farmer",
+      "targetId": "Art Farmer",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "George Jeffers",
+      "targetId": "George Jeffers",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Bill Bivens",
+      "targetId": "Bill Bivens",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Haywood Henry",
+      "targetId": "Haywood Henry",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Robert Banks",
+      "targetId": "Robert Banks",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Billy Butler",
+      "targetId": "Billy Butler",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Ben E. King",
+      "targetId": "Ben E. King",
+      "trackCount": 1,
+      "tracks": [
+        "14111"
+      ]
+    },
+    {
+      "name": "Thad Jones",
+      "targetId": "Thad Jones",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Jimmy Owens",
+      "targetId": "Jimmy Owens",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Snooky Young",
+      "targetId": "Snooky Young",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Yusef Lateef",
+      "targetId": "Yusef Lateef",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Hugh Lawson",
+      "targetId": "Hugh Lawson",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Eric Gale",
+      "targetId": "Eric Gale",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Cecil McBee",
+      "targetId": "Cecil McBee",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Ray Barretto",
+      "targetId": "Ray Barretto",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
+      ]
+    },
+    {
+      "name": "Albert Heath",
+      "targetId": "Albert Heath",
+      "trackCount": 2,
+      "tracks": [
+        "14112",
+        "14113"
       ]
     }
   ]

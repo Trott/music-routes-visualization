@@ -1,6 +1,6 @@
 {
   "source": "Cornell Dupree",
-  "trackCount": 6,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "4533",
@@ -121,6 +121,111 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14105",
+      "names": [
+        "Red China Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Get Up with It"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Miles Davis"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14106",
+      "names": [
+        "Push Push"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Push Push"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Herbie Mann"
+          ]
+        },
+        {
+          "names": [
+            "Duane Allman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14117",
+      "names": [
+        "Help Me Make It Through the Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Help Me Make It Through the Night"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hank Crawford"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14122",
+      "names": [
+        "Hello Sunshine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hello Sunshine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "B. C. & M. Choir"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14123",
+      "names": [
+        "Anytime and Anywhere"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hello Sunshine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "B. C. & M. Choir"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -143,9 +248,10 @@
     {
       "name": "Chuck Rainey",
       "targetId": "Chuck Rainey",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4534"
+        "4534",
+        "14106"
       ]
     },
     {
@@ -214,11 +320,16 @@
     {
       "name": "Bernard Purdie",
       "targetId": "Bernard Purdie",
-      "trackCount": 3,
+      "trackCount": 8,
       "tracks": [
         "4533",
         "4534",
-        "8224"
+        "8224",
+        "14105",
+        "14106",
+        "14117",
+        "14122",
+        "14123"
       ]
     },
     {
@@ -440,6 +551,288 @@
       "trackCount": 1,
       "tracks": [
         "8224"
+      ]
+    },
+    {
+      "name": "Miles Davis",
+      "targetId": "Miles Davis",
+      "trackCount": 1,
+      "tracks": [
+        "14105"
+      ]
+    },
+    {
+      "name": "Wally Chambers",
+      "targetId": "Wally Chambers",
+      "trackCount": 1,
+      "tracks": [
+        "14105"
+      ]
+    },
+    {
+      "name": "Michael Henderson",
+      "targetId": "Michael Henderson",
+      "trackCount": 1,
+      "tracks": [
+        "14105"
+      ]
+    },
+    {
+      "name": "Al Foster",
+      "targetId": "Al Foster",
+      "trackCount": 1,
+      "tracks": [
+        "14105"
+      ]
+    },
+    {
+      "name": "James Mtume",
+      "targetId": "James Mtume",
+      "trackCount": 1,
+      "tracks": [
+        "14105"
+      ]
+    },
+    {
+      "name": "Herbie Mann",
+      "targetId": "Herbie Mann",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Duane Allman",
+      "targetId": "Duane Allman",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Ralph MacDonald",
+      "targetId": "Ralph MacDonald",
+      "trackCount": 1,
+      "tracks": [
+        "14106"
+      ]
+    },
+    {
+      "name": "Richard Tee",
+      "targetId": "Richard Tee",
+      "trackCount": 2,
+      "tracks": [
+        "14106",
+        "14117"
+      ]
+    },
+    {
+      "name": "Hank Crawford",
+      "targetId": "Hank Crawford",
+      "trackCount": 3,
+      "tracks": [
+        "14117",
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Phil Kraus",
+      "targetId": "Phil Kraus",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Bernard Eichen",
+      "targetId": "Bernard Eichen",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Felix Giglio",
+      "targetId": "Felix Giglio",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Emanuel Green",
+      "targetId": "Emanuel Green",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Harold Kohon",
+      "targetId": "Harold Kohon",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Harry Lookofsky",
+      "targetId": "Harry Lookofsky",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Joe Malin",
+      "targetId": "Joe Malin",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Gene Orloff",
+      "targetId": "Gene Orloff",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Max Pollikoff",
+      "targetId": "Max Pollikoff",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Elliot Rosoff",
+      "targetId": "Elliot Rosoff",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Alfred Brown",
+      "targetId": "Alfred Brown",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Theodore Israel",
+      "targetId": "Theodore Israel",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Manny Vardi",
+      "targetId": "Manny Vardi",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Charles McCracken",
+      "targetId": "Charles McCracken",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "George Ricci",
+      "targetId": "George Ricci",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Margaret Ross",
+      "targetId": "Margaret Ross",
+      "trackCount": 1,
+      "tracks": [
+        "14117"
+      ]
+    },
+    {
+      "name": "Alan Rubin",
+      "targetId": "Alan Rubin",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Marv Stamm",
+      "targetId": "Marv Stamm",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Wayne Andre",
+      "targetId": "Wayne Andre",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Jerry Dodgion",
+      "targetId": "Jerry Dodgion",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Hubert Laws",
+      "targetId": "Hubert Laws",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Joe Farrell",
+      "targetId": "Joe Farrell",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
+      ]
+    },
+    {
+      "name": "Gordon Edwards",
+      "targetId": "Gordon Edwards",
+      "trackCount": 2,
+      "tracks": [
+        "14122",
+        "14123"
       ]
     }
   ]
