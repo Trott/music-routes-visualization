@@ -1,6 +1,6 @@
 {
   "source": "John Molo",
-  "trackCount": 28,
+  "trackCount": 33,
   "tracks": [
     {
       "_id": "298",
@@ -561,6 +561,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14027",
+      "names": [
+        "Barren Ground"
+      ],
+      "releases": [
+        {
+          "names": [
+            "A Night on the Town"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Hornsby & The Range"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14028",
+      "names": [
+        "Across the River"
+      ],
+      "releases": [
+        {
+          "names": [
+            "A Night on the Town"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Hornsby & The Range"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14029",
+      "names": [
+        "Passing Through"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Harbor Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Hornsby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14030",
+      "names": [
+        "Pastures of Plenty"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Harbor Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Hornsby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14031",
+      "names": [
+        "Cruise Control"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hot House"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Hornsby"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -640,7 +740,7 @@
     {
       "name": "Bruce Hornsby",
       "targetId": "Bruce Hornsby",
-      "trackCount": 24,
+      "trackCount": 29,
       "tracks": [
         "7470",
         "7471",
@@ -665,7 +765,12 @@
         "8837",
         "8838",
         "8839",
-        "8840"
+        "8840",
+        "14027",
+        "14028",
+        "14029",
+        "14030",
+        "14031"
       ]
     },
     {
@@ -753,7 +858,7 @@
     {
       "name": "George Marinelli",
       "targetId": "George Marinelli",
-      "trackCount": 9,
+      "trackCount": 11,
       "tracks": [
         "8832",
         "8833",
@@ -763,7 +868,9 @@
         "8837",
         "8838",
         "8839",
-        "8840"
+        "8840",
+        "14027",
+        "14028"
       ]
     },
     {
@@ -860,7 +967,7 @@
     {
       "name": "Joe Puerta",
       "targetId": "Joe Puerta",
-      "trackCount": 9,
+      "trackCount": 11,
       "tracks": [
         "8832",
         "8833",
@@ -870,7 +977,9 @@
         "8837",
         "8838",
         "8839",
-        "8840"
+        "8840",
+        "14027",
+        "14028"
       ]
     },
     {
@@ -913,6 +1022,132 @@
       "trackCount": 1,
       "tracks": [
         "10164"
+      ]
+    },
+    {
+      "name": "Jerry Garcia",
+      "targetId": "Jerry Garcia",
+      "trackCount": 5,
+      "tracks": [
+        "14027",
+        "14028",
+        "14029",
+        "14030",
+        "14031"
+      ]
+    },
+    {
+      "name": "Shawn Colvin",
+      "targetId": "Shawn Colvin",
+      "trackCount": 1,
+      "tracks": [
+        "14027"
+      ]
+    },
+    {
+      "name": "Béla Fleck",
+      "targetId": "Béla Fleck",
+      "trackCount": 1,
+      "tracks": [
+        "14027"
+      ]
+    },
+    {
+      "name": "Laura Creamer",
+      "targetId": "Laura Creamer",
+      "trackCount": 2,
+      "tracks": [
+        "14028",
+        "14029"
+      ]
+    },
+    {
+      "name": "Shaun Murphy",
+      "targetId": "Shaun Murphy",
+      "trackCount": 1,
+      "tracks": [
+        "14028"
+      ]
+    },
+    {
+      "name": "Jimmy Haslip",
+      "targetId": "Jimmy Haslip",
+      "trackCount": 2,
+      "tracks": [
+        "14029",
+        "14030"
+      ]
+    },
+    {
+      "name": "John Bigham",
+      "targetId": "John Bigham",
+      "trackCount": 1,
+      "tracks": [
+        "14029"
+      ]
+    },
+    {
+      "name": "Jean McClain",
+      "targetId": "Jean McClain",
+      "trackCount": 1,
+      "tracks": [
+        "14029"
+      ]
+    },
+    {
+      "name": "John McLaughlin Williams",
+      "targetId": "John McLaughlin Williams",
+      "trackCount": 1,
+      "tracks": [
+        "14030"
+      ]
+    },
+    {
+      "name": "Laura Roelofs Park",
+      "targetId": "Laura Roelofs Park",
+      "trackCount": 1,
+      "tracks": [
+        "14030"
+      ]
+    },
+    {
+      "name": "Beverly Baker",
+      "targetId": "Beverly Baker",
+      "trackCount": 1,
+      "tracks": [
+        "14030"
+      ]
+    },
+    {
+      "name": "William Comita",
+      "targetId": "William Comita",
+      "trackCount": 1,
+      "tracks": [
+        "14030"
+      ]
+    },
+    {
+      "name": "Randy Jacobs",
+      "targetId": "Randy Jacobs",
+      "trackCount": 1,
+      "tracks": [
+        "14031"
+      ]
+    },
+    {
+      "name": "Dave Hollister",
+      "targetId": "Dave Hollister",
+      "trackCount": 1,
+      "tracks": [
+        "14031"
+      ]
+    },
+    {
+      "name": "Levi Little",
+      "targetId": "Levi Little",
+      "trackCount": 1,
+      "tracks": [
+        "14031"
       ]
     }
   ]

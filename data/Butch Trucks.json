@@ -1,6 +1,6 @@
 {
   "source": "Butch Trucks",
-  "trackCount": 7,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "5216",
@@ -141,6 +141,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14067",
+      "names": [
+        "It Takes a Lot to Laugh, It Takes a Train to Cry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "RFK Stadium, Washington, D.C. 6/10/73"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grateful Dead"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14068",
+      "names": [
+        "That's All Right"
+      ],
+      "releases": [
+        {
+          "names": [
+            "RFK Stadium, Washington, D.C. 6/10/73"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grateful Dead"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14069",
+      "names": [
+        "Promised Land"
+      ],
+      "releases": [
+        {
+          "names": [
+            "RFK Stadium, Washington, D.C. 6/10/73"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grateful Dead"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14070",
+      "names": [
+        "Goin' Down the Road Feeling Bad"
+      ],
+      "releases": [
+        {
+          "names": [
+            "RFK Stadium, Washington, D.C. 6/10/73"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grateful Dead"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14071",
+      "names": [
+        "Johnny B. Goode"
+      ],
+      "releases": [
+        {
+          "names": [
+            "RFK Stadium, Washington, D.C. 6/10/73"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grateful Dead"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -186,7 +286,7 @@
     {
       "name": "Dickey Betts",
       "targetId": "Dickey Betts",
-      "trackCount": 7,
+      "trackCount": 12,
       "tracks": [
         "5216",
         "5217",
@@ -194,7 +294,12 @@
         "5219",
         "5220",
         "5221",
-        "5222"
+        "5222",
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
       ]
     },
     {
@@ -209,6 +314,78 @@
         "5220",
         "5221",
         "5222"
+      ]
+    },
+    {
+      "name": "Jerry Garcia",
+      "targetId": "Jerry Garcia",
+      "trackCount": 5,
+      "tracks": [
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
+      ]
+    },
+    {
+      "name": "Phil Lesh",
+      "targetId": "Phil Lesh",
+      "trackCount": 5,
+      "tracks": [
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
+      ]
+    },
+    {
+      "name": "Bill Kreutzmann",
+      "targetId": "Bill Kreutzmann",
+      "trackCount": 5,
+      "tracks": [
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
+      ]
+    },
+    {
+      "name": "Bob Weir",
+      "targetId": "Bob Weir",
+      "trackCount": 5,
+      "tracks": [
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
+      ]
+    },
+    {
+      "name": "Keith Godchaux",
+      "targetId": "Keith Godchaux",
+      "trackCount": 5,
+      "tracks": [
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
+      ]
+    },
+    {
+      "name": "Merl Saunders",
+      "targetId": "Merl Saunders",
+      "trackCount": 5,
+      "tracks": [
+        "14067",
+        "14068",
+        "14069",
+        "14070",
+        "14071"
       ]
     }
   ]
