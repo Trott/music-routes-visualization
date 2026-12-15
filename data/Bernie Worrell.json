@@ -1,6 +1,6 @@
 {
   "source": "Bernie Worrell",
-  "trackCount": 18,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "30",
@@ -361,6 +361,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14365",
+      "names": [
+        "Make No Mistake"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14366",
+      "names": [
+        "You Don't Move Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14368",
+      "names": [
+        "Rockawhile"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14377",
+      "names": [
+        "Brute Force"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -440,11 +520,12 @@
     {
       "name": "Bootsy Collins",
       "targetId": "Bootsy Collins",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "34",
         "139",
-        "13785"
+        "13785",
+        "14377"
       ]
     },
     {
@@ -564,9 +645,10 @@
     {
       "name": "Andrew Love",
       "targetId": "Andrew Love",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "10078"
+        "10078",
+        "14365"
       ]
     },
     {
@@ -597,26 +679,32 @@
     {
       "name": "Steve Jordan",
       "targetId": "Steve Jordan",
-      "trackCount": 2,
+      "trackCount": 6,
       "tracks": [
         "10078",
-        "13785"
+        "13785",
+        "14365",
+        "14366",
+        "14368",
+        "14377"
       ]
     },
     {
       "name": "Ben Cauley",
       "targetId": "Ben Cauley",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "10078"
+        "10078",
+        "14365"
       ]
     },
     {
       "name": "Jack Hale",
       "targetId": "Jack Hale",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "10078"
+        "10078",
+        "14365"
       ]
     },
     {
@@ -713,17 +801,99 @@
     {
       "name": "Keith Richards",
       "targetId": "Keith Richards",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "13785"
+        "13785",
+        "14365",
+        "14366",
+        "14368",
+        "14377"
       ]
     },
     {
       "name": "Sarah Dash",
       "targetId": "Sarah Dash",
+      "trackCount": 3,
+      "tracks": [
+        "13785",
+        "14365",
+        "14368"
+      ]
+    },
+    {
+      "name": "Charley Drayton",
+      "targetId": "Charley Drayton",
+      "trackCount": 3,
+      "tracks": [
+        "14365",
+        "14366",
+        "14368"
+      ]
+    },
+    {
+      "name": "Gray E. Topper",
+      "targetId": "Gray E. Topper",
       "trackCount": 1,
       "tracks": [
-        "13785"
+        "14365"
+      ]
+    },
+    {
+      "name": "Jimmi Kinnard",
+      "targetId": "Jimmi Kinnard",
+      "trackCount": 1,
+      "tracks": [
+        "14365"
+      ]
+    },
+    {
+      "name": "James Mitchell",
+      "targetId": "James Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "14365"
+      ]
+    },
+    {
+      "name": "Willie Mitchell",
+      "targetId": "Willie Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "14365"
+      ]
+    },
+    {
+      "name": "Stanley \"Buckwheat\" Dural",
+      "targetId": "Stanley \"Buckwheat\" Dural",
+      "trackCount": 2,
+      "tracks": [
+        "14366",
+        "14368"
+      ]
+    },
+    {
+      "name": "Waddy Wachtel",
+      "targetId": "Waddy Wachtel",
+      "trackCount": 2,
+      "tracks": [
+        "14366",
+        "14368"
+      ]
+    },
+    {
+      "name": "Joey Spampinato",
+      "targetId": "Joey Spampinato",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
+      ]
+    },
+    {
+      "name": "Sam Butler",
+      "targetId": "Sam Butler",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Mickey Raphael",
-  "trackCount": 4,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "249",
@@ -86,17 +86,121 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14304",
+      "names": [
+        "California Sober"
+      ],
+      "releases": [
+        {
+          "names": [
+            "California Sober"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billy Strings"
+          ]
+        },
+        {
+          "names": [
+            "Willie Nelson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14305",
+      "names": [
+        "California Sober"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Long Story Short: Willie Nelson 90"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Willie Nelson"
+          ]
+        },
+        {
+          "names": [
+            "Billy Strings"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14425",
+      "names": [
+        "We Had It All"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Long Story Short: Willie Nelson 90"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Willie Nelson"
+          ]
+        },
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14426",
+      "names": [
+        "Live Forever"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Long Story Short: Willie Nelson 90"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Willie Nelson"
+          ]
+        },
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Willie Nelson",
       "targetId": "Willie Nelson",
-      "trackCount": 3,
+      "trackCount": 7,
       "tracks": [
         "249",
         "8779",
-        "8780"
+        "8780",
+        "14304",
+        "14305",
+        "14425",
+        "14426"
       ]
     },
     {
@@ -128,10 +232,13 @@
     {
       "name": "Benmont Tench",
       "targetId": "Benmont Tench",
-      "trackCount": 2,
+      "trackCount": 5,
       "tracks": [
         "8779",
-        "8780"
+        "8780",
+        "14305",
+        "14425",
+        "14426"
       ]
     },
     {
@@ -204,10 +311,13 @@
     {
       "name": "Don Was",
       "targetId": "Don Was",
-      "trackCount": 2,
+      "trackCount": 5,
       "tracks": [
         "8779",
-        "8780"
+        "8780",
+        "14305",
+        "14425",
+        "14426"
       ]
     },
     {
@@ -232,6 +342,162 @@
       "trackCount": 1,
       "tracks": [
         "8778"
+      ]
+    },
+    {
+      "name": "Billy Strings",
+      "targetId": "Billy Strings",
+      "trackCount": 2,
+      "tracks": [
+        "14304",
+        "14305"
+      ]
+    },
+    {
+      "name": "Alex Hargreaves",
+      "targetId": "Alex Hargreaves",
+      "trackCount": 1,
+      "tracks": [
+        "14304"
+      ]
+    },
+    {
+      "name": "Billy Failing",
+      "targetId": "Billy Failing",
+      "trackCount": 1,
+      "tracks": [
+        "14304"
+      ]
+    },
+    {
+      "name": "Doug Jernigan",
+      "targetId": "Doug Jernigan",
+      "trackCount": 1,
+      "tracks": [
+        "14304"
+      ]
+    },
+    {
+      "name": "Jarrod Walker",
+      "targetId": "Jarrod Walker",
+      "trackCount": 1,
+      "tracks": [
+        "14304"
+      ]
+    },
+    {
+      "name": "Royal Masat",
+      "targetId": "Royal Masat",
+      "trackCount": 1,
+      "tracks": [
+        "14304"
+      ]
+    },
+    {
+      "name": "Shannon Forrest",
+      "targetId": "Shannon Forrest",
+      "trackCount": 1,
+      "tracks": [
+        "14304"
+      ]
+    },
+    {
+      "name": "Audley Freed",
+      "targetId": "Audley Freed",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Gabe Witcher",
+      "targetId": "Gabe Witcher",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Greg Leisz",
+      "targetId": "Greg Leisz",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Jamey Johnson",
+      "targetId": "Jamey Johnson",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Terence Higgins",
+      "targetId": "Terence Higgins",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Tom Bukovac",
+      "targetId": "Tom Bukovac",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Alfreda McCrary",
+      "targetId": "Alfreda McCrary",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Ann McCrary",
+      "targetId": "Ann McCrary",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Regina McCrary",
+      "targetId": "Regina McCrary",
+      "trackCount": 3,
+      "tracks": [
+        "14305",
+        "14425",
+        "14426"
+      ]
+    },
+    {
+      "name": "Keith Richards",
+      "targetId": "Keith Richards",
+      "trackCount": 2,
+      "tracks": [
+        "14425",
+        "14426"
       ]
     }
   ]

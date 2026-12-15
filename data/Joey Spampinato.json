@@ -1,6 +1,6 @@
 {
   "source": "Joey Spampinato",
-  "trackCount": 1,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "2245",
@@ -21,6 +21,126 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14364",
+      "names": [
+        "I Could Have Stood You Up"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14368",
+      "names": [
+        "Rockawhile"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14372",
+      "names": [
+        "Blues Jam"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14373",
+      "names": [
+        "My Babe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14374",
+      "names": [
+        "Slim"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14375",
+      "names": [
+        "Big Town Playboy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Talk Is Cheap"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Keith Richards"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -35,9 +155,15 @@
     {
       "name": "Keith Richards",
       "targetId": "Keith Richards",
-      "trackCount": 1,
+      "trackCount": 7,
       "tracks": [
-        "2245"
+        "2245",
+        "14364",
+        "14368",
+        "14372",
+        "14373",
+        "14374",
+        "14375"
       ]
     },
     {
@@ -51,17 +177,112 @@
     {
       "name": "Steve Jordan",
       "targetId": "Steve Jordan",
-      "trackCount": 1,
+      "trackCount": 7,
       "tracks": [
-        "2245"
+        "2245",
+        "14364",
+        "14368",
+        "14372",
+        "14373",
+        "14374",
+        "14375"
       ]
     },
     {
       "name": "Johnnie Johnson",
       "targetId": "Johnnie Johnson",
+      "trackCount": 6,
+      "tracks": [
+        "2245",
+        "14364",
+        "14372",
+        "14373",
+        "14374",
+        "14375"
+      ]
+    },
+    {
+      "name": "Mick Taylor",
+      "targetId": "Mick Taylor",
+      "trackCount": 5,
+      "tracks": [
+        "14364",
+        "14372",
+        "14373",
+        "14374",
+        "14375"
+      ]
+    },
+    {
+      "name": "Chuck Leavell",
+      "targetId": "Chuck Leavell",
+      "trackCount": 5,
+      "tracks": [
+        "14364",
+        "14372",
+        "14373",
+        "14374",
+        "14375"
+      ]
+    },
+    {
+      "name": "Bobby Keys",
+      "targetId": "Bobby Keys",
+      "trackCount": 5,
+      "tracks": [
+        "14364",
+        "14372",
+        "14373",
+        "14374",
+        "14375"
+      ]
+    },
+    {
+      "name": "Stanley \"Buckwheat\" Dural",
+      "targetId": "Stanley \"Buckwheat\" Dural",
       "trackCount": 1,
       "tracks": [
-        "2245"
+        "14368"
+      ]
+    },
+    {
+      "name": "Bernie Worrell",
+      "targetId": "Bernie Worrell",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
+      ]
+    },
+    {
+      "name": "Waddy Wachtel",
+      "targetId": "Waddy Wachtel",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
+      ]
+    },
+    {
+      "name": "Sam Butler",
+      "targetId": "Sam Butler",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
+      ]
+    },
+    {
+      "name": "Sarah Dash",
+      "targetId": "Sarah Dash",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
+      ]
+    },
+    {
+      "name": "Charley Drayton",
+      "targetId": "Charley Drayton",
+      "trackCount": 1,
+      "tracks": [
+        "14368"
       ]
     }
   ]
