@@ -1,6 +1,6 @@
 {
   "source": "Don Thompson",
-  "trackCount": 7,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "14007",
@@ -176,6 +176,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14580",
+      "names": [
+        "Con Alma"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Message From Art - For Art Blakey"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joe LaBarbera Quartet featuring Pat LaBarbera"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14583",
+      "names": [
+        "Aurobindo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Pass It On"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Pat LaBarbera"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -205,6 +245,40 @@
         "14011",
         "14012",
         "14013"
+      ]
+    },
+    {
+      "name": "Joe LaBarbera",
+      "targetId": "Joe LaBarbera",
+      "trackCount": 2,
+      "tracks": [
+        "14580",
+        "14583"
+      ]
+    },
+    {
+      "name": "Pat LaBarbera",
+      "targetId": "Pat LaBarbera",
+      "trackCount": 2,
+      "tracks": [
+        "14580",
+        "14583"
+      ]
+    },
+    {
+      "name": "Tom Warrington",
+      "targetId": "Tom Warrington",
+      "trackCount": 1,
+      "tracks": [
+        "14580"
+      ]
+    },
+    {
+      "name": "Gene Perla",
+      "targetId": "Gene Perla",
+      "trackCount": 1,
+      "tracks": [
+        "14583"
       ]
     }
   ]

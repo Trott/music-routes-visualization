@@ -1,6 +1,6 @@
 {
   "source": "Paul Langosch",
-  "trackCount": 2,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "3767",
@@ -41,6 +41,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14593",
+      "names": [
+        "All of My Life"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bennett/Berlin"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Bennett"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14594",
+      "names": [
+        "Cheek to Cheek"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bennett/Berlin"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Bennett"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14595",
+      "names": [
+        "The Song Is Ended"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bennett/Berlin"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Bennett"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -63,10 +123,13 @@
     {
       "name": "Tony Bennett",
       "targetId": "Tony Bennett",
-      "trackCount": 2,
+      "trackCount": 5,
       "tracks": [
         "3767",
-        "9332"
+        "9332",
+        "14593",
+        "14594",
+        "14595"
       ]
     },
     {
@@ -110,6 +173,50 @@
       "trackCount": 1,
       "tracks": [
         "9332"
+      ]
+    },
+    {
+      "name": "Joe LaBarbera",
+      "targetId": "Joe LaBarbera",
+      "trackCount": 3,
+      "tracks": [
+        "14593",
+        "14594",
+        "14595"
+      ]
+    },
+    {
+      "name": "Ralph Sharon",
+      "targetId": "Ralph Sharon",
+      "trackCount": 3,
+      "tracks": [
+        "14593",
+        "14594",
+        "14595"
+      ]
+    },
+    {
+      "name": "Dexter Gordon",
+      "targetId": "Dexter Gordon",
+      "trackCount": 1,
+      "tracks": [
+        "14593"
+      ]
+    },
+    {
+      "name": "George Benson",
+      "targetId": "George Benson",
+      "trackCount": 1,
+      "tracks": [
+        "14594"
+      ]
+    },
+    {
+      "name": "Dizzy Gillespie",
+      "targetId": "Dizzy Gillespie",
+      "trackCount": 1,
+      "tracks": [
+        "14595"
       ]
     }
   ]

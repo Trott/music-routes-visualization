@@ -1,0 +1,81 @@
+{
+  "source": "Bob Magnusson",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "14592",
+      "names": [
+        "Funkallero"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bud Shank Plays the Music of Bill Evans"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Shank"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14617",
+      "names": [
+        "Joy Spring"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Perfectly Frank"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Collett"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Joe LaBarbera",
+      "targetId": "Joe LaBarbera",
+      "trackCount": 2,
+      "tracks": [
+        "14592",
+        "14617"
+      ]
+    },
+    {
+      "name": "Bud Shank",
+      "targetId": "Bud Shank",
+      "trackCount": 1,
+      "tracks": [
+        "14592"
+      ]
+    },
+    {
+      "name": "Mike Wofford",
+      "targetId": "Mike Wofford",
+      "trackCount": 1,
+      "tracks": [
+        "14592"
+      ]
+    },
+    {
+      "name": "Frank Collett",
+      "targetId": "Frank Collett",
+      "trackCount": 1,
+      "tracks": [
+        "14617"
+      ]
+    }
+  ]
+}
