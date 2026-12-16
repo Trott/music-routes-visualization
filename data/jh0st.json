@@ -1,6 +1,6 @@
 {
   "source": "jh0st",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13826",
@@ -21,15 +21,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14519",
+      "names": [
+        "Revenance"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Cure for Loneliness"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rêvenir"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Anu Kirk",
       "targetId": "Anu Kirk",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13826"
+        "13826",
+        "14519"
       ]
     },
     {
@@ -38,6 +59,14 @@
       "trackCount": 1,
       "tracks": [
         "13826"
+      ]
+    },
+    {
+      "name": "Christy Novack",
+      "targetId": "Christy Novack",
+      "trackCount": 1,
+      "tracks": [
+        "14519"
       ]
     }
   ]
