@@ -1,0 +1,65 @@
+{
+  "source": "Nolan Green",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "14692",
+      "names": [
+        "In The Winter of '72"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Short Stories Redux"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grassy Knoll"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14694",
+      "names": [
+        "Voluptuous Misery"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Electric Verdeland, Vol. 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grassy Knoll"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Chris Grady",
+      "targetId": "Chris Grady",
+      "trackCount": 2,
+      "tracks": [
+        "14692",
+        "14694"
+      ]
+    },
+    {
+      "name": "James Rotondi",
+      "targetId": "James Rotondi",
+      "trackCount": 1,
+      "tracks": [
+        "14694"
+      ]
+    }
+  ]
+}
