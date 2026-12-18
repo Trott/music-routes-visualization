@@ -1,6 +1,6 @@
 {
   "source": "David Guetta",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "10108",
@@ -21,6 +21,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14661",
+      "names": [
+        "Dirty Sexy Money"
+      ],
+      "releases": [
+        {
+          "names": [
+            "7"
+          ]
+        },
+        {
+          "names": [
+            "Dirty Sexy Money"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "David Guetta"
+          ]
+        },
+        {
+          "names": [
+            "Afrojack"
+          ]
+        },
+        {
+          "names": [
+            "Charli xcx"
+          ]
+        },
+        {
+          "names": [
+            "French Montana"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -30,6 +70,30 @@
       "trackCount": 1,
       "tracks": [
         "10108"
+      ]
+    },
+    {
+      "name": "Charli xcx",
+      "targetId": "Charli xcx",
+      "trackCount": 1,
+      "tracks": [
+        "14661"
+      ]
+    },
+    {
+      "name": "Afrojack",
+      "targetId": "Afrojack",
+      "trackCount": 1,
+      "tracks": [
+        "14661"
+      ]
+    },
+    {
+      "name": "French Montana",
+      "targetId": "French Montana",
+      "trackCount": 1,
+      "tracks": [
+        "14661"
       ]
     }
   ]

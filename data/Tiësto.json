@@ -1,6 +1,6 @@
 {
   "source": "Tiësto",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "7357",
@@ -41,6 +41,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14666",
+      "names": [
+        "Hot in It"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Drive"
+          ]
+        },
+        {
+          "names": [
+            "Hot in It"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tiësto"
+          ]
+        },
+        {
+          "names": [
+            "Charli xcx"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -66,6 +96,22 @@
       "trackCount": 1,
       "tracks": [
         "8237"
+      ]
+    },
+    {
+      "name": "Charli xcx",
+      "targetId": "Charli xcx",
+      "trackCount": 1,
+      "tracks": [
+        "14666"
+      ]
+    },
+    {
+      "name": "Tim Deal",
+      "targetId": "Tim Deal",
+      "trackCount": 1,
+      "tracks": [
+        "14666"
       ]
     }
   ]

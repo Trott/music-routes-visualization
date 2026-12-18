@@ -1,6 +1,6 @@
 {
   "source": "Kesha",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "6064",
@@ -41,6 +41,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14671",
+      "names": [
+        "Spring breakers featuring kesha"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brat and it's completely different but also still brat"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charli xcx"
+          ]
+        },
+        {
+          "names": [
+            "Kesha"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -51,6 +76,22 @@
       "tracks": [
         "6064",
         "6065"
+      ]
+    },
+    {
+      "name": "Charli xcx",
+      "targetId": "Charli xcx",
+      "trackCount": 1,
+      "tracks": [
+        "14671"
+      ]
+    },
+    {
+      "name": "Finn Keane",
+      "targetId": "Finn Keane",
+      "trackCount": 1,
+      "tracks": [
+        "14671"
       ]
     }
   ]
