@@ -1,6 +1,6 @@
 {
   "source": "Pat Metheny",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "5483",
@@ -18,6 +18,51 @@
         {
           "names": [
             "David Bowie"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14712",
+      "names": [
+        "A Night Away"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Quartet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Pat Metheny"
+          ]
+        },
+        {
+          "names": [
+            "Brad Mehldau"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14717",
+      "names": [
+        "Five Months from Midnight"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Pilgrimage"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Brecker"
           ]
         }
       ]
@@ -54,6 +99,55 @@
       "trackCount": 1,
       "tracks": [
         "5483"
+      ]
+    },
+    {
+      "name": "Brad Mehldau",
+      "targetId": "Brad Mehldau",
+      "trackCount": 2,
+      "tracks": [
+        "14712",
+        "14717"
+      ]
+    },
+    {
+      "name": "Larry Grenadier",
+      "targetId": "Larry Grenadier",
+      "trackCount": 1,
+      "tracks": [
+        "14712"
+      ]
+    },
+    {
+      "name": "Jeff Ballard",
+      "targetId": "Jeff Ballard",
+      "trackCount": 1,
+      "tracks": [
+        "14712"
+      ]
+    },
+    {
+      "name": "Michael Brecker",
+      "targetId": "Michael Brecker",
+      "trackCount": 1,
+      "tracks": [
+        "14717"
+      ]
+    },
+    {
+      "name": "John Patitucci",
+      "targetId": "John Patitucci",
+      "trackCount": 1,
+      "tracks": [
+        "14717"
+      ]
+    },
+    {
+      "name": "Jack DeJohnette",
+      "targetId": "Jack DeJohnette",
+      "trackCount": 1,
+      "tracks": [
+        "14717"
       ]
     }
   ]

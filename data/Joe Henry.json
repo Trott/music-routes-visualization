@@ -1,6 +1,6 @@
 {
   "source": "Joe Henry",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "14427",
@@ -21,6 +21,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14711",
+      "names": [
+        "Stop"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Scar"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joe Henry"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -38,6 +58,22 @@
       "trackCount": 1,
       "tracks": [
         "14427"
+      ]
+    },
+    {
+      "name": "Brad Mehldau",
+      "targetId": "Brad Mehldau",
+      "trackCount": 1,
+      "tracks": [
+        "14711"
+      ]
+    },
+    {
+      "name": "Brian Blade",
+      "targetId": "Brian Blade",
+      "trackCount": 1,
+      "tracks": [
+        "14711"
       ]
     }
   ]

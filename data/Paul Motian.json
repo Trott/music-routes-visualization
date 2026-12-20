@@ -1,6 +1,6 @@
 {
   "source": "Paul Motian",
-  "trackCount": 11,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "13535",
@@ -221,6 +221,41 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14713",
+      "names": [
+        "Lover Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live at Birdland"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lee Konitz"
+          ]
+        },
+        {
+          "names": [
+            "Brad Mehldau"
+          ]
+        },
+        {
+          "names": [
+            "Charlie Haden"
+          ]
+        },
+        {
+          "names": [
+            "Paul Motian"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -307,9 +342,10 @@
     {
       "name": "Charlie Haden",
       "targetId": "Charlie Haden",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13535"
+        "13535",
+        "14713"
       ]
     },
     {
@@ -344,6 +380,22 @@
         "13855",
         "13856",
         "13857"
+      ]
+    },
+    {
+      "name": "Brad Mehldau",
+      "targetId": "Brad Mehldau",
+      "trackCount": 1,
+      "tracks": [
+        "14713"
+      ]
+    },
+    {
+      "name": "Lee Konitz",
+      "targetId": "Lee Konitz",
+      "trackCount": 1,
+      "tracks": [
+        "14713"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Jeff Ballard",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "9193",
@@ -15,6 +15,31 @@
         }
       ],
       "artists": [
+        {
+          "names": [
+            "Brad Mehldau"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14712",
+      "names": [
+        "A Night Away"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Quartet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Pat Metheny"
+          ]
+        },
         {
           "names": [
             "Brad Mehldau"
@@ -43,17 +68,27 @@
     {
       "name": "Brad Mehldau",
       "targetId": "Brad Mehldau",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9193"
+        "9193",
+        "14712"
       ]
     },
     {
       "name": "Larry Grenadier",
       "targetId": "Larry Grenadier",
+      "trackCount": 2,
+      "tracks": [
+        "9193",
+        "14712"
+      ]
+    },
+    {
+      "name": "Pat Metheny",
+      "targetId": "Pat Metheny",
       "trackCount": 1,
       "tracks": [
-        "9193"
+        "14712"
       ]
     }
   ]

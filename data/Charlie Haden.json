@@ -1,6 +1,6 @@
 {
   "source": "Charlie Haden",
-  "trackCount": 9,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "659",
@@ -171,6 +171,61 @@
         {
           "names": [
             "Liberation Music Orchestra"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charlie Haden"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14713",
+      "names": [
+        "Lover Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live at Birdland"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lee Konitz"
+          ]
+        },
+        {
+          "names": [
+            "Brad Mehldau"
+          ]
+        },
+        {
+          "names": [
+            "Charlie Haden"
+          ]
+        },
+        {
+          "names": [
+            "Paul Motian"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14716",
+      "names": [
+        "Prism"
+      ],
+      "releases": [
+        {
+          "names": [
+            "American Dreams"
           ]
         }
       ],
@@ -456,9 +511,43 @@
     {
       "name": "Paul Motian",
       "targetId": "Paul Motian",
+      "trackCount": 2,
+      "tracks": [
+        "13535",
+        "14713"
+      ]
+    },
+    {
+      "name": "Brad Mehldau",
+      "targetId": "Brad Mehldau",
+      "trackCount": 2,
+      "tracks": [
+        "14713",
+        "14716"
+      ]
+    },
+    {
+      "name": "Lee Konitz",
+      "targetId": "Lee Konitz",
       "trackCount": 1,
       "tracks": [
-        "13535"
+        "14713"
+      ]
+    },
+    {
+      "name": "Michael Brecker",
+      "targetId": "Michael Brecker",
+      "trackCount": 1,
+      "tracks": [
+        "14716"
+      ]
+    },
+    {
+      "name": "Brian Blade",
+      "targetId": "Brian Blade",
+      "trackCount": 1,
+      "tracks": [
+        "14716"
       ]
     }
   ]
