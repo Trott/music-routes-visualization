@@ -1,6 +1,6 @@
 {
   "source": "John Darnielle",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "9938",
@@ -21,6 +21,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14954",
+      "names": [
+        "Autoclave"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Heretic Pride"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Mountain Goats"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14955",
+      "names": [
+        "Sax Rohmer #1"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Heretic Pride"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Mountain Goats"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -30,6 +70,49 @@
       "trackCount": 1,
       "tracks": [
         "9938"
+      ]
+    },
+    {
+      "name": "Annie Clark",
+      "targetId": "Annie Clark",
+      "trackCount": 2,
+      "tracks": [
+        "14954",
+        "14955"
+      ]
+    },
+    {
+      "name": "Jon Wurster",
+      "targetId": "Jon Wurster",
+      "trackCount": 2,
+      "tracks": [
+        "14954",
+        "14955"
+      ]
+    },
+    {
+      "name": "Peter Hughes",
+      "targetId": "Peter Hughes (The Mountain Goats)",
+      "trackCount": 2,
+      "tracks": [
+        "14954",
+        "14955"
+      ]
+    },
+    {
+      "name": "Franklin Bruno",
+      "targetId": "Franklin Bruno",
+      "trackCount": 1,
+      "tracks": [
+        "14954"
+      ]
+    },
+    {
+      "name": "Erik Friedlander",
+      "targetId": "Erik Friedlander",
+      "trackCount": 1,
+      "tracks": [
+        "14955"
       ]
     }
   ]
