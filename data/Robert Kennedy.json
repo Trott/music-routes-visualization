@@ -1,0 +1,81 @@
+{
+  "source": "Robert Kennedy",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "14831",
+      "names": [
+        "Wild Bill"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Closer to Home"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Robert Kennedy"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14832",
+      "names": [
+        "Big Shoes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Big Shoes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Robert Kennedy Trio"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Cody Rhodes",
+      "targetId": "Cody Rhodes",
+      "trackCount": 2,
+      "tracks": [
+        "14831",
+        "14832"
+      ]
+    },
+    {
+      "name": "Terrence Brewer",
+      "targetId": "Terrence Brewer",
+      "trackCount": 1,
+      "tracks": [
+        "14831"
+      ]
+    },
+    {
+      "name": "Ben Torres",
+      "targetId": "Ben Torres",
+      "trackCount": 1,
+      "tracks": [
+        "14831"
+      ]
+    },
+    {
+      "name": "Mason Razavi",
+      "targetId": "Mason Razavi",
+      "trackCount": 1,
+      "tracks": [
+        "14832"
+      ]
+    }
+  ]
+}
