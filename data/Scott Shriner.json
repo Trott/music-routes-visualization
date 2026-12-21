@@ -1,6 +1,6 @@
 {
   "source": "Scott Shriner",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "8812",
@@ -21,31 +21,59 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14784",
+      "names": [
+        "Africa (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "www.youtube.com/watch?v=EvvHqKljb5Y"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Weezer"
+          ]
+        },
+        {
+          "names": [
+            "\"Weird Al\" Yankovic"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Rivers Cuomo",
       "targetId": "Rivers Cuomo",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8812"
+        "8812",
+        "14784"
       ]
     },
     {
       "name": "Brian Bell",
       "targetId": "Brian Bell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8812"
+        "8812",
+        "14784"
       ]
     },
     {
       "name": "Patrick Wilson",
       "targetId": "Patrick Wilson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8812"
+        "8812",
+        "14784"
       ]
     },
     {
@@ -54,6 +82,14 @@
       "trackCount": 1,
       "tracks": [
         "8812"
+      ]
+    },
+    {
+      "name": "\"Weird Al\" Yankovic",
+      "targetId": "\"Weird Al\" Yankovic",
+      "trackCount": 1,
+      "tracks": [
+        "14784"
       ]
     }
   ]

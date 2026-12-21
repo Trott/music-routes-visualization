@@ -1,6 +1,6 @@
 {
   "source": "Jared Reynolds",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "3458",
@@ -41,6 +41,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14773",
+      "names": [
+        "Time"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Songs for Silverman"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ben Folds"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -63,10 +83,11 @@
     {
       "name": "Ben Folds",
       "targetId": "Ben Folds",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "3458",
-        "9185"
+        "9185",
+        "14773"
       ]
     },
     {
@@ -131,6 +152,22 @@
       "trackCount": 1,
       "tracks": [
         "9185"
+      ]
+    },
+    {
+      "name": "\"Weird Al\" Yankovic",
+      "targetId": "\"Weird Al\" Yankovic",
+      "trackCount": 1,
+      "tracks": [
+        "14773"
+      ]
+    },
+    {
+      "name": "Lindsay Jamieson",
+      "targetId": "Lindsay Jamieson",
+      "trackCount": 1,
+      "tracks": [
+        "14773"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Kyle Gass",
-  "trackCount": 3,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "4060",
@@ -61,6 +61,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14785",
+      "names": [
+        "Rock Is Dead (Comedy Bang! Bang!)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "www.youtube.com/watch?v=x7x5W54u52I"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tenacious D"
+          ]
+        },
+        {
+          "names": [
+            "\"Weird Al\" Yankovic"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -100,11 +125,12 @@
     {
       "name": "Jack Black",
       "targetId": "Jack Black",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "4060",
         "4061",
-        "12472"
+        "12472",
+        "14785"
       ]
     },
     {
@@ -138,6 +164,14 @@
       "trackCount": 1,
       "tracks": [
         "12472"
+      ]
+    },
+    {
+      "name": "\"Weird Al\" Yankovic",
+      "targetId": "\"Weird Al\" Yankovic",
+      "trackCount": 1,
+      "tracks": [
+        "14785"
       ]
     }
   ]

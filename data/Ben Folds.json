@@ -1,6 +1,6 @@
 {
   "source": "Ben Folds",
-  "trackCount": 21,
+  "trackCount": 23,
   "tracks": [
     {
       "_id": "26",
@@ -421,6 +421,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "14771",
+      "names": [
+        "Why Does This Always Happen to Me?"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Poodle Hat"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "\"Weird Al\" Yankovic"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14773",
+      "names": [
+        "Time"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Songs for Silverman"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ben Folds"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -498,9 +538,10 @@
     {
       "name": "Lindsay Jamieson",
       "targetId": "Lindsay Jamieson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "33"
+        "33",
+        "14773"
       ]
     },
     {
@@ -541,10 +582,11 @@
     {
       "name": "Jared Reynolds",
       "targetId": "Jared Reynolds",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "3458",
-        "9185"
+        "9185",
+        "14773"
       ]
     },
     {
@@ -740,6 +782,31 @@
       "trackCount": 1,
       "tracks": [
         "9188"
+      ]
+    },
+    {
+      "name": "\"Weird Al\" Yankovic",
+      "targetId": "\"Weird Al\" Yankovic",
+      "trackCount": 2,
+      "tracks": [
+        "14771",
+        "14773"
+      ]
+    },
+    {
+      "name": "Jon \"Bermuda\" Schwartz",
+      "targetId": "Jon \"Bermuda\" Schwartz",
+      "trackCount": 1,
+      "tracks": [
+        "14771"
+      ]
+    },
+    {
+      "name": "Steve Jay",
+      "targetId": "Steve Jay",
+      "trackCount": 1,
+      "tracks": [
+        "14771"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Brad Buxer",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "6410",
@@ -18,6 +18,26 @@
         {
           "names": [
             "Michael Jackson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "14768",
+      "names": [
+        "Jurassic Park"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Alapalooza"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "\"Weird Al\" Yankovic"
           ]
         }
       ]
@@ -86,6 +106,22 @@
       "trackCount": 1,
       "tracks": [
         "6410"
+      ]
+    },
+    {
+      "name": "\"Weird Al\" Yankovic",
+      "targetId": "\"Weird Al\" Yankovic",
+      "trackCount": 1,
+      "tracks": [
+        "14768"
+      ]
+    },
+    {
+      "name": "Sandy Berman",
+      "targetId": "Sandy Berman",
+      "trackCount": 1,
+      "tracks": [
+        "14768"
       ]
     }
   ]
