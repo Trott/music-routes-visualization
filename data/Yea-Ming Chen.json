@@ -1,6 +1,6 @@
 {
   "source": "Yea-Ming Chen",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "6007",
@@ -21,15 +21,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15027",
+      "names": [
+        "Your Room"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Anna Hillburg"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Anna Hillburg"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Greg Ashley",
       "targetId": "Greg Ashley",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "6007"
+        "6007",
+        "15027"
       ]
     },
     {
@@ -46,6 +67,22 @@
       "trackCount": 1,
       "tracks": [
         "6007"
+      ]
+    },
+    {
+      "name": "Anna Hillburg",
+      "targetId": "Anna Hillburg",
+      "trackCount": 1,
+      "tracks": [
+        "15027"
+      ]
+    },
+    {
+      "name": "Logan Kroeber",
+      "targetId": "Logan Kroeber",
+      "trackCount": 1,
+      "tracks": [
+        "15027"
       ]
     }
   ]

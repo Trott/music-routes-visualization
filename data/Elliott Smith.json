@@ -1,6 +1,6 @@
 {
   "source": "Elliott Smith",
-  "trackCount": 3,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "13",
@@ -61,26 +61,48 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15065",
+      "names": [
+        "Wake"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Yellow No. 5"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Heatmiser"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Tony Lash",
       "targetId": "Tony Lash",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "13",
         "13490",
-        "13491"
+        "13491",
+        "15065"
       ]
     },
     {
       "name": "Neil Gust",
       "targetId": "Neil Gust",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13",
-        "13490"
+        "13490",
+        "15065"
       ]
     },
     {
@@ -98,6 +120,14 @@
       "trackCount": 1,
       "tracks": [
         "13"
+      ]
+    },
+    {
+      "name": "Brandt Peterson",
+      "targetId": "Brandt Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "15065"
       ]
     }
   ]

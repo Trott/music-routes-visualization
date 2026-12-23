@@ -1,0 +1,65 @@
+{
+  "source": "Ratty Scurvics",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15041",
+      "names": [
+        "The Ghosts Are Watching Me On Parade"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ghosts Are Watching"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Stoo Odom"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15044",
+      "names": [
+        "I'm Against It"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ghosts Are Watching"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Stoo Odom"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Stoo Odom",
+      "targetId": "Stoo Odom",
+      "trackCount": 2,
+      "tracks": [
+        "15041",
+        "15044"
+      ]
+    },
+    {
+      "name": "Jonathan Freilich",
+      "targetId": "Jonathan Freilich",
+      "trackCount": 1,
+      "tracks": [
+        "15044"
+      ]
+    }
+  ]
+}
