@@ -1,6 +1,6 @@
 {
   "source": "Chase Jackson",
-  "trackCount": 1,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "14554",
@@ -21,23 +21,131 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15342",
+      "names": [
+        "Broken Doors"
+      ],
+      "releases": [
+        {
+          "names": [
+            "There's Something There"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Reyes & Wirtschafter"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15343",
+      "names": [
+        "Not Gonna Smile"
+      ],
+      "releases": [
+        {
+          "names": [
+            "There's Something There"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Reyes & Wirtschafter"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15344",
+      "names": [
+        "Over and On"
+      ],
+      "releases": [
+        {
+          "names": [
+            "There's Something There"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Reyes & Wirtschafter"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15345",
+      "names": [
+        "Richmond Line"
+      ],
+      "releases": [
+        {
+          "names": [
+            "There's Something There"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Reyes & Wirtschafter"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15346",
+      "names": [
+        "sideways"
+      ],
+      "releases": [
+        {
+          "names": [
+            "behind my eyes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lalin St Juste"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Eli Wirtschafter",
       "targetId": "Eli Wirtschafter",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "14554"
+        "14554",
+        "15342",
+        "15343",
+        "15344",
+        "15345"
       ]
     },
     {
       "name": "Danny Reyes",
       "targetId": "Danny Reyes",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "14554"
+        "14554",
+        "15342",
+        "15343",
+        "15344",
+        "15345"
       ]
     },
     {
@@ -51,9 +159,64 @@
     {
       "name": "James Small",
       "targetId": "James Small",
+      "trackCount": 4,
+      "tracks": [
+        "14554",
+        "15343",
+        "15344",
+        "15345"
+      ]
+    },
+    {
+      "name": "Dylan Mattingly",
+      "targetId": "Dylan Mattingly",
+      "trackCount": 3,
+      "tracks": [
+        "15342",
+        "15343",
+        "15344"
+      ]
+    },
+    {
+      "name": "Benny Amon",
+      "targetId": "Benny Amon",
       "trackCount": 1,
       "tracks": [
-        "14554"
+        "15342"
+      ]
+    },
+    {
+      "name": "Ram Dass Khalsa",
+      "targetId": "Ram Dass Khalsa",
+      "trackCount": 3,
+      "tracks": [
+        "15342",
+        "15344",
+        "15345"
+      ]
+    },
+    {
+      "name": "Marnina Wirtschafter",
+      "targetId": "Marnina Wirtschafter",
+      "trackCount": 1,
+      "tracks": [
+        "15345"
+      ]
+    },
+    {
+      "name": "Lalin St Juste",
+      "targetId": "Lalin St Juste",
+      "trackCount": 1,
+      "tracks": [
+        "15346"
+      ]
+    },
+    {
+      "name": "Kevin McCann",
+      "targetId": "Kevin McCann",
+      "trackCount": 1,
+      "tracks": [
+        "15346"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Christopher Lautz",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "14552",
@@ -41,6 +41,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15399",
+      "names": [
+        "What You Gonna Do"
+      ],
+      "releases": [
+        {
+          "names": [
+            "We Lost Our Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hansi"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -64,10 +84,11 @@
     {
       "name": "Jeremy Hainline",
       "targetId": "Jeremy Hainline",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14552",
-        "14553"
+        "14553",
+        "15399"
       ]
     },
     {
@@ -169,9 +190,26 @@
     {
       "name": "Hansi Armentrout",
       "targetId": "Hansi Armentrout",
+      "trackCount": 2,
+      "tracks": [
+        "14553",
+        "15399"
+      ]
+    },
+    {
+      "name": "Ian Miller",
+      "targetId": "Ian Miller",
       "trackCount": 1,
       "tracks": [
-        "14553"
+        "15399"
+      ]
+    },
+    {
+      "name": "Ryan Manley",
+      "targetId": "Ryan Manley",
+      "trackCount": 1,
+      "tracks": [
+        "15399"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Jeremy Hainline",
-  "trackCount": 3,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "14533",
@@ -61,6 +61,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15389",
+      "names": [
+        "All Your Life"
+      ],
+      "releases": [
+        {
+          "names": [
+            "sis * boom * bah"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Quivers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15399",
+      "names": [
+        "What You Gonna Do"
+      ],
+      "releases": [
+        {
+          "names": [
+            "We Lost Our Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hansi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15400",
+      "names": [
+        "ER Lights"
+      ],
+      "releases": [
+        {
+          "names": [
+            "We Lost Our Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hansi"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -77,9 +137,10 @@
     {
       "name": "Conor Thompson",
       "targetId": "Conor Thompson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14533"
+        "14533",
+        "15389"
       ]
     },
     {
@@ -93,18 +154,20 @@
     {
       "name": "Peter Harb",
       "targetId": "Peter Harb",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14552"
+        "14552",
+        "15389"
       ]
     },
     {
       "name": "Christopher Lautz",
       "targetId": "Christopher Lautz",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14552",
-        "14553"
+        "14553",
+        "15399"
       ]
     },
     {
@@ -206,9 +269,53 @@
     {
       "name": "Hansi Armentrout",
       "targetId": "Hansi Armentrout",
+      "trackCount": 3,
+      "tracks": [
+        "14553",
+        "15399",
+        "15400"
+      ]
+    },
+    {
+      "name": "Colin Daly",
+      "targetId": "Colin Daly",
       "trackCount": 1,
       "tracks": [
-        "14553"
+        "15389"
+      ]
+    },
+    {
+      "name": "Mike Griffin",
+      "targetId": "Mike Griffin",
+      "trackCount": 1,
+      "tracks": [
+        "15389"
+      ]
+    },
+    {
+      "name": "Ian Miller",
+      "targetId": "Ian Miller",
+      "trackCount": 2,
+      "tracks": [
+        "15399",
+        "15400"
+      ]
+    },
+    {
+      "name": "Ryan Manley",
+      "targetId": "Ryan Manley",
+      "trackCount": 2,
+      "tracks": [
+        "15399",
+        "15400"
+      ]
+    },
+    {
+      "name": "Ben Adrian",
+      "targetId": "Ben Adrian",
+      "trackCount": 1,
+      "tracks": [
+        "15400"
       ]
     }
   ]

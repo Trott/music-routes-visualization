@@ -1,6 +1,6 @@
 {
   "source": "Richard Turgeon",
-  "trackCount": 3,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "15037",
@@ -61,6 +61,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15392",
+      "names": [
+        "Goodbye to Summer"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Campfire Songs"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richard Turgeon"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15409",
+      "names": [
+        "7 Stories"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Rough Around the Edges"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richard Turgeon"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15410",
+      "names": [
+        "Frostbites"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In Between the Spaces"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richard Turgeon"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -72,6 +132,40 @@
         "15037",
         "15038",
         "15039"
+      ]
+    },
+    {
+      "name": "Ron Guensche",
+      "targetId": "Ron Guensche",
+      "trackCount": 3,
+      "tracks": [
+        "15392",
+        "15409",
+        "15410"
+      ]
+    },
+    {
+      "name": "Tommy Carmine",
+      "targetId": "Tommy Carmine",
+      "trackCount": 1,
+      "tracks": [
+        "15392"
+      ]
+    },
+    {
+      "name": "Eric Salk",
+      "targetId": "Eric Salk",
+      "trackCount": 1,
+      "tracks": [
+        "15409"
+      ]
+    },
+    {
+      "name": "Adam Wayne",
+      "targetId": "Adam Wayne",
+      "trackCount": 1,
+      "tracks": [
+        "15410"
       ]
     }
   ]
