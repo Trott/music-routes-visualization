@@ -1,11 +1,31 @@
 {
   "source": "Jeremy Curtis",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "14691",
       "names": [
         "EXPLICIT - Lick my Love Pump"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Impossible Girl"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Kim Boekbinder"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15214",
+      "names": [
+        "Tinkerbell"
       ],
       "releases": [
         {
@@ -27,17 +47,19 @@
     {
       "name": "Kim Boekbinder",
       "targetId": "Kim Boekbinder",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14691"
+        "14691",
+        "15214"
       ]
     },
     {
       "name": "Michael Lewis",
       "targetId": "Michael Lewis",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14691"
+        "14691",
+        "15214"
       ]
     },
     {
@@ -46,6 +68,14 @@
       "trackCount": 1,
       "tracks": [
         "14691"
+      ]
+    },
+    {
+      "name": "Sean Slade",
+      "targetId": "Sean Slade",
+      "trackCount": 1,
+      "tracks": [
+        "15214"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Stephen Taylor Arvizu Hodges",
-  "trackCount": 10,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "8851",
@@ -201,6 +201,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15156",
+      "names": [
+        "Hold On"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15157",
+      "names": [
+        "Get Behind the Mule"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -219,7 +259,7 @@
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 8,
+      "trackCount": 10,
       "tracks": [
         "8851",
         "8852",
@@ -228,7 +268,9 @@
         "8857",
         "8859",
         "8865",
-        "8866"
+        "8866",
+        "15156",
+        "15157"
       ]
     },
     {
@@ -251,15 +293,16 @@
     {
       "name": "Smokey Hormel",
       "targetId": "Smokey Hormel",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13387"
+        "13387",
+        "15157"
       ]
     },
     {
       "name": "Larry Taylor",
       "targetId": "Larry Taylor",
-      "trackCount": 9,
+      "trackCount": 11,
       "tracks": [
         "8851",
         "8853",
@@ -269,7 +312,9 @@
         "8861",
         "8865",
         "8866",
-        "13387"
+        "13387",
+        "15156",
+        "15157"
       ]
     },
     {
@@ -291,13 +336,14 @@
     {
       "name": "Marc Ribot",
       "targetId": "Marc Ribot",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "8851",
         "8852",
         "8853",
         "8854",
-        "8857"
+        "8857",
+        "15156"
       ]
     },
     {
@@ -390,6 +436,22 @@
       "trackCount": 1,
       "tracks": [
         "13387"
+      ]
+    },
+    {
+      "name": "Joe Gore",
+      "targetId": "Joe Gore",
+      "trackCount": 1,
+      "tracks": [
+        "15156"
+      ]
+    },
+    {
+      "name": "Charlie Musselwhite",
+      "targetId": "Charlie Musselwhite",
+      "trackCount": 1,
+      "tracks": [
+        "15157"
       ]
     }
   ]

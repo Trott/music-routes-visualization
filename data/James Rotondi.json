@@ -1,11 +1,51 @@
 {
   "source": "James Rotondi",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "14694",
       "names": [
         "Voluptuous Misery"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Electric Verdeland, Vol. 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grassy Knoll"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15336",
+      "names": [
+        "Car In Reverse"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Electric Verdeland, Vol. 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Grassy Knoll"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15339",
+      "names": [
+        "The Camera Is On You"
       ],
       "releases": [
         {
@@ -27,9 +67,11 @@
     {
       "name": "Nolan Green",
       "targetId": "Nolan Green",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "14694"
+        "14694",
+        "15336",
+        "15339"
       ]
     },
     {
@@ -38,6 +80,30 @@
       "trackCount": 1,
       "tracks": [
         "14694"
+      ]
+    },
+    {
+      "name": "Vernon Reid",
+      "targetId": "Vernon Reid",
+      "trackCount": 1,
+      "tracks": [
+        "15336"
+      ]
+    },
+    {
+      "name": "Ann Courtney",
+      "targetId": "Ann Courtney",
+      "trackCount": 1,
+      "tracks": [
+        "15336"
+      ]
+    },
+    {
+      "name": "Brad Houser",
+      "targetId": "Brad Houser",
+      "trackCount": 1,
+      "tracks": [
+        "15339"
       ]
     }
   ]

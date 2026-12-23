@@ -1,6 +1,6 @@
 {
   "source": "Joe Marquez",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "15019",
@@ -18,6 +18,46 @@
         {
           "names": [
             "Bracket"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15316",
+      "names": [
+        "Earth Died Screaming"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bone Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15317",
+      "names": [
+        "Murder in the Red Barn"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bone Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
           ]
         }
       ]
@@ -94,6 +134,40 @@
       "trackCount": 1,
       "tracks": [
         "15019"
+      ]
+    },
+    {
+      "name": "Tom Waits",
+      "targetId": "Tom Waits",
+      "trackCount": 2,
+      "tracks": [
+        "15316",
+        "15317"
+      ]
+    },
+    {
+      "name": "Kathleen Brennan",
+      "targetId": "Kathleen Brennan",
+      "trackCount": 1,
+      "tracks": [
+        "15316"
+      ]
+    },
+    {
+      "name": "Les Claypool",
+      "targetId": "Les Claypool",
+      "trackCount": 1,
+      "tracks": [
+        "15316"
+      ]
+    },
+    {
+      "name": "Larry Taylor",
+      "targetId": "Larry Taylor",
+      "trackCount": 2,
+      "tracks": [
+        "15316",
+        "15317"
       ]
     }
   ]

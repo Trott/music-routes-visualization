@@ -1,6 +1,6 @@
 {
   "source": "Jake Brown",
-  "trackCount": 2,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "15012",
@@ -41,6 +41,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15106",
+      "names": [
+        "Give It Time"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Change in the Weather"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Lindell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15107",
+      "names": [
+        "Two Bit Town"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Change in the Weather"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Lindell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15108",
+      "names": [
+        "Feel Like I Do"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Change in the Weather"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Lindell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15109",
+      "names": [
+        "Sad But True"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Change in the Weather"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Lindell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15110",
+      "names": [
+        "Uncle John"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Change in the Weather"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Lindell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -65,37 +165,46 @@
     {
       "name": "Jason Parfait",
       "targetId": "Jason Parfait",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "15012",
-        "15014"
+        "15014",
+        "15106"
       ]
     },
     {
       "name": "Eric Lindell",
       "targetId": "Eric Lindell",
-      "trackCount": 2,
+      "trackCount": 7,
       "tracks": [
         "15012",
-        "15014"
+        "15014",
+        "15106",
+        "15107",
+        "15108",
+        "15109",
+        "15110"
       ]
     },
     {
       "name": "Steve Froberg",
       "targetId": "Steve Froberg",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "15012",
-        "15014"
+        "15014",
+        "15106",
+        "15108"
       ]
     },
     {
       "name": "Harold Brown",
       "targetId": "Harold Brown",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "15012",
-        "15014"
+        "15014",
+        "15106"
       ]
     },
     {
@@ -109,9 +218,96 @@
     {
       "name": "Randy Dzielak",
       "targetId": "Randy Dzielak",
+      "trackCount": 2,
+      "tracks": [
+        "15014",
+        "15106"
+      ]
+    },
+    {
+      "name": "Jerry Plaisance",
+      "targetId": "Jerry Plaisance",
       "trackCount": 1,
       "tracks": [
-        "15014"
+        "15106"
+      ]
+    },
+    {
+      "name": "Greg Izor",
+      "targetId": "Greg Izor",
+      "trackCount": 1,
+      "tracks": [
+        "15106"
+      ]
+    },
+    {
+      "name": "Delisha Adams",
+      "targetId": "Delisha Adams",
+      "trackCount": 1,
+      "tracks": [
+        "15106"
+      ]
+    },
+    {
+      "name": "Raychell Richard",
+      "targetId": "Raychell Richard",
+      "trackCount": 1,
+      "tracks": [
+        "15106"
+      ]
+    },
+    {
+      "name": "Aaron Wilkinson",
+      "targetId": "Aaron Wilkinson",
+      "trackCount": 3,
+      "tracks": [
+        "15107",
+        "15109",
+        "15110"
+      ]
+    },
+    {
+      "name": "Ivan Neville",
+      "targetId": "Ivan Neville",
+      "trackCount": 2,
+      "tracks": [
+        "15107",
+        "15109"
+      ]
+    },
+    {
+      "name": "Andy J. Forest",
+      "targetId": "Andy J. Forest",
+      "trackCount": 2,
+      "tracks": [
+        "15107",
+        "15110"
+      ]
+    },
+    {
+      "name": "Shannon McNally",
+      "targetId": "Shannon McNally",
+      "trackCount": 2,
+      "tracks": [
+        "15107",
+        "15110"
+      ]
+    },
+    {
+      "name": "Jake Mackey",
+      "targetId": "Jake Mackey",
+      "trackCount": 1,
+      "tracks": [
+        "15108"
+      ]
+    },
+    {
+      "name": "Chris Mule",
+      "targetId": "Chris Mule",
+      "trackCount": 2,
+      "tracks": [
+        "15109",
+        "15110"
       ]
     }
   ]

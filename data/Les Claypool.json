@@ -1,6 +1,6 @@
 {
   "source": "Les Claypool",
-  "trackCount": 37,
+  "trackCount": 43,
   "tracks": [
     {
       "_id": "147",
@@ -741,6 +741,126 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15153",
+      "names": [
+        "Satisfied"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15155",
+      "names": [
+        "Big in Japan"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15175",
+      "names": [
+        "Hoist That Rag"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Real Gone"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15177",
+      "names": [
+        "Shake It"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Real Gone"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15184",
+      "names": [
+        "Baby Gonna Leave Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Real Gone"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15316",
+      "names": [
+        "Earth Died Screaming"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bone Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -755,9 +875,13 @@
     {
       "name": "Brain",
       "targetId": "Brain",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "147"
+        "147",
+        "15155",
+        "15175",
+        "15177",
+        "15184"
       ]
     },
     {
@@ -811,7 +935,7 @@
     {
       "name": "Larry Lalonde",
       "targetId": "Larry Lalonde",
-      "trackCount": 13,
+      "trackCount": 14,
       "tracks": [
         "4090",
         "4091",
@@ -825,7 +949,8 @@
         "4099",
         "4100",
         "4101",
-        "4102"
+        "4102",
+        "15155"
       ]
     },
     {
@@ -918,6 +1043,130 @@
         "13466",
         "13467",
         "13468"
+      ]
+    },
+    {
+      "name": "Tom Waits",
+      "targetId": "Tom Waits",
+      "trackCount": 6,
+      "tracks": [
+        "15153",
+        "15155",
+        "15175",
+        "15177",
+        "15184",
+        "15316"
+      ]
+    },
+    {
+      "name": "Marc Ribot",
+      "targetId": "Marc Ribot",
+      "trackCount": 4,
+      "tracks": [
+        "15153",
+        "15175",
+        "15177",
+        "15184"
+      ]
+    },
+    {
+      "name": "Clint Maedgen",
+      "targetId": "Clint Maedgen",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Casey Waits",
+      "targetId": "Casey Waits",
+      "trackCount": 3,
+      "tracks": [
+        "15153",
+        "15175",
+        "15177"
+      ]
+    },
+    {
+      "name": "Charlie Musselwhite",
+      "targetId": "Charlie Musselwhite",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Patrick Warren",
+      "targetId": "Patrick Warren",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Keith Richards",
+      "targetId": "Keith Richards",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Gino Robair",
+      "targetId": "Gino Robair",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Ralph Carney",
+      "targetId": "Ralph Carney",
+      "trackCount": 1,
+      "tracks": [
+        "15155"
+      ]
+    },
+    {
+      "name": "Mark Howard",
+      "targetId": "Mark Howard",
+      "trackCount": 1,
+      "tracks": [
+        "15177"
+      ]
+    },
+    {
+      "name": "Larry Taylor",
+      "targetId": "Larry Taylor",
+      "trackCount": 3,
+      "tracks": [
+        "15177",
+        "15184",
+        "15316"
+      ]
+    },
+    {
+      "name": "Trisha Wilson",
+      "targetId": "Trisha Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "15177"
+      ]
+    },
+    {
+      "name": "Kathleen Brennan",
+      "targetId": "Kathleen Brennan",
+      "trackCount": 1,
+      "tracks": [
+        "15316"
+      ]
+    },
+    {
+      "name": "Joe Marquez",
+      "targetId": "Joe Marquez",
+      "trackCount": 1,
+      "tracks": [
+        "15316"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Gawain Mathews",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "14493",
@@ -11,6 +11,46 @@
         {
           "names": [
             "All Hearts Are Free"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Forest Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15217",
+      "names": [
+        "Baby Don’t Worry (We’ll be All Right)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brighter Day"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Forest Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15332",
+      "names": [
+        "Music Is My Medicine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "No Finish Line"
           ]
         }
       ],
@@ -35,25 +75,53 @@
     {
       "name": "Forest Sun",
       "targetId": "Forest Sun",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "14493"
+        "14493",
+        "15217",
+        "15332"
       ]
     },
     {
       "name": "Lara Louise",
       "targetId": "Lara Louise",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14493"
+        "14493",
+        "15332"
       ]
     },
     {
       "name": "Rob Hooper",
       "targetId": "Rob Hooper",
+      "trackCount": 2,
+      "tracks": [
+        "14493",
+        "15217"
+      ]
+    },
+    {
+      "name": "Ingrid Serban",
+      "targetId": "Ingrid Serban",
       "trackCount": 1,
       "tracks": [
-        "14493"
+        "15217"
+      ]
+    },
+    {
+      "name": "Kelly McFarling",
+      "targetId": "Kelly McFarling",
+      "trackCount": 1,
+      "tracks": [
+        "15217"
+      ]
+    },
+    {
+      "name": "Aaron Kierbel",
+      "targetId": "Aaron Kierbel",
+      "trackCount": 1,
+      "tracks": [
+        "15332"
       ]
     }
   ]

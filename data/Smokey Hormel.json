@@ -1,6 +1,6 @@
 {
   "source": "Smokey Hormel",
-  "trackCount": 6,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "2123",
@@ -121,6 +121,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15157",
+      "names": [
+        "Get Behind the Mule"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15159",
+      "names": [
+        "Pony"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -160,9 +200,11 @@
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "4874"
+        "4874",
+        "15157",
+        "15159"
       ]
     },
     {
@@ -184,9 +226,10 @@
     {
       "name": "Larry Taylor",
       "targetId": "Larry Taylor",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13387"
+        "13387",
+        "15157"
       ]
     },
     {
@@ -296,9 +339,10 @@
     {
       "name": "Stephen Taylor Arvizu Hodges",
       "targetId": "Stephen Taylor Arvizu Hodges",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13387"
+        "13387",
+        "15157"
       ]
     },
     {
@@ -357,6 +401,22 @@
       "trackCount": 1,
       "tracks": [
         "13977"
+      ]
+    },
+    {
+      "name": "Charlie Musselwhite",
+      "targetId": "Charlie Musselwhite",
+      "trackCount": 1,
+      "tracks": [
+        "15157"
+      ]
+    },
+    {
+      "name": "John Hammond Jr.",
+      "targetId": "John Hammond Jr.",
+      "trackCount": 1,
+      "tracks": [
+        "15159"
       ]
     }
   ]

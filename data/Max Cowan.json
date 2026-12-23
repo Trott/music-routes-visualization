@@ -1,6 +1,6 @@
 {
   "source": "Max Cowan",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "14498",
@@ -26,15 +26,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15304",
+      "names": [
+        "Stone Cold Lovin"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Family Business Part 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jazz Mafia"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Adam Theis",
       "targetId": "Adam Theis",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14498"
+        "14498",
+        "15304"
       ]
     },
     {
@@ -48,9 +69,10 @@
     {
       "name": "Daniel Casares",
       "targetId": "Daniel Casares",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14498"
+        "14498",
+        "15304"
       ]
     },
     {
@@ -75,6 +97,30 @@
       "trackCount": 1,
       "tracks": [
         "14498"
+      ]
+    },
+    {
+      "name": "Tiffany Austin",
+      "targetId": "Tiffany Austin",
+      "trackCount": 1,
+      "tracks": [
+        "15304"
+      ]
+    },
+    {
+      "name": "Moorea Dickason",
+      "targetId": "Moorea Dickason",
+      "trackCount": 1,
+      "tracks": [
+        "15304"
+      ]
+    },
+    {
+      "name": "Jamie Moore",
+      "targetId": "Jamie Moore",
+      "trackCount": 1,
+      "tracks": [
+        "15304"
       ]
     }
   ]

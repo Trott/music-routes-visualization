@@ -1,6 +1,6 @@
 {
   "source": "Beau Sorenson",
-  "trackCount": 3,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "14501",
@@ -61,6 +61,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15324",
+      "names": [
+        "Fumes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Periphery"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lapel"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15325",
+      "names": [
+        "Stop Opening the Door"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Periphery"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lapel"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15326",
+      "names": [
+        "Wallpaper"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Periphery"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lapel"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -77,46 +137,84 @@
     {
       "name": "Debbie Neigher",
       "targetId": "Debbie Neigher",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "14501",
         "14502",
-        "14503"
+        "14503",
+        "15324",
+        "15325",
+        "15326"
       ]
     },
     {
       "name": "Cody Rhodes",
       "targetId": "Cody Rhodes",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "14501",
         "14502",
-        "14503"
+        "14503",
+        "15324",
+        "15325",
+        "15326"
       ]
     },
     {
       "name": "Jess Silva",
       "targetId": "Jess Silva",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "14501"
+        "14501",
+        "15324",
+        "15326"
       ]
     },
     {
       "name": "Scott Brown",
       "targetId": "Scott Brown (Lapel bassist)",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14501",
-        "14503"
+        "14503",
+        "15325"
       ]
     },
     {
       "name": "Derek Barber",
       "targetId": "Derek Barber",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "14503"
+        "14503",
+        "15324",
+        "15326"
+      ]
+    },
+    {
+      "name": "Michelle Kwon",
+      "targetId": "Michelle Kwon",
+      "trackCount": 2,
+      "tracks": [
+        "15325",
+        "15326"
+      ]
+    },
+    {
+      "name": "Liana Berube",
+      "targetId": "Liana Berube",
+      "trackCount": 2,
+      "tracks": [
+        "15325",
+        "15326"
+      ]
+    },
+    {
+      "name": "Matthew Szemela",
+      "targetId": "Matthew Szemela",
+      "trackCount": 2,
+      "tracks": [
+        "15325",
+        "15326"
       ]
     }
   ]

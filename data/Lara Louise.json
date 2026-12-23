@@ -1,6 +1,6 @@
 {
   "source": "Lara Louise",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "14493",
@@ -11,6 +11,26 @@
         {
           "names": [
             "All Hearts Are Free"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Forest Sun"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15332",
+      "names": [
+        "Music Is My Medicine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "No Finish Line"
           ]
         }
       ],
@@ -35,9 +55,10 @@
     {
       "name": "Forest Sun",
       "targetId": "Forest Sun",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14493"
+        "14493",
+        "15332"
       ]
     },
     {
@@ -51,9 +72,18 @@
     {
       "name": "Gawain Mathews",
       "targetId": "Gawain Mathews",
+      "trackCount": 2,
+      "tracks": [
+        "14493",
+        "15332"
+      ]
+    },
+    {
+      "name": "Aaron Kierbel",
+      "targetId": "Aaron Kierbel",
       "trackCount": 1,
       "tracks": [
-        "14493"
+        "15332"
       ]
     }
   ]

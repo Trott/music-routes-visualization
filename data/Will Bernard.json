@@ -1,6 +1,6 @@
 {
   "source": "Will Bernard",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13861",
@@ -11,6 +11,26 @@
         {
           "names": [
             "Bad As Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15151",
+      "names": [
+        "Pay Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
           ]
         }
       ],
@@ -35,17 +55,19 @@
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13861"
+        "13861",
+        "15151"
       ]
     },
     {
       "name": "Marc Ribot",
       "targetId": "Marc Ribot",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13861"
+        "13861",
+        "15151"
       ]
     },
     {
@@ -94,6 +116,38 @@
       "trackCount": 1,
       "tracks": [
         "13861"
+      ]
+    },
+    {
+      "name": "David Hidalgo",
+      "targetId": "David Hidalgo",
+      "trackCount": 1,
+      "tracks": [
+        "15151"
+      ]
+    },
+    {
+      "name": "James Whiton",
+      "targetId": "James Whiton",
+      "trackCount": 1,
+      "tracks": [
+        "15151"
+      ]
+    },
+    {
+      "name": "Augie Meyers",
+      "targetId": "Augie Meyers",
+      "trackCount": 1,
+      "tracks": [
+        "15151"
+      ]
+    },
+    {
+      "name": "Gino Robair",
+      "targetId": "Gino Robair",
+      "trackCount": 1,
+      "tracks": [
+        "15151"
       ]
     }
   ]

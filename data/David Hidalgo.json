@@ -1,6 +1,6 @@
 {
   "source": "David Hidalgo",
-  "trackCount": 22,
+  "trackCount": 27,
   "tracks": [
     {
       "_id": "63",
@@ -441,6 +441,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15149",
+      "names": [
+        "Get Lost"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15151",
+      "names": [
+        "Pay Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15152",
+      "names": [
+        "Back in the Crowd"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15172",
+      "names": [
+        "Whistle Down the Wind"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bone Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15211",
+      "names": [
+        "De Paisano A Paisano"
+      ],
+      "releases": [
+        {
+          "names": [
+            "ameri'kana"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Making Movies"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -519,10 +619,11 @@
     {
       "name": "Steve Berlin",
       "targetId": "Steve Berlin",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "2120",
-        "2121"
+        "2121",
+        "15211"
       ]
     },
     {
@@ -555,7 +656,7 @@
     {
       "name": "Patrick Warren",
       "targetId": "Patrick Warren",
-      "trackCount": 17,
+      "trackCount": 18,
       "tracks": [
         "8912",
         "8913",
@@ -573,7 +674,8 @@
         "8925",
         "8926",
         "13860",
-        "13862"
+        "13862",
+        "15149"
       ]
     },
     {
@@ -821,18 +923,20 @@
     {
       "name": "Gino Robair",
       "targetId": "Gino Robair",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13860"
+        "13860",
+        "15151"
       ]
     },
     {
       "name": "Ben Jaffe",
       "targetId": "Ben Jaffe",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13860",
-        "13862"
+        "13862",
+        "15149"
       ]
     },
     {
@@ -847,43 +951,54 @@
     {
       "name": "Marc Ribot",
       "targetId": "Marc Ribot",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "13860"
+        "13860",
+        "15149",
+        "15151",
+        "15152"
       ]
     },
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 2,
+      "trackCount": 6,
       "tracks": [
         "13860",
-        "13862"
+        "13862",
+        "15149",
+        "15151",
+        "15152",
+        "15172"
       ]
     },
     {
       "name": "James Whiton",
       "targetId": "James Whiton",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13860"
+        "13860",
+        "15151",
+        "15152"
       ]
     },
     {
       "name": "Clint Maedgen",
       "targetId": "Clint Maedgen",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13860",
-        "13862"
+        "13862",
+        "15149"
       ]
     },
     {
       "name": "Augie Meyers",
       "targetId": "Augie Meyers",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13860"
+        "13860",
+        "15151"
       ]
     },
     {
@@ -892,6 +1007,87 @@
       "trackCount": 1,
       "tracks": [
         "13862"
+      ]
+    },
+    {
+      "name": "Casey Waits",
+      "targetId": "Casey Waits",
+      "trackCount": 2,
+      "tracks": [
+        "15149",
+        "15152"
+      ]
+    },
+    {
+      "name": "Larry Taylor",
+      "targetId": "Larry Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "15149"
+      ]
+    },
+    {
+      "name": "Will Bernard",
+      "targetId": "Will Bernard",
+      "trackCount": 1,
+      "tracks": [
+        "15151"
+      ]
+    },
+    {
+      "name": "David Phillips",
+      "targetId": "David Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "15172"
+      ]
+    },
+    {
+      "name": "Enrique Chi",
+      "targetId": "Enrique Chi",
+      "trackCount": 1,
+      "tracks": [
+        "15211"
+      ]
+    },
+    {
+      "name": "Juan-Carlos Chaurand",
+      "targetId": "Juan-Carlos Chaurand",
+      "trackCount": 1,
+      "tracks": [
+        "15211"
+      ]
+    },
+    {
+      "name": "Diego Chi",
+      "targetId": "Diego Chi",
+      "trackCount": 1,
+      "tracks": [
+        "15211"
+      ]
+    },
+    {
+      "name": "Andres Chaurand",
+      "targetId": "Andres Chaurand",
+      "trackCount": 1,
+      "tracks": [
+        "15211"
+      ]
+    },
+    {
+      "name": "Ben Yonas",
+      "targetId": "Ben Yonas",
+      "trackCount": 1,
+      "tracks": [
+        "15211"
+      ]
+    },
+    {
+      "name": "Ezgi Karakus",
+      "targetId": "Ezgi Karakus",
+      "trackCount": 1,
+      "tracks": [
+        "15211"
       ]
     }
   ]

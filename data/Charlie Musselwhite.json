@@ -1,6 +1,6 @@
 {
   "source": "Charlie Musselwhite",
-  "trackCount": 2,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "4875",
@@ -41,6 +41,166 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15147",
+      "names": [
+        "Chicago"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15148",
+      "names": [
+        "Raised Right Men"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15153",
+      "names": [
+        "Satisfied"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15157",
+      "names": [
+        "Get Behind the Mule"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15164",
+      "names": [
+        "Chocolate Jesus"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15166",
+      "names": [
+        "Come On Up to the House"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mule Variations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15190",
+      "names": [
+        "God's Away on Business"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blood Money"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15194",
+      "names": [
+        "Starving in the Belly of a Whale"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blood Money"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -56,35 +216,53 @@
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 2,
+      "trackCount": 10,
       "tracks": [
         "4875",
-        "13861"
+        "13861",
+        "15147",
+        "15148",
+        "15153",
+        "15157",
+        "15164",
+        "15166",
+        "15190",
+        "15194"
       ]
     },
     {
       "name": "Larry Taylor",
       "targetId": "Larry Taylor",
-      "trackCount": 1,
+      "trackCount": 7,
       "tracks": [
-        "4875"
+        "4875",
+        "15147",
+        "15148",
+        "15157",
+        "15166",
+        "15190",
+        "15194"
       ]
     },
     {
       "name": "Marc Ribot",
       "targetId": "Marc Ribot",
-      "trackCount": 2,
+      "trackCount": 5,
       "tracks": [
         "4875",
-        "13861"
+        "13861",
+        "15147",
+        "15148",
+        "15153"
       ]
     },
     {
       "name": "Andrew Borger",
       "targetId": "Andrew Borger",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4875"
+        "4875",
+        "15166"
       ]
     },
     {
@@ -106,41 +284,174 @@
     {
       "name": "Flea",
       "targetId": "Flea",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13861"
+        "13861",
+        "15148"
       ]
     },
     {
       "name": "Casey Waits",
       "targetId": "Casey Waits",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15148",
+        "15153"
       ]
     },
     {
       "name": "Keith Richards",
       "targetId": "Keith Richards",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15153"
       ]
     },
     {
       "name": "Clint Maedgen",
       "targetId": "Clint Maedgen",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15153"
       ]
     },
     {
       "name": "Ben Jaffe",
       "targetId": "Ben Jaffe",
+      "trackCount": 2,
+      "tracks": [
+        "13861",
+        "15147"
+      ]
+    },
+    {
+      "name": "Augie Meyers",
+      "targetId": "Augie Meyers",
       "trackCount": 1,
       "tracks": [
-        "13861"
+        "15148"
+      ]
+    },
+    {
+      "name": "Patrick Warren",
+      "targetId": "Patrick Warren",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Gino Robair",
+      "targetId": "Gino Robair",
+      "trackCount": 2,
+      "tracks": [
+        "15153",
+        "15194"
+      ]
+    },
+    {
+      "name": "Les Claypool",
+      "targetId": "Les Claypool",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Stephen Taylor Arvizu Hodges",
+      "targetId": "Stephen Taylor Arvizu Hodges",
+      "trackCount": 1,
+      "tracks": [
+        "15157"
+      ]
+    },
+    {
+      "name": "Smokey Hormel",
+      "targetId": "Smokey Hormel",
+      "trackCount": 1,
+      "tracks": [
+        "15157"
+      ]
+    },
+    {
+      "name": "Greg Cohen",
+      "targetId": "Greg Cohen",
+      "trackCount": 1,
+      "tracks": [
+        "15164"
+      ]
+    },
+    {
+      "name": "Ralph Carney",
+      "targetId": "Ralph Carney",
+      "trackCount": 1,
+      "tracks": [
+        "15166"
+      ]
+    },
+    {
+      "name": "Joe Gore",
+      "targetId": "Joe Gore",
+      "trackCount": 2,
+      "tracks": [
+        "15166",
+        "15190"
+      ]
+    },
+    {
+      "name": "Nick Phelps",
+      "targetId": "Nick Phelps",
+      "trackCount": 2,
+      "tracks": [
+        "15166",
+        "15190"
+      ]
+    },
+    {
+      "name": "Colin Stetson",
+      "targetId": "Colin Stetson",
+      "trackCount": 2,
+      "tracks": [
+        "15190",
+        "15194"
+      ]
+    },
+    {
+      "name": "Bent Clausen",
+      "targetId": "Bent Clausen",
+      "trackCount": 1,
+      "tracks": [
+        "15190"
+      ]
+    },
+    {
+      "name": "Stewart Copeland",
+      "targetId": "Stewart Copeland",
+      "trackCount": 1,
+      "tracks": [
+        "15190"
+      ]
+    },
+    {
+      "name": "Matthew Brubeck",
+      "targetId": "Matthew Brubeck",
+      "trackCount": 1,
+      "tracks": [
+        "15194"
+      ]
+    },
+    {
+      "name": "Dawn Harms",
+      "targetId": "Dawn Harms",
+      "trackCount": 1,
+      "tracks": [
+        "15194"
       ]
     }
   ]

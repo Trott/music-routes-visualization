@@ -1,6 +1,6 @@
 {
   "source": "Keith Richards",
-  "trackCount": 128,
+  "trackCount": 132,
   "tracks": [
     {
       "_id": "1781",
@@ -2726,6 +2726,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15147",
+      "names": [
+        "Chicago"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15153",
+      "names": [
+        "Satisfied"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15154",
+      "names": [
+        "Last Leaf"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bad as Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15173",
+      "names": [
+        "That Feel"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bone Machine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Waits"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -3185,12 +3265,16 @@
     {
       "name": "Tom Waits",
       "targetId": "Tom Waits",
-      "trackCount": 4,
+      "trackCount": 8,
       "tracks": [
         "8859",
         "8864",
         "8865",
-        "13861"
+        "13861",
+        "15147",
+        "15153",
+        "15154",
+        "15173"
       ]
     },
     {
@@ -3418,11 +3502,13 @@
     {
       "name": "Larry Taylor",
       "targetId": "Larry Taylor",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "8859",
         "8864",
-        "8865"
+        "8865",
+        "15147",
+        "15173"
       ]
     },
     {
@@ -4016,9 +4102,11 @@
     {
       "name": "Charlie Musselwhite",
       "targetId": "Charlie Musselwhite",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15153"
       ]
     },
     {
@@ -4032,9 +4120,12 @@
     {
       "name": "Marc Ribot",
       "targetId": "Marc Ribot",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15153",
+        "15154"
       ]
     },
     {
@@ -4048,25 +4139,30 @@
     {
       "name": "Casey Waits",
       "targetId": "Casey Waits",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15153"
       ]
     },
     {
       "name": "Clint Maedgen",
       "targetId": "Clint Maedgen",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13861"
+        "13861",
+        "15147",
+        "15153"
       ]
     },
     {
       "name": "Ben Jaffe",
       "targetId": "Ben Jaffe",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13861"
+        "13861",
+        "15147"
       ]
     },
     {
@@ -4114,7 +4210,7 @@
     {
       "name": "Waddy Wachtel",
       "targetId": "Waddy Wachtel",
-      "trackCount": 32,
+      "trackCount": 33,
       "tracks": [
         "14362",
         "14363",
@@ -4147,7 +4243,8 @@
         "14414",
         "14417",
         "14419",
-        "14423"
+        "14423",
+        "15173"
       ]
     },
     {
@@ -5011,6 +5108,46 @@
       "trackCount": 1,
       "tracks": [
         "14628"
+      ]
+    },
+    {
+      "name": "Patrick Warren",
+      "targetId": "Patrick Warren",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Gino Robair",
+      "targetId": "Gino Robair",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "Les Claypool",
+      "targetId": "Les Claypool",
+      "trackCount": 1,
+      "tracks": [
+        "15153"
+      ]
+    },
+    {
+      "name": "James Whiton",
+      "targetId": "James Whiton",
+      "trackCount": 1,
+      "tracks": [
+        "15154"
+      ]
+    },
+    {
+      "name": "David Phillips",
+      "targetId": "David Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "15173"
       ]
     }
   ]
