@@ -1,6 +1,6 @@
 {
   "source": "Mel Blanc",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "5921",
@@ -41,6 +41,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15472",
+      "names": [
+        "In My Merry Oldsmobile"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bing Crosby Sings for the Armed Forces Radio Service"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -74,6 +94,38 @@
       "trackCount": 1,
       "tracks": [
         "5922"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15472"
+      ]
+    },
+    {
+      "name": "Linda Darnell",
+      "targetId": "Linda Darnell",
+      "trackCount": 1,
+      "tracks": [
+        "15472"
+      ]
+    },
+    {
+      "name": "Andy Devine",
+      "targetId": "Andy Devine",
+      "trackCount": 1,
+      "tracks": [
+        "15472"
+      ]
+    },
+    {
+      "name": "Ransom Sherman",
+      "targetId": "Ransom Sherman",
+      "trackCount": 1,
+      "tracks": [
+        "15472"
       ]
     }
   ]

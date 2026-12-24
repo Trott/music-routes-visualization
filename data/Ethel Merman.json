@@ -1,6 +1,6 @@
 {
   "source": "Ethel Merman",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "1496",
@@ -21,6 +21,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15461",
+      "names": [
+        "You're the Top"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Going Hollywood, Vol. 2: 1936-1939"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
+        {
+          "names": [
+            "Ethel Merman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -30,6 +55,14 @@
       "trackCount": 1,
       "tracks": [
         "1496"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15461"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Glen Campbell",
-  "trackCount": 14,
+  "trackCount": 16,
   "tracks": [
     {
       "_id": "49",
@@ -286,6 +286,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15453",
+      "names": [
+        "Still"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bing Crosby Sings the Great Country Hits"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15454",
+      "names": [
+        "Four Walls"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bing Crosby Sings the Great Country Hits"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -473,9 +513,11 @@
     {
       "name": "Bill Pitman",
       "targetId": "Bill Pitman",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "2074"
+        "2074",
+        "15453",
+        "15454"
       ]
     },
     {
@@ -491,12 +533,14 @@
     {
       "name": "Barney Kessel",
       "targetId": "Barney Kessel",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "1046",
         "1048",
         "1050",
-        "12027"
+        "12027",
+        "15453",
+        "15454"
       ]
     },
     {
@@ -582,25 +626,28 @@
     {
       "name": "Ralph Schaeffer",
       "targetId": "Ralph Schaeffer",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1041"
+        "1041",
+        "15453"
       ]
     },
     {
       "name": "Tibor Zelig",
       "targetId": "Tibor Zelig",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1041"
+        "1041",
+        "15453"
       ]
     },
     {
       "name": "Sid Sharp",
       "targetId": "Sid Sharp",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1041"
+        "1041",
+        "15454"
       ]
     },
     {
@@ -738,6 +785,158 @@
       "trackCount": 1,
       "tracks": [
         "2075"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Don Bagley",
+      "targetId": "Don Bagley",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Emil Richards",
+      "targetId": "Emil Richards",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Darrel Terwilliger",
+      "targetId": "Darrel Terwilliger",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Allan Harshman",
+      "targetId": "Allan Harshman",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Hyman Gold",
+      "targetId": "Hyman Gold",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Jesse Ehrlich",
+      "targetId": "Jesse Ehrlich",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Isadore Roman",
+      "targetId": "Isadore Roman",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Victor Arno",
+      "targetId": "Victor Arno",
+      "trackCount": 1,
+      "tracks": [
+        "15454"
+      ]
+    },
+    {
+      "name": "Gene Garf",
+      "targetId": "Gene Garf",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Ed Hall",
+      "targetId": "Ed Hall",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Robert Barene",
+      "targetId": "Robert Barene",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "John DeVoogdt",
+      "targetId": "John DeVoogdt",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Alexander Neiman",
+      "targetId": "Alexander Neiman",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Bill Justis",
+      "targetId": "Bill Justis",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "Elliott Fisher",
+      "targetId": "Elliott Fisher",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
+      ]
+    },
+    {
+      "name": "John Vidor",
+      "targetId": "John Vidor",
+      "trackCount": 2,
+      "tracks": [
+        "15453",
+        "15454"
       ]
     }
   ]

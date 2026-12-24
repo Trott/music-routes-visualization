@@ -1,6 +1,6 @@
 {
   "source": "Perry Como",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "8157",
@@ -35,6 +35,31 @@
         }
       ],
       "artists": [
+        {
+          "names": [
+            "Perry Como"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15467",
+      "names": [
+        "A Dream Is a Wish Your Heart Makes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Chesterfield Radio Time Starring Bing Crosby"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
         {
           "names": [
             "Perry Como"
@@ -122,6 +147,14 @@
       "trackCount": 1,
       "tracks": [
         "13908"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15467"
       ]
     }
   ]

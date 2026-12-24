@@ -1,6 +1,6 @@
 {
   "source": "James Garner",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "9952",
@@ -21,6 +21,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15474",
+      "names": [
+        "Hooray for Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Bing Crosby Show for Oldsmobile (March 2, 1959)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -30,6 +50,22 @@
       "trackCount": 1,
       "tracks": [
         "9952"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15474"
+      ]
+    },
+    {
+      "name": "Jo Stafford",
+      "targetId": "Jo Stafford",
+      "trackCount": 1,
+      "tracks": [
+        "15474"
       ]
     }
   ]

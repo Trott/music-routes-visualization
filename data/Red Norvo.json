@@ -1,6 +1,6 @@
 {
   "source": "Red Norvo",
-  "trackCount": 9,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "1644",
@@ -181,6 +181,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15469",
+      "names": [
+        "Sweet Georgia Brown"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bing Crosby - Out of Nowhere"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
+        {
+          "names": [
+            "Isham Jones and His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -290,6 +315,46 @@
         "1650",
         "1651",
         "1652"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15469"
+      ]
+    },
+    {
+      "name": "Tommy Dorsey",
+      "targetId": "Tommy Dorsey",
+      "trackCount": 1,
+      "tracks": [
+        "15469"
+      ]
+    },
+    {
+      "name": "Mannie Klein",
+      "targetId": "Mannie Klein",
+      "trackCount": 1,
+      "tracks": [
+        "15469"
+      ]
+    },
+    {
+      "name": "Lennie Hayton",
+      "targetId": "Lennie Hayton",
+      "trackCount": 1,
+      "tracks": [
+        "15469"
+      ]
+    },
+    {
+      "name": "Eddie Lang",
+      "targetId": "Eddie Lang",
+      "trackCount": 1,
+      "tracks": [
+        "15469"
       ]
     }
   ]

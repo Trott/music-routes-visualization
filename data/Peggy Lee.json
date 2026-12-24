@@ -1,6 +1,6 @@
 {
   "source": "Peggy Lee",
-  "trackCount": 4,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "1491",
@@ -81,25 +81,71 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15475",
+      "names": [
+        "I Love a Piano"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Bing Crosby Show for Oldsmobile (September 29, 1959)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Frank Sinatra",
       "targetId": "Frank Sinatra",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "1491",
-        "1504"
+        "1504",
+        "15475"
       ]
     },
     {
       "name": "Bing Crosby",
       "targetId": "Bing Crosby",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "6947",
-        "6950"
+        "6950",
+        "15475"
+      ]
+    },
+    {
+      "name": "George Shearing",
+      "targetId": "George Shearing",
+      "trackCount": 1,
+      "tracks": [
+        "15475"
+      ]
+    },
+    {
+      "name": "Joe Bushkin",
+      "targetId": "Joe Bushkin",
+      "trackCount": 1,
+      "tracks": [
+        "15475"
+      ]
+    },
+    {
+      "name": "Paul Smith",
+      "targetId": "Paul Smith",
+      "trackCount": 1,
+      "tracks": [
+        "15475"
       ]
     }
   ]

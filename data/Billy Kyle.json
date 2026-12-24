@@ -1,6 +1,6 @@
 {
   "source": "Billy Kyle",
-  "trackCount": 6,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "8055",
@@ -121,20 +121,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15448",
+      "names": [
+        "Now You Has Jazz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "High Society"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
+        {
+          "names": [
+            "Louis Armstrong"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Louis Armstrong",
       "targetId": "Louis Armstrong",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "8055",
         "8057",
         "8060",
         "8061",
         "8064",
-        "8071"
+        "8071",
+        "15448"
       ]
     },
     {
@@ -213,12 +239,13 @@
     {
       "name": "Trummy Young",
       "targetId": "Trummy Young",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "8055",
         "8057",
         "8061",
-        "8071"
+        "8071",
+        "15448"
       ]
     },
     {
@@ -241,6 +268,38 @@
         "8057",
         "8061",
         "8071"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15448"
+      ]
+    },
+    {
+      "name": "Edmond Hall",
+      "targetId": "Edmond Hall",
+      "trackCount": 1,
+      "tracks": [
+        "15448"
+      ]
+    },
+    {
+      "name": "Arvell Shaw",
+      "targetId": "Arvell Shaw",
+      "trackCount": 1,
+      "tracks": [
+        "15448"
+      ]
+    },
+    {
+      "name": "Barrett Deems",
+      "targetId": "Barrett Deems",
+      "trackCount": 1,
+      "tracks": [
+        "15448"
       ]
     }
   ]

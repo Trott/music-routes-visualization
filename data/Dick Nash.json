@@ -1,6 +1,6 @@
 {
   "source": "Dick Nash",
-  "trackCount": 6,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "9530",
@@ -126,6 +126,101 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15452",
+      "names": [
+        "In the Still of the Night / I Could Have Danced All Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "El Señor Bing"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15456",
+      "names": [
+        "Mister Booze"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Robin and the 7 Hoods"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
+        {
+          "names": [
+            "Sammy Davis, Jr."
+          ]
+        },
+        {
+          "names": [
+            "Dean Martin"
+          ]
+        },
+        {
+          "names": [
+            "Frank Sinatra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15462",
+      "names": [
+        "Alabamy Bound"
+      ],
+      "releases": [
+        {
+          "names": [
+            "A Southern Memoir"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15463",
+      "names": [
+        "On the Alamo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "A Southern Memoir"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -140,13 +235,14 @@
     {
       "name": "Victor Feldman",
       "targetId": "Victor Feldman",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
-        "9534"
+        "9534",
+        "15463"
       ]
     },
     {
@@ -194,9 +290,10 @@
     {
       "name": "Larry Bunker",
       "targetId": "Larry Bunker",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13401"
+        "13401",
+        "15462"
       ]
     },
     {
@@ -250,13 +347,14 @@
     {
       "name": "Uan Rasey",
       "targetId": "Uan Rasey",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
-        "9534"
+        "9534",
+        "15452"
       ]
     },
     {
@@ -335,25 +433,27 @@
     {
       "name": "Ted Nash",
       "targetId": "Ted Nash",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
-        "9534"
+        "9534",
+        "15452"
       ]
     },
     {
       "name": "Al Hendrickson",
       "targetId": "Al Hendrickson",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
-        "9534"
+        "9534",
+        "15452"
       ]
     },
     {
@@ -422,6 +522,264 @@
       "trackCount": 1,
       "tracks": [
         "13401"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 4,
+      "tracks": [
+        "15452",
+        "15456",
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Justin Gordon",
+      "targetId": "Justin Gordon",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Ralph Peña",
+      "targetId": "Ralph Peña",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Alvin Stoller",
+      "targetId": "Alvin Stoller",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Frank Sinatra",
+      "targetId": "Frank Sinatra",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Dean Martin",
+      "targetId": "Dean Martin",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Sammy Davis, Jr.",
+      "targetId": "Sammy Davis, Jr.",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Harry Klee",
+      "targetId": "Harry Klee",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Conte Candoli",
+      "targetId": "Conte Candoli",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "George Roberts",
+      "targetId": "George Roberts",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Al Viola",
+      "targetId": "Al Viola",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Irv Cottler",
+      "targetId": "Irv Cottler",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Emil Richards",
+      "targetId": "Emil Richards",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Frank Capp",
+      "targetId": "Frank Capp",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Johnny Rotella",
+      "targetId": "Johnny Rotella",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Joe Howard",
+      "targetId": "Joe Howard",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Lloyd Ulyate",
+      "targetId": "Lloyd Ulyate",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "John Best",
+      "targetId": "John Best",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Wilbur Schwartz",
+      "targetId": "Wilbur Schwartz",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Julius Jacobs",
+      "targetId": "Julius Jacobs",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Buddy Cole",
+      "targetId": "Buddy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "15452"
+      ]
+    },
+    {
+      "name": "Shorty Sherock",
+      "targetId": "Shorty Sherock",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Joe Comfort",
+      "targetId": "Joe Comfort",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Nelson Riddle",
+      "targetId": "Nelson Riddle",
+      "trackCount": 1,
+      "tracks": [
+        "15456"
+      ]
+    },
+    {
+      "name": "Paul Smith",
+      "targetId": "Paul Smith",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Joe Valenti",
+      "targetId": "Joe Valenti",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Dominic Mumolo",
+      "targetId": "Dominic Mumolo",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Don Raffell",
+      "targetId": "Don Raffell",
+      "trackCount": 2,
+      "tracks": [
+        "15462",
+        "15463"
+      ]
+    },
+    {
+      "name": "Tony Rizzi",
+      "targetId": "Tony Rizzi",
+      "trackCount": 1,
+      "tracks": [
+        "15462"
+      ]
+    },
+    {
+      "name": "Allen Reuss",
+      "targetId": "Allen Reuss",
+      "trackCount": 1,
+      "tracks": [
+        "15463"
       ]
     }
   ]

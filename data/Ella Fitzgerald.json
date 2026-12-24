@@ -1,6 +1,6 @@
 {
   "source": "Ella Fitzgerald",
-  "trackCount": 5,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "1489",
@@ -98,6 +98,31 @@
         {
           "names": [
             "Louis Armstrong"
+          ]
+        },
+        {
+          "names": [
+            "Ella Fitzgerald"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15460",
+      "names": [
+        "Memphis Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bing in Dixieland"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
           ]
         },
         {
@@ -293,6 +318,14 @@
       "trackCount": 1,
       "tracks": [
         "9250"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15460"
       ]
     }
   ]

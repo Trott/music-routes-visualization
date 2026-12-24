@@ -1,6 +1,6 @@
 {
   "source": "Dinah Shore",
-  "trackCount": 3,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "1505",
@@ -61,6 +61,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15468",
+      "names": [
+        "A Bushel and a Peck"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Chesterfield Radio Time Starring Bing Crosby"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
+        {
+          "names": [
+            "Dinah Shore"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -79,6 +104,14 @@
       "tracks": [
         "12973",
         "12974"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15468"
       ]
     }
   ]

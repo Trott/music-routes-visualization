@@ -1,6 +1,6 @@
 {
   "source": "Jack Carson",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "5921",
@@ -21,6 +21,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15471",
+      "names": [
+        "Dear Old Girl"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Kraft Music Hall #126"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bing Crosby"
+          ]
+        },
+        {
+          "names": [
+            "Jack Carson"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -38,6 +63,14 @@
       "trackCount": 1,
       "tracks": [
         "5921"
+      ]
+    },
+    {
+      "name": "Bing Crosby",
+      "targetId": "Bing Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "15471"
       ]
     }
   ]
