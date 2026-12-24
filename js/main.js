@@ -50,19 +50,7 @@ d3.json("data/" + id + ".json")
     const tick = function () {
       nodes.attr("transform", transform);
       text.attr("transform", textTransform);
-    };
-
-    const zoom = function (event) {
-      svg.attr(
-        "transform",
-        "translate(" +
-          event.transform.x +
-          "," +
-          event.transform.y +
-          ")scale(" +
-          event.transform.k +
-          ")",
-      );
+      if (autoFit) fitGraph();
     };
 
     const vertices = [
@@ -75,8 +63,10 @@ d3.json("data/" + id + ".json")
 
     const linkCount = links.targets.length;
 
-    const width = window.innerWidth || 960;
-    const height = window.innerHeight || 500;
+    let width = window.innerWidth || 960;
+    let height = window.innerHeight || 500;
+    const nodeRadius = 64;
+    let autoFit = true;
 
     const forceLink = d3.forceLink(vertices);
     forceLink.distance(linkCount < 128 ? 128 : linkCount);
@@ -89,27 +79,73 @@ d3.json("data/" + id + ".json")
           .forceManyBody()
           .strength(linkCount < 256 ? 256 * -16 : linkCount * -16),
       )
+      .force("collision", d3.forceCollide(nodeRadius + 8).iterations(2))
       .force("link", forceLink)
       .nodes(vertices)
       .on("tick", tick);
 
-    const svg = d3
+    const viewport = d3
       .select(".visualization")
       .append("svg")
       .attr("width", width)
       .attr("height", height)
-      .append("g")
-      .call(d3.zoom().scaleExtent([0.12, 16]).on("zoom", zoom))
-      .append("g");
+      .style("display", "block")
+      .style("background", "#ddd");
+    const svg = viewport.append("g");
+    const zoom = d3
+      .zoom()
+      .scaleExtent([0.001, 16])
+      .on("start", function (event) {
+        // Keep the user's chosen view once they start navigating.
+        if (event.sourceEvent) autoFit = false;
+      })
+      .on("zoom", function (event) {
+        svg.attr("transform", event.transform);
+      });
+    viewport.call(zoom);
 
-    // background
-    svg
-      .append("circle")
-      .attr("r", 2048)
-      .attr("cx", width / 2)
-      .attr("cy", height / 2)
-      .attr("fill", "#ddd")
-      .attr("stroke", "none");
+    const fitGraph = function () {
+      const padding = 24;
+      const left = d3.min(vertices, (d) => d.x) - nodeRadius;
+      const right = d3.max(vertices, (d) => d.x) + nodeRadius;
+      const top = d3.min(vertices, (d) => d.y) - nodeRadius;
+      const bottom = d3.max(vertices, (d) => d.y) + nodeRadius;
+      const scale = Math.min(
+        1,
+        Math.max(1, width - padding * 2) / (right - left),
+        Math.max(1, height - padding * 2) / (bottom - top),
+      );
+      // Allow zooming out beyond the fitted view, even for very large graphs.
+      zoom.scaleExtent([scale / 4, 16]);
+      viewport.call(
+        zoom.transform,
+        d3.zoomIdentity
+          .translate(width / 2, height / 2)
+          .scale(scale)
+          .translate(-(left + right) / 2, -(top + bottom) / 2),
+      );
+    };
+
+    d3.select(".visualization")
+      .append("button")
+      .attr("class", "fit-graph")
+      .text("Fit graph")
+      .on("click", function () {
+        autoFit = true;
+        fitGraph();
+      });
+
+    window.addEventListener("resize", function () {
+      width = window.innerWidth || 960;
+      height = window.innerHeight || 500;
+      viewport.attr("width", width).attr("height", height);
+      simulation
+        .force("center")
+        .x(width / 2)
+        .y(height / 2);
+      autoFit = true;
+      fitGraph();
+    });
 
     const showDiscography = function (datum) {
       const isSource = datum.name === links.source;
@@ -137,7 +173,7 @@ d3.json("data/" + id + ".json")
 
           d3.select(".visualization").style("display", null);
           d3.select(".discography").html("");
-          simulation.alpha(1).restart();
+          // Preserve the settled layout and zoom when returning to the graph.
         });
 
       if (!isSource) {
@@ -203,7 +239,7 @@ d3.json("data/" + id + ".json")
       .data(simulation.nodes())
       .enter()
       .append("circle")
-      .attr("r", 64)
+      .attr("r", nodeRadius)
       .attr("class", "node")
       .on("click", showDetails);
 
@@ -220,6 +256,7 @@ d3.json("data/" + id + ".json")
       })
       .call(wrap, 112, { mody: true });
 
+    tick();
     d3.select("#progress").remove();
   })
   .catch(function (error) {
