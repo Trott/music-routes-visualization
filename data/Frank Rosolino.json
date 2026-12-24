@@ -1,6 +1,6 @@
 {
   "source": "Frank Rosolino",
-  "trackCount": 18,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "13989",
@@ -361,6 +361,91 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15657",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Frank Rosolino Quintet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Rosolino Quintet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15665",
+      "names": [
+        "Peppermint Patty"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi with the San Francisco Boys Chorus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Consort"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15682",
+      "names": [
+        "Linus and Lucy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It Was a Short Summer, Charlie Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15685",
+      "names": [
+        "Blue Jazz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "West Coast Jazz in HiFi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richie Kamuca"
+          ]
+        },
+        {
+          "names": [
+            "Bill Holman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -518,7 +603,7 @@
     {
       "name": "Bill Hood",
       "targetId": "Bill Hood",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "13989",
         "13990",
@@ -531,7 +616,8 @@
         "13997",
         "13998",
         "13999",
-        "14000"
+        "14000",
+        "15682"
       ]
     },
     {
@@ -673,6 +759,135 @@
         "14004",
         "14005",
         "14006"
+      ]
+    },
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 4,
+      "tracks": [
+        "15657",
+        "15665",
+        "15682",
+        "15685"
+      ]
+    },
+    {
+      "name": "Richie Kamuca",
+      "targetId": "Richie Kamuca",
+      "trackCount": 2,
+      "tracks": [
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 4,
+      "tracks": [
+        "15657",
+        "15665",
+        "15682",
+        "15685"
+      ]
+    },
+    {
+      "name": "Stan Levey",
+      "targetId": "Stan Levey",
+      "trackCount": 2,
+      "tracks": [
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "John Gray",
+      "targetId": "John Gray",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Ronny Lang",
+      "targetId": "Ronny Lang",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "John Rae",
+      "targetId": "John Rae",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Jack Sperling",
+      "targetId": "Jack Sperling",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Conte Candoli",
+      "targetId": "Conte Candoli",
+      "trackCount": 2,
+      "tracks": [
+        "15682",
+        "15685"
+      ]
+    },
+    {
+      "name": "Pete Candoli",
+      "targetId": "Pete Candoli",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Victor Feldman",
+      "targetId": "Victor Feldman",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Herb Ellis",
+      "targetId": "Herb Ellis",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Pete Christlieb",
+      "targetId": "Pete Christlieb",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Bill Holman",
+      "targetId": "Bill Holman",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
+      ]
+    },
+    {
+      "name": "Ed Leddy",
+      "targetId": "Ed Leddy",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
       ]
     }
   ]

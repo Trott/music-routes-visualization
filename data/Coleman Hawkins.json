@@ -1,6 +1,6 @@
 {
   "source": "Coleman Hawkins",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "6101",
@@ -38,6 +38,51 @@
         {
           "names": [
             "Louis Armstrong"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15601",
+      "names": [
+        "Pedalin'"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Night Hawk"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Coleman Hawkins"
+          ]
+        },
+        {
+          "names": [
+            "Eddie \"Lockjaw\" Davis"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15602",
+      "names": [
+        "Just A Gigolo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hawk Relaxes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Coleman Hawkins"
           ]
         }
       ]
@@ -128,6 +173,63 @@
       "trackCount": 1,
       "tracks": [
         "6102"
+      ]
+    },
+    {
+      "name": "Eddie \"Lockjaw\" Davis",
+      "targetId": "Eddie \"Lockjaw\" Davis",
+      "trackCount": 1,
+      "tracks": [
+        "15601"
+      ]
+    },
+    {
+      "name": "Tommy Flanagan",
+      "targetId": "Tommy Flanagan",
+      "trackCount": 1,
+      "tracks": [
+        "15601"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 2,
+      "tracks": [
+        "15601",
+        "15602"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "15601"
+      ]
+    },
+    {
+      "name": "Ronnell Bright",
+      "targetId": "Ronnell Bright",
+      "trackCount": 1,
+      "tracks": [
+        "15602"
+      ]
+    },
+    {
+      "name": "Kenny Burrell",
+      "targetId": "Kenny Burrell",
+      "trackCount": 1,
+      "tracks": [
+        "15602"
+      ]
+    },
+    {
+      "name": "Andrew Cyrille",
+      "targetId": "Andrew Cyrille",
+      "trackCount": 1,
+      "tracks": [
+        "15602"
       ]
     }
   ]

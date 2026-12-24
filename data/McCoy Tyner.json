@@ -1,6 +1,6 @@
 {
   "source": "McCoy Tyner",
-  "trackCount": 5,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "8972",
@@ -101,6 +101,91 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15530",
+      "names": [
+        "Sweet And Lovely"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sweet Slumber"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lou Donaldson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15534",
+      "names": [
+        "Song Of Happiness"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Expansions"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "McCoy Tyner"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15539",
+      "names": [
+        "Message From The Nile"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Extensions"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "McCoy Tyner"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15546",
+      "names": [
+        "Spur Of The Moment"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It's About Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "McCoy Tyner"
+          ]
+        },
+        {
+          "names": [
+            "Jackie McLean"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -155,13 +240,148 @@
     {
       "name": "Elvin Jones",
       "targetId": "Elvin Jones",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "8972",
         "8973",
         "8974",
         "8975",
-        "8976"
+        "8976",
+        "15539"
+      ]
+    },
+    {
+      "name": "Freddie Hubbard",
+      "targetId": "Freddie Hubbard",
+      "trackCount": 1,
+      "tracks": [
+        "15530"
+      ]
+    },
+    {
+      "name": "Garnett Brown",
+      "targetId": "Garnett Brown",
+      "trackCount": 1,
+      "tracks": [
+        "15530"
+      ]
+    },
+    {
+      "name": "Lou Donaldson",
+      "targetId": "Lou Donaldson",
+      "trackCount": 1,
+      "tracks": [
+        "15530"
+      ]
+    },
+    {
+      "name": "Jerry Dodgion",
+      "targetId": "Jerry Dodgion",
+      "trackCount": 1,
+      "tracks": [
+        "15530"
+      ]
+    },
+    {
+      "name": "Wayne Shorter",
+      "targetId": "Wayne Shorter",
+      "trackCount": 3,
+      "tracks": [
+        "15530",
+        "15534",
+        "15539"
+      ]
+    },
+    {
+      "name": "Pepper Adams",
+      "targetId": "Pepper Adams",
+      "trackCount": 1,
+      "tracks": [
+        "15530"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 4,
+      "tracks": [
+        "15530",
+        "15534",
+        "15539",
+        "15546"
+      ]
+    },
+    {
+      "name": "Al Harewood",
+      "targetId": "Al Harewood",
+      "trackCount": 1,
+      "tracks": [
+        "15530"
+      ]
+    },
+    {
+      "name": "Woody Shaw",
+      "targetId": "Woody Shaw",
+      "trackCount": 1,
+      "tracks": [
+        "15534"
+      ]
+    },
+    {
+      "name": "Gary Bartz",
+      "targetId": "Gary Bartz",
+      "trackCount": 2,
+      "tracks": [
+        "15534",
+        "15539"
+      ]
+    },
+    {
+      "name": "Herbie Lewis",
+      "targetId": "Herbie Lewis",
+      "trackCount": 1,
+      "tracks": [
+        "15534"
+      ]
+    },
+    {
+      "name": "Freddie Waits",
+      "targetId": "Freddie Waits",
+      "trackCount": 1,
+      "tracks": [
+        "15534"
+      ]
+    },
+    {
+      "name": "Alice Coltrane",
+      "targetId": "Alice Coltrane",
+      "trackCount": 1,
+      "tracks": [
+        "15539"
+      ]
+    },
+    {
+      "name": "Jon Faddis",
+      "targetId": "Jon Faddis",
+      "trackCount": 1,
+      "tracks": [
+        "15546"
+      ]
+    },
+    {
+      "name": "Jackie McLean",
+      "targetId": "Jackie McLean",
+      "trackCount": 1,
+      "tracks": [
+        "15546"
+      ]
+    },
+    {
+      "name": "Al Foster",
+      "targetId": "Al Foster",
+      "trackCount": 1,
+      "tracks": [
+        "15546"
       ]
     }
   ]

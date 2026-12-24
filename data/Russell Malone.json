@@ -1,0 +1,89 @@
+{
+  "source": "Russell Malone",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15501",
+      "names": [
+        "Satin Doll"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Cocktails At The Cotton Club"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ron Carter Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15548",
+      "names": [
+        "Kaleidoscope (take 1)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Kaleidoscope"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Green"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Donald Vega",
+      "targetId": "Donald Vega",
+      "trackCount": 1,
+      "tracks": [
+        "15501"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 2,
+      "tracks": [
+        "15501",
+        "15548"
+      ]
+    },
+    {
+      "name": "Antonio Hart",
+      "targetId": "Antonio Hart",
+      "trackCount": 1,
+      "tracks": [
+        "15548"
+      ]
+    },
+    {
+      "name": "Benny Green",
+      "targetId": "Benny Green",
+      "trackCount": 1,
+      "tracks": [
+        "15548"
+      ]
+    },
+    {
+      "name": "Lewis Nash",
+      "targetId": "Lewis Nash",
+      "trackCount": 1,
+      "tracks": [
+        "15548"
+      ]
+    }
+  ]
+}

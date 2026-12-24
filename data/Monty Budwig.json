@@ -1,6 +1,6 @@
 {
   "source": "Monty Budwig",
-  "trackCount": 4,
+  "trackCount": 14,
   "tracks": [
     {
       "_id": "13480",
@@ -81,6 +81,226 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15657",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Frank Rosolino Quintet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Rosolino Quintet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15660",
+      "names": [
+        "Cast Your Fate to the Wind"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz Impressions of Black Orpheus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15662",
+      "names": [
+        "Mambeando"
+      ],
+      "releases": [
+        {
+          "names": [
+            "From All Sides"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        },
+        {
+          "names": [
+            "Bola Sete"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15665",
+      "names": [
+        "Peppermint Patty"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi with the San Francisco Boys Chorus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Consort"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15668",
+      "names": [
+        "Jambo’s"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Alma-Ville"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15681",
+      "names": [
+        "Linus and Lucy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It's the Great Pumpkin, Charlie Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15682",
+      "names": [
+        "Linus and Lucy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It Was a Short Summer, Charlie Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15683",
+      "names": [
+        "Cotton Tail"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz Casual: Jimmy Witherspoon/Jimmy Rushing"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ben Webster"
+          ]
+        },
+        {
+          "names": [
+            "Vince Guaraldi Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15684",
+      "names": [
+        "Ain't Nobody's Business"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz Casual: Jimmy Witherspoon/Jimmy Rushing"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jimmy Witherspoon"
+          ]
+        },
+        {
+          "names": [
+            "Ben Webster"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15685",
+      "names": [
+        "Blue Jazz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "West Coast Jazz in HiFi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richie Kamuca"
+          ]
+        },
+        {
+          "names": [
+            "Bill Holman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -135,9 +355,11 @@
     {
       "name": "Richie Kamuca",
       "targetId": "Richie Kamuca",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13480"
+        "13480",
+        "15657",
+        "15685"
       ]
     },
     {
@@ -191,18 +413,29 @@
     {
       "name": "Victor Feldman",
       "targetId": "Victor Feldman",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13480",
-        "15463"
+        "15463",
+        "15682"
       ]
     },
     {
       "name": "Vince Guaraldi",
       "targetId": "Vince Guaraldi",
-      "trackCount": 1,
+      "trackCount": 11,
       "tracks": [
-        "13480"
+        "13480",
+        "15657",
+        "15660",
+        "15662",
+        "15665",
+        "15668",
+        "15681",
+        "15682",
+        "15683",
+        "15684",
+        "15685"
       ]
     },
     {
@@ -340,6 +573,179 @@
       "trackCount": 1,
       "tracks": [
         "15463"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 4,
+      "tracks": [
+        "15657",
+        "15665",
+        "15682",
+        "15685"
+      ]
+    },
+    {
+      "name": "Stan Levey",
+      "targetId": "Stan Levey",
+      "trackCount": 2,
+      "tracks": [
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "Colin Bailey",
+      "targetId": "Colin Bailey",
+      "trackCount": 5,
+      "tracks": [
+        "15660",
+        "15668",
+        "15681",
+        "15683",
+        "15684"
+      ]
+    },
+    {
+      "name": "Bola Sete",
+      "targetId": "Bola Sete",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
+      ]
+    },
+    {
+      "name": "Nick Martinis",
+      "targetId": "Nick Martinis",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
+      ]
+    },
+    {
+      "name": "John Gray",
+      "targetId": "John Gray",
+      "trackCount": 2,
+      "tracks": [
+        "15665",
+        "15681"
+      ]
+    },
+    {
+      "name": "Ronny Lang",
+      "targetId": "Ronny Lang",
+      "trackCount": 2,
+      "tracks": [
+        "15665",
+        "15681"
+      ]
+    },
+    {
+      "name": "John Rae",
+      "targetId": "John Rae",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Herb Ellis",
+      "targetId": "Herb Ellis",
+      "trackCount": 2,
+      "tracks": [
+        "15668",
+        "15682"
+      ]
+    },
+    {
+      "name": "Rubens Bassini",
+      "targetId": "Rubens Bassini",
+      "trackCount": 1,
+      "tracks": [
+        "15668"
+      ]
+    },
+    {
+      "name": "Mannie Klein",
+      "targetId": "Mannie Klein",
+      "trackCount": 1,
+      "tracks": [
+        "15681"
+      ]
+    },
+    {
+      "name": "Jack Sperling",
+      "targetId": "Jack Sperling",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Conte Candoli",
+      "targetId": "Conte Candoli",
+      "trackCount": 2,
+      "tracks": [
+        "15682",
+        "15685"
+      ]
+    },
+    {
+      "name": "Pete Candoli",
+      "targetId": "Pete Candoli",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Bill Hood",
+      "targetId": "Bill Hood",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Pete Christlieb",
+      "targetId": "Pete Christlieb",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 2,
+      "tracks": [
+        "15683",
+        "15684"
+      ]
+    },
+    {
+      "name": "Jimmy Witherspoon",
+      "targetId": "Jimmy Witherspoon",
+      "trackCount": 1,
+      "tracks": [
+        "15684"
+      ]
+    },
+    {
+      "name": "Bill Holman",
+      "targetId": "Bill Holman",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
+      ]
+    },
+    {
+      "name": "Ed Leddy",
+      "targetId": "Ed Leddy",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
       ]
     }
   ]

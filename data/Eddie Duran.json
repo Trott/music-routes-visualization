@@ -1,6 +1,6 @@
 {
   "source": "Eddie Duran",
-  "trackCount": 1,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "13479",
@@ -26,6 +26,166 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15648",
+      "names": [
+        "Ginza"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Modern Music from San Francisco"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ron Crotty Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15664",
+      "names": [
+        "Think Drink"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi with the San Francisco Boys Chorus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15666",
+      "names": [
+        "Linus and Lucy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Oh Good Grief!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15667",
+      "names": [
+        "Watch What Happens"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Alma-Ville"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15671",
+      "names": [
+        "Cast Your Fate to the Wind (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Charlie Brown Suite & Other Favorites"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15675",
+      "names": [
+        "Baseball Theme (Medley)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It's Arbor Day, Charlie Brown / Charlie Brown's All Stars!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15680",
+      "names": [
+        "Treat Street"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Latin Side of Vince Guaraldi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15688",
+      "names": [
+        "Ode to Billie Joe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "An Afternoon with the Vince Guaraldi Quartet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Quartet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -48,9 +208,17 @@
     {
       "name": "Vince Guaraldi",
       "targetId": "Vince Guaraldi",
-      "trackCount": 1,
+      "trackCount": 9,
       "tracks": [
-        "13479"
+        "13479",
+        "15648",
+        "15664",
+        "15666",
+        "15667",
+        "15671",
+        "15675",
+        "15680",
+        "15688"
       ]
     },
     {
@@ -67,6 +235,144 @@
       "trackCount": 1,
       "tracks": [
         "13479"
+      ]
+    },
+    {
+      "name": "Ron Crotty",
+      "targetId": "Ron Crotty",
+      "trackCount": 1,
+      "tracks": [
+        "15648"
+      ]
+    },
+    {
+      "name": "Roland Haynes",
+      "targetId": "Roland Haynes",
+      "trackCount": 1,
+      "tracks": [
+        "15664"
+      ]
+    },
+    {
+      "name": "John Rae",
+      "targetId": "John Rae",
+      "trackCount": 1,
+      "tracks": [
+        "15664"
+      ]
+    },
+    {
+      "name": "Stanley Gilbert",
+      "targetId": "Stanley Gilbert",
+      "trackCount": 1,
+      "tracks": [
+        "15666"
+      ]
+    },
+    {
+      "name": "Carl Burnett",
+      "targetId": "Carl Burnett",
+      "trackCount": 1,
+      "tracks": [
+        "15666"
+      ]
+    },
+    {
+      "name": "Kelly Bryan",
+      "targetId": "Kelly Bryan",
+      "trackCount": 1,
+      "tracks": [
+        "15667"
+      ]
+    },
+    {
+      "name": "Al Coster",
+      "targetId": "Al Coster",
+      "trackCount": 2,
+      "tracks": [
+        "15667",
+        "15688"
+      ]
+    },
+    {
+      "name": "Fred Marshall",
+      "targetId": "Fred Marshall",
+      "trackCount": 2,
+      "tracks": [
+        "15671",
+        "15680"
+      ]
+    },
+    {
+      "name": "John Waller",
+      "targetId": "John Waller",
+      "trackCount": 1,
+      "tracks": [
+        "15671"
+      ]
+    },
+    {
+      "name": "Eugene \"Puzzy\" Firth",
+      "targetId": "Eugene \"Puzzy\" Firth",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Johnny Coppola",
+      "targetId": "Johnny Coppola",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Frank Snow",
+      "targetId": "Frank Snow",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Lee Charlton",
+      "targetId": "Lee Charlton",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Jerry Granelli",
+      "targetId": "Jerry Granelli",
+      "trackCount": 1,
+      "tracks": [
+        "15680"
+      ]
+    },
+    {
+      "name": "Bill Fitch",
+      "targetId": "Bill Fitch",
+      "trackCount": 1,
+      "tracks": [
+        "15680"
+      ]
+    },
+    {
+      "name": "Benny Velarde",
+      "targetId": "Benny Velarde",
+      "trackCount": 1,
+      "tracks": [
+        "15680"
+      ]
+    },
+    {
+      "name": "Andy Acosta",
+      "targetId": "Andy Acosta",
+      "trackCount": 1,
+      "tracks": [
+        "15688"
       ]
     }
   ]

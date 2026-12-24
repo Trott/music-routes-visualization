@@ -1,6 +1,6 @@
 {
   "source": "Al Haig",
-  "trackCount": 6,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "1642",
@@ -121,6 +121,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15696",
+      "names": [
+        "White Christmas"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Comprehensive Charlie Parker - Live Performances Volume I"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charlie Parker"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -183,12 +203,13 @@
     {
       "name": "Max Roach",
       "targetId": "Max Roach",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "13130",
         "13131",
         "13132",
-        "13133"
+        "13133",
+        "15696"
       ]
     },
     {
@@ -255,6 +276,30 @@
         "13131",
         "13132",
         "13133"
+      ]
+    },
+    {
+      "name": "Charlie Parker",
+      "targetId": "Charlie Parker",
+      "trackCount": 1,
+      "tracks": [
+        "15696"
+      ]
+    },
+    {
+      "name": "Kenny Dorham",
+      "targetId": "Kenny Dorham",
+      "trackCount": 1,
+      "tracks": [
+        "15696"
+      ]
+    },
+    {
+      "name": "Tommy Potter",
+      "targetId": "Tommy Potter",
+      "trackCount": 1,
+      "tracks": [
+        "15696"
       ]
     }
   ]

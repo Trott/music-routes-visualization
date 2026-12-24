@@ -1,6 +1,6 @@
 {
   "source": "Andrew Cyrille",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "4483",
@@ -18,6 +18,26 @@
         {
           "names": [
             "The Jazz Composer's Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15602",
+      "names": [
+        "Just A Gigolo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hawk Relaxes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Coleman Hawkins"
           ]
         }
       ]
@@ -43,9 +63,10 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4483"
+        "4483",
+        "15602"
       ]
     },
     {
@@ -198,6 +219,30 @@
       "trackCount": 1,
       "tracks": [
         "4483"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "15602"
+      ]
+    },
+    {
+      "name": "Ronnell Bright",
+      "targetId": "Ronnell Bright",
+      "trackCount": 1,
+      "tracks": [
+        "15602"
+      ]
+    },
+    {
+      "name": "Kenny Burrell",
+      "targetId": "Kenny Burrell",
+      "trackCount": 1,
+      "tracks": [
+        "15602"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "John Rae",
-  "trackCount": 3,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "9270",
@@ -61,6 +61,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15664",
+      "names": [
+        "Think Drink"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi with the San Francisco Boys Chorus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15665",
+      "names": [
+        "Peppermint Patty"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi with the San Francisco Boys Chorus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Consort"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -102,6 +142,63 @@
         "9270",
         "9271",
         "9272"
+      ]
+    },
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 2,
+      "tracks": [
+        "15664",
+        "15665"
+      ]
+    },
+    {
+      "name": "Eddie Duran",
+      "targetId": "Eddie Duran",
+      "trackCount": 1,
+      "tracks": [
+        "15664"
+      ]
+    },
+    {
+      "name": "Roland Haynes",
+      "targetId": "Roland Haynes",
+      "trackCount": 1,
+      "tracks": [
+        "15664"
+      ]
+    },
+    {
+      "name": "John Gray",
+      "targetId": "John Gray",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Ronny Lang",
+      "targetId": "Ronny Lang",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
       ]
     }
   ]

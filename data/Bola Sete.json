@@ -1,0 +1,99 @@
+{
+  "source": "Bola Sete",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15661",
+      "names": [
+        "Days of Wine and Roses"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi, Bola Sete and Friends"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        },
+        {
+          "names": [
+            "Bola Sete"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15662",
+      "names": [
+        "Mambeando"
+      ],
+      "releases": [
+        {
+          "names": [
+            "From All Sides"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        },
+        {
+          "names": [
+            "Bola Sete"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 2,
+      "tracks": [
+        "15661",
+        "15662"
+      ]
+    },
+    {
+      "name": "Fred Marshall",
+      "targetId": "Fred Marshall",
+      "trackCount": 1,
+      "tracks": [
+        "15661"
+      ]
+    },
+    {
+      "name": "Jerry Granelli",
+      "targetId": "Jerry Granelli",
+      "trackCount": 1,
+      "tracks": [
+        "15661"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
+      ]
+    },
+    {
+      "name": "Nick Martinis",
+      "targetId": "Nick Martinis",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
+      ]
+    }
+  ]
+}

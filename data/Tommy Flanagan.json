@@ -1,6 +1,6 @@
 {
   "source": "Tommy Flanagan",
-  "trackCount": 9,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "4442",
@@ -181,6 +181,51 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15601",
+      "names": [
+        "Pedalin'"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Night Hawk"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Coleman Hawkins"
+          ]
+        },
+        {
+          "names": [
+            "Eddie \"Lockjaw\" Davis"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15626",
+      "names": [
+        "Invitation"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Invitation"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Milt Jackson Sextet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -262,6 +307,71 @@
         "8414",
         "8415",
         "8416"
+      ]
+    },
+    {
+      "name": "Eddie \"Lockjaw\" Davis",
+      "targetId": "Eddie \"Lockjaw\" Davis",
+      "trackCount": 1,
+      "tracks": [
+        "15601"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "15601"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 2,
+      "tracks": [
+        "15601",
+        "15626"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "15601"
+      ]
+    },
+    {
+      "name": "Kenny Dorham",
+      "targetId": "Kenny Dorham",
+      "trackCount": 1,
+      "tracks": [
+        "15626"
+      ]
+    },
+    {
+      "name": "Jimmy Heath",
+      "targetId": "Jimmy Heath",
+      "trackCount": 1,
+      "tracks": [
+        "15626"
+      ]
+    },
+    {
+      "name": "Milt Jackson",
+      "targetId": "Milt Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "15626"
+      ]
+    },
+    {
+      "name": "Connie Kay",
+      "targetId": "Connie Kay",
+      "trackCount": 1,
+      "tracks": [
+        "15626"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "John Scofield",
-  "trackCount": 6,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "4484",
@@ -121,6 +121,51 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15525",
+      "names": [
+        "Nobody Knows"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Three Or Four Shades Of Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charles Mingus"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15571",
+      "names": [
+        "Line For Lyons"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Carnegie Hall Concert Volume 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gerry Mulligan"
+          ]
+        },
+        {
+          "names": [
+            "Chet Baker"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -154,11 +199,13 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "8767",
         "8768",
-        "8769"
+        "8769",
+        "15525",
+        "15571"
       ]
     },
     {
@@ -249,11 +296,12 @@
     {
       "name": "Chet Baker",
       "targetId": "Chet Baker",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "8767",
         "8768",
-        "8769"
+        "8769",
+        "15571"
       ]
     },
     {
@@ -450,6 +498,110 @@
       "trackCount": 1,
       "tracks": [
         "14725"
+      ]
+    },
+    {
+      "name": "Jack Walrath",
+      "targetId": "Jack Walrath",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Sonny Fortune",
+      "targetId": "Sonny Fortune",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Ricky Ford",
+      "targetId": "Ricky Ford",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "George Coleman",
+      "targetId": "George Coleman",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Bob Neloms",
+      "targetId": "Bob Neloms",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Philip Catherine",
+      "targetId": "Philip Catherine",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Charles Mingus",
+      "targetId": "Charles Mingus",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Dannie Richmond",
+      "targetId": "Dannie Richmond",
+      "trackCount": 1,
+      "tracks": [
+        "15525"
+      ]
+    },
+    {
+      "name": "Ed Byrne",
+      "targetId": "Ed Byrne",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Gerry Mulligan",
+      "targetId": "Gerry Mulligan",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Dave Samuels",
+      "targetId": "Dave Samuels",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Bob James",
+      "targetId": "Bob James",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Harvey Mason",
+      "targetId": "Harvey Mason",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Joe Farrell",
-  "trackCount": 14,
+  "trackCount": 19,
   "tracks": [
     {
       "_id": "872",
@@ -281,6 +281,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15518",
+      "names": [
+        "Spectrum"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Spectrum"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billy Cobham"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15536",
+      "names": [
+        "The Brown Queen"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Passing Ships"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Andrew Hill"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15566",
+      "names": [
+        "Return To Forever"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Free"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Airto"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15567",
+      "names": [
+        "Creek (Arroio)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Free"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Airto"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15606",
+      "names": [
+        "The Shadow Of Khan"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Asia Minor"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dizzy Reece"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -334,7 +434,7 @@
     {
       "name": "Wayne Andre",
       "targetId": "Wayne Andre",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "6550",
         "6551",
@@ -345,23 +445,31 @@
         "6556",
         "6557",
         "14122",
-        "14123"
+        "14123",
+        "15566"
       ]
     },
     {
       "name": "Chick Corea",
       "targetId": "Chick Corea",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1619"
+        "1619",
+        "15566",
+        "15567"
       ]
     },
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "873"
+        "873",
+        "15518",
+        "15536",
+        "15566",
+        "15567",
+        "15606"
       ]
     },
     {
@@ -382,9 +490,11 @@
     {
       "name": "Airto Moreira",
       "targetId": "Airto Moreira",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1619"
+        "1619",
+        "15566",
+        "15567"
       ]
     },
     {
@@ -471,17 +581,19 @@
     {
       "name": "Stanley Clarke",
       "targetId": "Stanley Clarke",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1619"
+        "1619",
+        "15566"
       ]
     },
     {
       "name": "Flora Purim",
       "targetId": "Flora Purim",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1619"
+        "1619",
+        "15566"
       ]
     },
     {
@@ -710,10 +822,11 @@
     {
       "name": "Alan Rubin",
       "targetId": "Alan Rubin",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14122",
-        "14123"
+        "14123",
+        "15566"
       ]
     },
     {
@@ -759,6 +872,159 @@
       "tracks": [
         "14122",
         "14123"
+      ]
+    },
+    {
+      "name": "Jimmy Owens",
+      "targetId": "Jimmy Owens",
+      "trackCount": 1,
+      "tracks": [
+        "15518"
+      ]
+    },
+    {
+      "name": "Jan Hammer",
+      "targetId": "Jan Hammer",
+      "trackCount": 1,
+      "tracks": [
+        "15518"
+      ]
+    },
+    {
+      "name": "Billy Cobham",
+      "targetId": "Billy Cobham",
+      "trackCount": 1,
+      "tracks": [
+        "15518"
+      ]
+    },
+    {
+      "name": "Ray Barretto",
+      "targetId": "Ray Barretto",
+      "trackCount": 1,
+      "tracks": [
+        "15518"
+      ]
+    },
+    {
+      "name": "Dizzy Reece",
+      "targetId": "Dizzy Reece",
+      "trackCount": 2,
+      "tracks": [
+        "15536",
+        "15606"
+      ]
+    },
+    {
+      "name": "Woody Shaw",
+      "targetId": "Woody Shaw",
+      "trackCount": 1,
+      "tracks": [
+        "15536"
+      ]
+    },
+    {
+      "name": "Julian Priester",
+      "targetId": "Julian Priester",
+      "trackCount": 1,
+      "tracks": [
+        "15536"
+      ]
+    },
+    {
+      "name": "Bob Northern",
+      "targetId": "Bob Northern",
+      "trackCount": 1,
+      "tracks": [
+        "15536"
+      ]
+    },
+    {
+      "name": "Howard Johnson",
+      "targetId": "Howard Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "15536"
+      ]
+    },
+    {
+      "name": "Andrew Hill",
+      "targetId": "Andrew Hill",
+      "trackCount": 1,
+      "tracks": [
+        "15536"
+      ]
+    },
+    {
+      "name": "Lenny White",
+      "targetId": "Lenny White",
+      "trackCount": 1,
+      "tracks": [
+        "15536"
+      ]
+    },
+    {
+      "name": "Burt Collins",
+      "targetId": "Burt Collins",
+      "trackCount": 1,
+      "tracks": [
+        "15566"
+      ]
+    },
+    {
+      "name": "Mel Davis",
+      "targetId": "Mel Davis",
+      "trackCount": 1,
+      "tracks": [
+        "15566"
+      ]
+    },
+    {
+      "name": "Garnett Brown",
+      "targetId": "Garnett Brown",
+      "trackCount": 1,
+      "tracks": [
+        "15566"
+      ]
+    },
+    {
+      "name": "Joe Wallace",
+      "targetId": "Joe Wallace",
+      "trackCount": 1,
+      "tracks": [
+        "15566"
+      ]
+    },
+    {
+      "name": "Nelson Ayres",
+      "targetId": "Nelson Ayres",
+      "trackCount": 1,
+      "tracks": [
+        "15567"
+      ]
+    },
+    {
+      "name": "Cecil Payne",
+      "targetId": "Cecil Payne",
+      "trackCount": 1,
+      "tracks": [
+        "15606"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 1,
+      "tracks": [
+        "15606"
+      ]
+    },
+    {
+      "name": "Charlie Persip",
+      "targetId": "Charlie Persip",
+      "trackCount": 1,
+      "tracks": [
+        "15606"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Nick Martinis",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "1047",
@@ -38,6 +38,31 @@
         {
           "names": [
             "The Beach Boys"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15662",
+      "names": [
+        "Mambeando"
+      ],
+      "releases": [
+        {
+          "names": [
+            "From All Sides"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        },
+        {
+          "names": [
+            "Bola Sete"
           ]
         }
       ]
@@ -158,6 +183,30 @@
       "tracks": [
         "1047",
         "12164"
+      ]
+    },
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
+      ]
+    },
+    {
+      "name": "Bola Sete",
+      "targetId": "Bola Sete",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 1,
+      "tracks": [
+        "15662"
       ]
     }
   ]

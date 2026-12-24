@@ -1,6 +1,6 @@
 {
   "source": "Eric Dolphy",
-  "trackCount": 22,
+  "trackCount": 25,
   "tracks": [
     {
       "_id": "7074",
@@ -441,6 +441,91 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15478",
+      "names": [
+        "Rally"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Where?"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ron Carter"
+          ]
+        },
+        {
+          "names": [
+            "Eric Dolphy"
+          ]
+        },
+        {
+          "names": [
+            "Mal Waldron"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15600",
+      "names": [
+        "Miss Ann"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Far Cry"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Dolphy"
+          ]
+        },
+        {
+          "names": [
+            "Booker Little"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15604",
+      "names": [
+        "Thirteen"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Quest"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mal Waldron"
+          ]
+        },
+        {
+          "names": [
+            "Eric Dolphy"
+          ]
+        },
+        {
+          "names": [
+            "Booker Ervin"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -652,17 +737,19 @@
     {
       "name": "Jaki Byard",
       "targetId": "Jaki Byard",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13435"
+        "13435",
+        "15600"
       ]
     },
     {
       "name": "Booker Ervin",
       "targetId": "Booker Ervin",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13435"
+        "13435",
+        "15604"
       ]
     },
     {
@@ -703,6 +790,66 @@
       "trackCount": 1,
       "tracks": [
         "13435"
+      ]
+    },
+    {
+      "name": "Mal Waldron",
+      "targetId": "Mal Waldron",
+      "trackCount": 2,
+      "tracks": [
+        "15478",
+        "15604"
+      ]
+    },
+    {
+      "name": "George Duvivier",
+      "targetId": "George Duvivier",
+      "trackCount": 1,
+      "tracks": [
+        "15478"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 3,
+      "tracks": [
+        "15478",
+        "15600",
+        "15604"
+      ]
+    },
+    {
+      "name": "Charlie Persip",
+      "targetId": "Charlie Persip",
+      "trackCount": 2,
+      "tracks": [
+        "15478",
+        "15604"
+      ]
+    },
+    {
+      "name": "Booker Little",
+      "targetId": "Booker Little",
+      "trackCount": 1,
+      "tracks": [
+        "15600"
+      ]
+    },
+    {
+      "name": "Roy Haynes",
+      "targetId": "Roy Haynes",
+      "trackCount": 1,
+      "tracks": [
+        "15600"
+      ]
+    },
+    {
+      "name": "Joe Benjamin",
+      "targetId": "Joe Benjamin",
+      "trackCount": 1,
+      "tracks": [
+        "15604"
       ]
     }
   ]

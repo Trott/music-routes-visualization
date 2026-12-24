@@ -1,6 +1,6 @@
 {
   "source": "Victor Feldman",
-  "trackCount": 26,
+  "trackCount": 28,
   "tracks": [
     {
       "_id": "121",
@@ -586,6 +586,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15658",
+      "names": [
+        "The Gypsy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Latinsville!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Victor Feldman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15682",
+      "names": [
+        "Linus and Lucy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It Was a Short Summer, Charlie Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1072,10 +1112,11 @@
     {
       "name": "Pete Christlieb",
       "targetId": "Pete Christlieb",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "9162",
-        "12269"
+        "12269",
+        "15682"
       ]
     },
     {
@@ -1183,13 +1224,14 @@
     {
       "name": "Jack Sperling",
       "targetId": "Jack Sperling",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
-        "9534"
+        "9534",
+        "15682"
       ]
     },
     {
@@ -1231,14 +1273,15 @@
     {
       "name": "Pete Candoli",
       "targetId": "Pete Candoli",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "9530",
         "9531",
         "9532",
         "9533",
         "9534",
-        "13985"
+        "13985",
+        "15682"
       ]
     },
     {
@@ -1513,9 +1556,11 @@
     {
       "name": "Vince Guaraldi",
       "targetId": "Vince Guaraldi",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13480"
+        "13480",
+        "15658",
+        "15682"
       ]
     },
     {
@@ -1529,10 +1574,11 @@
     {
       "name": "Monty Budwig",
       "targetId": "Monty Budwig",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13480",
-        "15463"
+        "15463",
+        "15682"
       ]
     },
     {
@@ -1861,6 +1907,79 @@
       "trackCount": 1,
       "tracks": [
         "15463"
+      ]
+    },
+    {
+      "name": "Conte Candoli",
+      "targetId": "Conte Candoli",
+      "trackCount": 2,
+      "tracks": [
+        "15658",
+        "15682"
+      ]
+    },
+    {
+      "name": "Walter Benton",
+      "targetId": "Walter Benton",
+      "trackCount": 1,
+      "tracks": [
+        "15658"
+      ]
+    },
+    {
+      "name": "Scott LaFaro",
+      "targetId": "Scott LaFaro",
+      "trackCount": 1,
+      "tracks": [
+        "15658"
+      ]
+    },
+    {
+      "name": "Mongo Santamaria",
+      "targetId": "Mongo Santamaria",
+      "trackCount": 1,
+      "tracks": [
+        "15658"
+      ]
+    },
+    {
+      "name": "Armando Peraza",
+      "targetId": "Armando Peraza",
+      "trackCount": 1,
+      "tracks": [
+        "15658"
+      ]
+    },
+    {
+      "name": "Willie Bobo",
+      "targetId": "Willie Bobo",
+      "trackCount": 1,
+      "tracks": [
+        "15658"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Herb Ellis",
+      "targetId": "Herb Ellis",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
+      ]
+    },
+    {
+      "name": "Bill Hood",
+      "targetId": "Bill Hood",
+      "trackCount": 1,
+      "tracks": [
+        "15682"
       ]
     }
   ]

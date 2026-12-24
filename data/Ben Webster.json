@@ -1,6 +1,6 @@
 {
   "source": "Ben Webster",
-  "trackCount": 3,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "7493",
@@ -58,6 +58,56 @@
         {
           "names": [
             "Billie Holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15683",
+      "names": [
+        "Cotton Tail"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz Casual: Jimmy Witherspoon/Jimmy Rushing"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ben Webster"
+          ]
+        },
+        {
+          "names": [
+            "Vince Guaraldi Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15684",
+      "names": [
+        "Ain't Nobody's Business"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz Casual: Jimmy Witherspoon/Jimmy Rushing"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jimmy Witherspoon"
+          ]
+        },
+        {
+          "names": [
+            "Ben Webster"
           ]
         }
       ]
@@ -122,6 +172,41 @@
         "7493",
         "7495",
         "7496"
+      ]
+    },
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 2,
+      "tracks": [
+        "15683",
+        "15684"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 2,
+      "tracks": [
+        "15683",
+        "15684"
+      ]
+    },
+    {
+      "name": "Colin Bailey",
+      "targetId": "Colin Bailey",
+      "trackCount": 2,
+      "tracks": [
+        "15683",
+        "15684"
+      ]
+    },
+    {
+      "name": "Jimmy Witherspoon",
+      "targetId": "Jimmy Witherspoon",
+      "trackCount": 1,
+      "tracks": [
+        "15684"
       ]
     }
   ]

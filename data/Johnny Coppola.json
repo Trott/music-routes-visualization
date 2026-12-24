@@ -1,6 +1,6 @@
 {
   "source": "Johnny Coppola",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13480",
@@ -18,6 +18,26 @@
         {
           "names": [
             "Woody Herman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15675",
+      "names": [
+        "Baseball Theme (Medley)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It's Arbor Day, Charlie Brown / Charlie Brown's All Stars!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Sextet"
           ]
         }
       ]
@@ -131,9 +151,10 @@
     {
       "name": "Vince Guaraldi",
       "targetId": "Vince Guaraldi",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13480"
+        "13480",
+        "15675"
       ]
     },
     {
@@ -158,6 +179,38 @@
       "trackCount": 1,
       "tracks": [
         "13480"
+      ]
+    },
+    {
+      "name": "Eugene \"Puzzy\" Firth",
+      "targetId": "Eugene \"Puzzy\" Firth",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Eddie Duran",
+      "targetId": "Eddie Duran",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Frank Snow",
+      "targetId": "Frank Snow",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
+      ]
+    },
+    {
+      "name": "Lee Charlton",
+      "targetId": "Lee Charlton",
+      "trackCount": 1,
+      "tracks": [
+        "15675"
       ]
     }
   ]

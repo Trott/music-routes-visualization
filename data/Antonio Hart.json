@@ -1,6 +1,6 @@
 {
   "source": "Antonio Hart",
-  "trackCount": 8,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "3898",
@@ -161,6 +161,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15548",
+      "names": [
+        "Kaleidoscope (take 1)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Kaleidoscope"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Green"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15599",
+      "names": [
+        "Woody'n You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Crunchin'"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Wallace Roney"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -302,7 +342,7 @@
     {
       "name": "Lewis Nash",
       "targetId": "Lewis Nash",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "3898",
         "3899",
@@ -311,7 +351,57 @@
         "3902",
         "3903",
         "3904",
-        "3905"
+        "3905",
+        "15548"
+      ]
+    },
+    {
+      "name": "Benny Green",
+      "targetId": "Benny Green",
+      "trackCount": 1,
+      "tracks": [
+        "15548"
+      ]
+    },
+    {
+      "name": "Russell Malone",
+      "targetId": "Russell Malone",
+      "trackCount": 1,
+      "tracks": [
+        "15548"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 2,
+      "tracks": [
+        "15548",
+        "15599"
+      ]
+    },
+    {
+      "name": "Wallace Roney",
+      "targetId": "Wallace Roney",
+      "trackCount": 1,
+      "tracks": [
+        "15599"
+      ]
+    },
+    {
+      "name": "Geri Allen",
+      "targetId": "Geri Allen",
+      "trackCount": 1,
+      "tracks": [
+        "15599"
+      ]
+    },
+    {
+      "name": "Kenny Washington",
+      "targetId": "Kenny Washington",
+      "trackCount": 1,
+      "tracks": [
+        "15599"
       ]
     }
   ]

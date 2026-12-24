@@ -1,6 +1,6 @@
 {
   "source": "Richie Kamuca",
-  "trackCount": 8,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "9255",
@@ -196,13 +196,78 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15650",
+      "names": [
+        "Brother Aintz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Introducing Gus Mancuso"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gus Mancuso"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15657",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Frank Rosolino Quintet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Rosolino Quintet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15685",
+      "names": [
+        "Blue Jazz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "West Coast Jazz in HiFi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richie Kamuca"
+          ]
+        },
+        {
+          "names": [
+            "Bill Holman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Stan Levey",
       "targetId": "Stan Levey",
-      "trackCount": 7,
+      "trackCount": 9,
       "tracks": [
         "9255",
         "9256",
@@ -210,7 +275,9 @@
         "9258",
         "9259",
         "9260",
-        "9261"
+        "9261",
+        "15657",
+        "15685"
       ]
     },
     {
@@ -418,9 +485,12 @@
     {
       "name": "Vince Guaraldi",
       "targetId": "Vince Guaraldi",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "13480"
+        "13480",
+        "15650",
+        "15657",
+        "15685"
       ]
     },
     {
@@ -434,9 +504,11 @@
     {
       "name": "Monty Budwig",
       "targetId": "Monty Budwig",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13480"
+        "13480",
+        "15657",
+        "15685"
       ]
     },
     {
@@ -445,6 +517,63 @@
       "trackCount": 1,
       "tracks": [
         "13480"
+      ]
+    },
+    {
+      "name": "Gus Mancuso",
+      "targetId": "Gus Mancuso",
+      "trackCount": 1,
+      "tracks": [
+        "15650"
+      ]
+    },
+    {
+      "name": "Eugene Wright",
+      "targetId": "Eugene Wright",
+      "trackCount": 1,
+      "tracks": [
+        "15650"
+      ]
+    },
+    {
+      "name": "Cal Tjader",
+      "targetId": "Cal Tjader",
+      "trackCount": 1,
+      "tracks": [
+        "15650"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 2,
+      "tracks": [
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "Bill Holman",
+      "targetId": "Bill Holman",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
+      ]
+    },
+    {
+      "name": "Conte Candoli",
+      "targetId": "Conte Candoli",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
+      ]
+    },
+    {
+      "name": "Ed Leddy",
+      "targetId": "Ed Leddy",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
       ]
     }
   ]

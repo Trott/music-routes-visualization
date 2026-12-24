@@ -1,0 +1,82 @@
+{
+  "source": "Al Coster",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15667",
+      "names": [
+        "Watch What Happens"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Alma-Ville"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15688",
+      "names": [
+        "Ode to Billie Joe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "An Afternoon with the Vince Guaraldi Quartet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Quartet"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 2,
+      "tracks": [
+        "15667",
+        "15688"
+      ]
+    },
+    {
+      "name": "Eddie Duran",
+      "targetId": "Eddie Duran",
+      "trackCount": 2,
+      "tracks": [
+        "15667",
+        "15688"
+      ]
+    },
+    {
+      "name": "Kelly Bryan",
+      "targetId": "Kelly Bryan",
+      "trackCount": 1,
+      "tracks": [
+        "15667"
+      ]
+    },
+    {
+      "name": "Andy Acosta",
+      "targetId": "Andy Acosta",
+      "trackCount": 1,
+      "tracks": [
+        "15688"
+      ]
+    }
+  ]
+}

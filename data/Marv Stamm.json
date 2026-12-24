@@ -1,6 +1,6 @@
 {
   "source": "Marv Stamm",
-  "trackCount": 10,
+  "trackCount": 14,
   "tracks": [
     {
       "_id": "6550",
@@ -201,6 +201,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15519",
+      "names": [
+        "A Sunday Afternoon Feeling"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Journey"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Arif Mardin"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15556",
+      "names": [
+        "Emily"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Summertime"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Paul Desmond"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15631",
+      "names": [
+        "A Waltz For Diane"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hip Vibrations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cal Tjader"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15636",
+      "names": [
+        "Teach Me Tonight"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Night Song"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Kenny Burrell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -222,7 +302,7 @@
     {
       "name": "Wayne Andre",
       "targetId": "Wayne Andre",
-      "trackCount": 10,
+      "trackCount": 12,
       "tracks": [
         "6550",
         "6551",
@@ -233,7 +313,9 @@
         "6556",
         "6557",
         "14122",
-        "14123"
+        "14123",
+        "15556",
+        "15636"
       ]
     },
     {
@@ -286,7 +368,7 @@
     {
       "name": "Frank Wess",
       "targetId": "Frank Wess",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -295,7 +377,8 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "15519"
       ]
     },
     {
@@ -346,7 +429,7 @@
     {
       "name": "Tony Studd",
       "targetId": "Tony Studd",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -355,13 +438,14 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "15519"
       ]
     },
     {
       "name": "Paul Faulise",
       "targetId": "Paul Faulise",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -370,13 +454,14 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "15556"
       ]
     },
     {
       "name": "James Buffington",
       "targetId": "James Buffington",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -385,7 +470,8 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "15556"
       ]
     },
     {
@@ -406,7 +492,7 @@
     {
       "name": "Jerome Richardson",
       "targetId": "Jerome Richardson",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -415,7 +501,8 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "15631"
       ]
     },
     {
@@ -524,6 +611,307 @@
       "tracks": [
         "14122",
         "14123"
+      ]
+    },
+    {
+      "name": "Mel Davis",
+      "targetId": "Mel Davis",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "David \"Fathead\" Newman",
+      "targetId": "David \"Fathead\" Newman",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "Seldon Powell",
+      "targetId": "Seldon Powell",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "Pepper Adams",
+      "targetId": "Pepper Adams",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "Arif Mardin",
+      "targetId": "Arif Mardin",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "David Spinozza",
+      "targetId": "David Spinozza",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 4,
+      "tracks": [
+        "15519",
+        "15556",
+        "15631",
+        "15636"
+      ]
+    },
+    {
+      "name": "Grady Tate",
+      "targetId": "Grady Tate",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "Urszula Dudziak",
+      "targetId": "Urszula Dudziak",
+      "trackCount": 1,
+      "tracks": [
+        "15519"
+      ]
+    },
+    {
+      "name": "Burt Collins",
+      "targetId": "Burt Collins",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "John Eckert",
+      "targetId": "John Eckert",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Joe Shepley",
+      "targetId": "Joe Shepley",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Urbie Green",
+      "targetId": "Urbie Green",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Bill Watrous",
+      "targetId": "Bill Watrous",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Kai Winding",
+      "targetId": "Kai Winding",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Ray Alonge",
+      "targetId": "Ray Alonge",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Tony Miranda",
+      "targetId": "Tony Miranda",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Paul Desmond",
+      "targetId": "Paul Desmond",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Herbie Hancock",
+      "targetId": "Herbie Hancock",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Idris Muhammad",
+      "targetId": "Idris Muhammad",
+      "trackCount": 1,
+      "tracks": [
+        "15556"
+      ]
+    },
+    {
+      "name": "Ernie Royal",
+      "targetId": "Ernie Royal",
+      "trackCount": 1,
+      "tracks": [
+        "15631"
+      ]
+    },
+    {
+      "name": "J.J. Johnson",
+      "targetId": "J.J. Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "15631",
+        "15636"
+      ]
+    },
+    {
+      "name": "Alan Raph",
+      "targetId": "Alan Raph",
+      "trackCount": 2,
+      "tracks": [
+        "15631",
+        "15636"
+      ]
+    },
+    {
+      "name": "Cal Tjader",
+      "targetId": "Cal Tjader",
+      "trackCount": 1,
+      "tracks": [
+        "15631"
+      ]
+    },
+    {
+      "name": "John Bunch",
+      "targetId": "John Bunch",
+      "trackCount": 1,
+      "tracks": [
+        "15631"
+      ]
+    },
+    {
+      "name": "Mel Lewis",
+      "targetId": "Mel Lewis",
+      "trackCount": 1,
+      "tracks": [
+        "15631"
+      ]
+    },
+    {
+      "name": "Ray Barretto",
+      "targetId": "Ray Barretto",
+      "trackCount": 1,
+      "tracks": [
+        "15631"
+      ]
+    },
+    {
+      "name": "Bobby Rosengarden",
+      "targetId": "Bobby Rosengarden",
+      "trackCount": 1,
+      "tracks": [
+        "15631"
+      ]
+    },
+    {
+      "name": "Jimmy Cleveland",
+      "targetId": "Jimmy Cleveland",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Thomas Mitchell",
+      "targetId": "Thomas Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Jay Sherman",
+      "targetId": "Jay Sherman",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Phil Bodner",
+      "targetId": "Phil Bodner",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Kenny Burrell",
+      "targetId": "Kenny Burrell",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Billy Cobham",
+      "targetId": "Billy Cobham",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Jack Jennings",
+      "targetId": "Jack Jennings",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
+      ]
+    },
+    {
+      "name": "Don Sebesky",
+      "targetId": "Don Sebesky",
+      "trackCount": 1,
+      "tracks": [
+        "15636"
       ]
     }
   ]

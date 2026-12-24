@@ -1,0 +1,103 @@
+{
+  "source": "Jerry Granelli",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15661",
+      "names": [
+        "Days of Wine and Roses"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi, Bola Sete and Friends"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        },
+        {
+          "names": [
+            "Bola Sete"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15680",
+      "names": [
+        "Treat Street"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Latin Side of Vince Guaraldi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Sextet"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 2,
+      "tracks": [
+        "15661",
+        "15680"
+      ]
+    },
+    {
+      "name": "Bola Sete",
+      "targetId": "Bola Sete",
+      "trackCount": 1,
+      "tracks": [
+        "15661"
+      ]
+    },
+    {
+      "name": "Fred Marshall",
+      "targetId": "Fred Marshall",
+      "trackCount": 2,
+      "tracks": [
+        "15661",
+        "15680"
+      ]
+    },
+    {
+      "name": "Eddie Duran",
+      "targetId": "Eddie Duran",
+      "trackCount": 1,
+      "tracks": [
+        "15680"
+      ]
+    },
+    {
+      "name": "Bill Fitch",
+      "targetId": "Bill Fitch",
+      "trackCount": 1,
+      "tracks": [
+        "15680"
+      ]
+    },
+    {
+      "name": "Benny Velarde",
+      "targetId": "Benny Velarde",
+      "trackCount": 1,
+      "tracks": [
+        "15680"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "source": "Bobby Hutcherson",
-  "trackCount": 5,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "7074",
@@ -101,19 +101,81 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15529",
+      "names": [
+        "A Shade Of Jade"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mode For Joe"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joe Henderson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15545",
+      "names": [
+        "Little B's Poem"
+      ],
+      "releases": [
+        {
+          "names": [
+            "One Night With Blue Note Volume 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bobby Hutcherson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15547",
+      "names": [
+        "Arboretum"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Foreign Intrigue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Williams"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Tony Williams",
       "targetId": "Tony Williams",
-      "trackCount": 5,
+      "trackCount": 7,
       "tracks": [
         "7074",
         "7075",
         "7076",
         "7077",
-        "7078"
+        "7078",
+        "15545",
+        "15547"
       ]
     },
     {
@@ -150,6 +212,96 @@
         "7076",
         "7077",
         "7078"
+      ]
+    },
+    {
+      "name": "Lee Morgan",
+      "targetId": "Lee Morgan",
+      "trackCount": 1,
+      "tracks": [
+        "15529"
+      ]
+    },
+    {
+      "name": "Curtis Fuller",
+      "targetId": "Curtis Fuller",
+      "trackCount": 1,
+      "tracks": [
+        "15529"
+      ]
+    },
+    {
+      "name": "Joe Henderson",
+      "targetId": "Joe Henderson",
+      "trackCount": 1,
+      "tracks": [
+        "15529"
+      ]
+    },
+    {
+      "name": "Cedar Walton",
+      "targetId": "Cedar Walton",
+      "trackCount": 1,
+      "tracks": [
+        "15529"
+      ]
+    },
+    {
+      "name": "Ron Carter",
+      "targetId": "Ron Carter",
+      "trackCount": 3,
+      "tracks": [
+        "15529",
+        "15545",
+        "15547"
+      ]
+    },
+    {
+      "name": "Joe Chambers",
+      "targetId": "Joe Chambers",
+      "trackCount": 1,
+      "tracks": [
+        "15529"
+      ]
+    },
+    {
+      "name": "James Newton",
+      "targetId": "James Newton",
+      "trackCount": 1,
+      "tracks": [
+        "15545"
+      ]
+    },
+    {
+      "name": "Herbie Hancock",
+      "targetId": "Herbie Hancock",
+      "trackCount": 1,
+      "tracks": [
+        "15545"
+      ]
+    },
+    {
+      "name": "Wallace Roney",
+      "targetId": "Wallace Roney",
+      "trackCount": 1,
+      "tracks": [
+        "15547"
+      ]
+    },
+    {
+      "name": "Donald Harrison",
+      "targetId": "Donald Harrison",
+      "trackCount": 1,
+      "tracks": [
+        "15547"
+      ]
+    },
+    {
+      "name": "Mulgrew Miller",
+      "targetId": "Mulgrew Miller",
+      "trackCount": 1,
+      "tracks": [
+        "15547"
       ]
     }
   ]

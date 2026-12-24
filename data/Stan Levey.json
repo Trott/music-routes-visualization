@@ -1,6 +1,6 @@
 {
   "source": "Stan Levey",
-  "trackCount": 21,
+  "trackCount": 24,
   "tracks": [
     {
       "_id": "1642",
@@ -496,6 +496,71 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15657",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Frank Rosolino Quintet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Rosolino Quintet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15659",
+      "names": [
+        "Macedonia"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Little Band Big Jazz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Conte Candoli All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15685",
+      "names": [
+        "Blue Jazz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "West Coast Jazz in HiFi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Richie Kamuca"
+          ]
+        },
+        {
+          "names": [
+            "Bill Holman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -729,7 +794,7 @@
     {
       "name": "Richie Kamuca",
       "targetId": "Richie Kamuca",
-      "trackCount": 7,
+      "trackCount": 9,
       "tracks": [
         "9255",
         "9256",
@@ -737,7 +802,78 @@
         "9258",
         "9259",
         "9260",
-        "9261"
+        "9261",
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 3,
+      "tracks": [
+        "15657",
+        "15659",
+        "15685"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 2,
+      "tracks": [
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 2,
+      "tracks": [
+        "15657",
+        "15685"
+      ]
+    },
+    {
+      "name": "Conte Candoli",
+      "targetId": "Conte Candoli",
+      "trackCount": 2,
+      "tracks": [
+        "15659",
+        "15685"
+      ]
+    },
+    {
+      "name": "Buddy Collette",
+      "targetId": "Buddy Collette",
+      "trackCount": 1,
+      "tracks": [
+        "15659"
+      ]
+    },
+    {
+      "name": "Leroy Vinnegar",
+      "targetId": "Leroy Vinnegar",
+      "trackCount": 1,
+      "tracks": [
+        "15659"
+      ]
+    },
+    {
+      "name": "Bill Holman",
+      "targetId": "Bill Holman",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
+      ]
+    },
+    {
+      "name": "Ed Leddy",
+      "targetId": "Ed Leddy",
+      "trackCount": 1,
+      "tracks": [
+        "15685"
       ]
     }
   ]

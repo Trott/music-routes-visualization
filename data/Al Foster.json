@@ -1,6 +1,6 @@
 {
   "source": "Al Foster",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "14105",
@@ -38,6 +38,51 @@
         {
           "names": [
             "Eli Degibri"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15546",
+      "names": [
+        "Spur Of The Moment"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It's About Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "McCoy Tyner"
+          ]
+        },
+        {
+          "names": [
+            "Jackie McLean"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15594",
+      "names": [
+        "I'll Be Seeing You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This Bud's For You..."
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Shank And The Rhythm Section"
           ]
         }
       ]
@@ -111,9 +156,51 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
+      "trackCount": 3,
+      "tracks": [
+        "14726",
+        "15546",
+        "15594"
+      ]
+    },
+    {
+      "name": "Jon Faddis",
+      "targetId": "Jon Faddis",
       "trackCount": 1,
       "tracks": [
-        "14726"
+        "15546"
+      ]
+    },
+    {
+      "name": "Jackie McLean",
+      "targetId": "Jackie McLean",
+      "trackCount": 1,
+      "tracks": [
+        "15546"
+      ]
+    },
+    {
+      "name": "McCoy Tyner",
+      "targetId": "McCoy Tyner",
+      "trackCount": 1,
+      "tracks": [
+        "15546"
+      ]
+    },
+    {
+      "name": "Bud Shank",
+      "targetId": "Bud Shank",
+      "trackCount": 1,
+      "tracks": [
+        "15594"
+      ]
+    },
+    {
+      "name": "Kenny Barron",
+      "targetId": "Kenny Barron",
+      "trackCount": 1,
+      "tracks": [
+        "15594"
       ]
     }
   ]

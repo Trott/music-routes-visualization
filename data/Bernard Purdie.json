@@ -1,6 +1,6 @@
 {
   "source": "Bernard Purdie",
-  "trackCount": 37,
+  "trackCount": 40,
   "tracks": [
     {
       "_id": "2652",
@@ -776,6 +776,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15521",
+      "names": [
+        "Stompin' At The Savoy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Stompin' At The Savoy"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Robin Kenyatta"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15593",
+      "names": [
+        "Snap Your Fingers"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Real Ruth Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ruth Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15640",
+      "names": [
+        "The Revolution Will Not Be Televised"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Pieces of a Man"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gil Scott-Heron"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -799,9 +859,10 @@
     {
       "name": "Dr. John",
       "targetId": "Dr. John",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4534"
+        "4534",
+        "15521"
       ]
     },
     {
@@ -1641,20 +1702,22 @@
     {
       "name": "Richard Tee",
       "targetId": "Richard Tee",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14106",
-        "14117"
+        "14117",
+        "15593"
       ]
     },
     {
       "name": "Hubert Laws",
       "targetId": "Hubert Laws",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "14107",
         "14122",
-        "14123"
+        "14123",
+        "15640"
       ]
     },
     {
@@ -1684,13 +1747,16 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 5,
+      "trackCount": 8,
       "tracks": [
         "14107",
         "14114",
         "14115",
         "14116",
-        "14117"
+        "14117",
+        "15521",
+        "15593",
+        "15640"
       ]
     },
     {
@@ -2286,6 +2352,87 @@
       "tracks": [
         "14122",
         "14123"
+      ]
+    },
+    {
+      "name": "Lew Soloff",
+      "targetId": "Lew Soloff",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "Jimmy Knepper",
+      "targetId": "Jimmy Knepper",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "Robin Kenyatta",
+      "targetId": "Robin Kenyatta",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "David Spinozza",
+      "targetId": "David Spinozza",
+      "trackCount": 2,
+      "tracks": [
+        "15521",
+        "15593"
+      ]
+    },
+    {
+      "name": "Gilmore Digap",
+      "targetId": "Gilmore Digap",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "Robin Clark",
+      "targetId": "Robin Clark",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "Carl Hall",
+      "targetId": "Carl Hall",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "Tasha Thomas",
+      "targetId": "Tasha Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "15521"
+      ]
+    },
+    {
+      "name": "Ruth Brown",
+      "targetId": "Ruth Brown",
+      "trackCount": 1,
+      "tracks": [
+        "15593"
+      ]
+    },
+    {
+      "name": "Gil Scott-Heron",
+      "targetId": "Gil Scott-Heron",
+      "trackCount": 1,
+      "tracks": [
+        "15640"
       ]
     }
   ]

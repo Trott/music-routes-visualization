@@ -1,6 +1,6 @@
 {
   "source": "Matthew Raimondi",
-  "trackCount": 5,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "8767",
@@ -101,6 +101,51 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15552",
+      "names": [
+        "The Loop"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Have You Met Miss Jones"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Artie Butler"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15579",
+      "names": [
+        "Remember When"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The October Suite"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Steve Kuhn"
+          ]
+        },
+        {
+          "names": [
+            "Gary McFarland"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -117,20 +162,23 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "8767",
         "8768",
         "8769",
-        "8770"
+        "8770",
+        "15552",
+        "15579"
       ]
     },
     {
       "name": "Herbie Hancock",
       "targetId": "Herbie Hancock",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "10310"
+        "10310",
+        "15552"
       ]
     },
     {
@@ -323,13 +371,14 @@
     {
       "name": "Charles McCracken",
       "targetId": "Charles McCracken",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "8767",
         "8768",
         "8769",
         "8770",
-        "10310"
+        "10310",
+        "15579"
       ]
     },
     {
@@ -388,9 +437,10 @@
     {
       "name": "Harry Lookofsky",
       "targetId": "Harry Lookofsky",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "10310"
+        "10310",
+        "15552"
       ]
     },
     {
@@ -463,6 +513,222 @@
       "trackCount": 1,
       "tracks": [
         "10310"
+      ]
+    },
+    {
+      "name": "Morton Bullman",
+      "targetId": "Morton Bullman",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Thomas Mitchell",
+      "targetId": "Thomas Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Benny Powell",
+      "targetId": "Benny Powell",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Jerome Richardson",
+      "targetId": "Jerome Richardson",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Arthur Bogin",
+      "targetId": "Arthur Bogin",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Peter Dimitriades",
+      "targetId": "Peter Dimitriades",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Joseph Haber",
+      "targetId": "Joseph Haber",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Louis Haber",
+      "targetId": "Louis Haber",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "David Sackson",
+      "targetId": "David Sackson",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Irving Spice",
+      "targetId": "Irving Spice",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Louis Stone",
+      "targetId": "Louis Stone",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Murray Sandry",
+      "targetId": "Murray Sandry",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Bernard Zaslav",
+      "targetId": "Bernard Zaslav",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Seymour Barab",
+      "targetId": "Seymour Barab",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Corky Hale",
+      "targetId": "Corky Hale",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Artie Butler",
+      "targetId": "Artie Butler",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Vincent Bell",
+      "targetId": "Vincent Bell",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Sal Di Troia",
+      "targetId": "Sal Di Troia",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Charles Macey",
+      "targetId": "Charles Macey",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Gary Chester",
+      "targetId": "Gary Chester",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "George Devens",
+      "targetId": "George Devens",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Richie Ritz",
+      "targetId": "Richie Ritz",
+      "trackCount": 1,
+      "tracks": [
+        "15552"
+      ]
+    },
+    {
+      "name": "Isador Cohen",
+      "targetId": "Isador Cohen",
+      "trackCount": 1,
+      "tracks": [
+        "15579"
+      ]
+    },
+    {
+      "name": "Alfred Brown",
+      "targetId": "Alfred Brown",
+      "trackCount": 1,
+      "tracks": [
+        "15579"
+      ]
+    },
+    {
+      "name": "Steve Kuhn",
+      "targetId": "Steve Kuhn",
+      "trackCount": 1,
+      "tracks": [
+        "15579"
+      ]
+    },
+    {
+      "name": "Marty Morell",
+      "targetId": "Marty Morell",
+      "trackCount": 1,
+      "tracks": [
+        "15579"
+      ]
+    },
+    {
+      "name": "Gary McFarland",
+      "targetId": "Gary McFarland",
+      "trackCount": 1,
+      "tracks": [
+        "15579"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Chet Baker",
-  "trackCount": 5,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "8767",
@@ -106,6 +106,76 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15484",
+      "names": [
+        "Ah, Rio"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Patrao"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ron Carter"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15571",
+      "names": [
+        "Line For Lyons"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Carnegie Hall Concert Volume 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gerry Mulligan"
+          ]
+        },
+        {
+          "names": [
+            "Chet Baker"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15697",
+      "names": [
+        "Silent Night, Pt. 2"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Silent Nights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chet Baker"
+          ]
+        },
+        {
+          "names": [
+            "Christopher Mason"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -138,12 +208,14 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "8767",
         "8768",
         "8769",
-        "8770"
+        "8770",
+        "15484",
+        "15571"
       ]
     },
     {
@@ -195,11 +267,12 @@
     {
       "name": "John Scofield",
       "targetId": "John Scofield",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "8767",
         "8768",
-        "8769"
+        "8769",
+        "15571"
       ]
     },
     {
@@ -380,9 +453,114 @@
     {
       "name": "Kenny Barron",
       "targetId": "Kenny Barron",
+      "trackCount": 2,
+      "tracks": [
+        "8770",
+        "15484"
+      ]
+    },
+    {
+      "name": "Aloísio Aguiar",
+      "targetId": "Aloísio Aguiar",
       "trackCount": 1,
       "tracks": [
-        "8770"
+        "15484"
+      ]
+    },
+    {
+      "name": "Amaury Tristão",
+      "targetId": "Amaury Tristão",
+      "trackCount": 1,
+      "tracks": [
+        "15484"
+      ]
+    },
+    {
+      "name": "Edison Machado",
+      "targetId": "Edison Machado",
+      "trackCount": 1,
+      "tracks": [
+        "15484"
+      ]
+    },
+    {
+      "name": "Naná Vasconcelos",
+      "targetId": "Naná Vasconcelos",
+      "trackCount": 1,
+      "tracks": [
+        "15484"
+      ]
+    },
+    {
+      "name": "Ed Byrne",
+      "targetId": "Ed Byrne",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Gerry Mulligan",
+      "targetId": "Gerry Mulligan",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Dave Samuels",
+      "targetId": "Dave Samuels",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Bob James",
+      "targetId": "Bob James",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Harvey Mason",
+      "targetId": "Harvey Mason",
+      "trackCount": 1,
+      "tracks": [
+        "15571"
+      ]
+    },
+    {
+      "name": "Christopher Mason",
+      "targetId": "Christopher Mason",
+      "trackCount": 1,
+      "tracks": [
+        "15697"
+      ]
+    },
+    {
+      "name": "Mike Pellera",
+      "targetId": "Mike Pellera",
+      "trackCount": 1,
+      "tracks": [
+        "15697"
+      ]
+    },
+    {
+      "name": "James Singleton",
+      "targetId": "James Singleton",
+      "trackCount": 1,
+      "tracks": [
+        "15697"
+      ]
+    },
+    {
+      "name": "Johnny Vidacovich",
+      "targetId": "Johnny Vidacovich",
+      "trackCount": 1,
+      "tracks": [
+        "15697"
       ]
     }
   ]

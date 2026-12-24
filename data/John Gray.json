@@ -1,0 +1,107 @@
+{
+  "source": "John Gray",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15665",
+      "names": [
+        "Peppermint Patty"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vince Guaraldi with the San Francisco Boys Chorus"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi Consort"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15681",
+      "names": [
+        "Linus and Lucy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "It's the Great Pumpkin, Charlie Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vince Guaraldi"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Vince Guaraldi",
+      "targetId": "Vince Guaraldi",
+      "trackCount": 2,
+      "tracks": [
+        "15665",
+        "15681"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Ronny Lang",
+      "targetId": "Ronny Lang",
+      "trackCount": 2,
+      "tracks": [
+        "15665",
+        "15681"
+      ]
+    },
+    {
+      "name": "Monty Budwig",
+      "targetId": "Monty Budwig",
+      "trackCount": 2,
+      "tracks": [
+        "15665",
+        "15681"
+      ]
+    },
+    {
+      "name": "John Rae",
+      "targetId": "John Rae",
+      "trackCount": 1,
+      "tracks": [
+        "15665"
+      ]
+    },
+    {
+      "name": "Colin Bailey",
+      "targetId": "Colin Bailey",
+      "trackCount": 1,
+      "tracks": [
+        "15681"
+      ]
+    },
+    {
+      "name": "Mannie Klein",
+      "targetId": "Mannie Klein",
+      "trackCount": 1,
+      "tracks": [
+        "15681"
+      ]
+    }
+  ]
+}
