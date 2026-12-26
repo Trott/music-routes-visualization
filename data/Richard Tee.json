@@ -1,6 +1,6 @@
 {
   "source": "Richard Tee",
-  "trackCount": 10,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "2022",
@@ -206,6 +206,146 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15837",
+      "names": [
+        "Happy Times"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Weapon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "David \"Fathead\" Newman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15838",
+      "names": [
+        "You Can't Always Get What You Want"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Weapon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "David \"Fathead\" Newman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15842",
+      "names": [
+        "Southern Lady"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Luxury You Can Afford"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joe Cocker"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15843",
+      "names": [
+        "What You Did to Me Last Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Luxury You Can Afford"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joe Cocker"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15866",
+      "names": [
+        "Street Side"
+      ],
+      "releases": [
+        {
+          "names": [
+            "City Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. John"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15867",
+      "names": [
+        "Snake Eyes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "City Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. John"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15868",
+      "names": [
+        "Sonata / He's a Hero"
+      ],
+      "releases": [
+        {
+          "names": [
+            "City Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. John"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -306,19 +446,24 @@
     {
       "name": "Steve Gadd",
       "targetId": "Steve Gadd",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "4535"
+        "4535",
+        "15866",
+        "15867",
+        "15868"
       ]
     },
     {
       "name": "Ralph MacDonald",
       "targetId": "Ralph MacDonald",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "4535",
         "14106",
-        "15646"
+        "15646",
+        "15837",
+        "15838"
       ]
     },
     {
@@ -462,11 +607,13 @@
     {
       "name": "Bernard Purdie",
       "targetId": "Bernard Purdie",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "14106",
         "14117",
-        "15593"
+        "15593",
+        "15842",
+        "15843"
       ]
     },
     {
@@ -488,18 +635,26 @@
     {
       "name": "Cornell Dupree",
       "targetId": "Cornell Dupree",
-      "trackCount": 2,
+      "trackCount": 6,
       "tracks": [
         "14106",
-        "14117"
+        "14117",
+        "15837",
+        "15838",
+        "15842",
+        "15843"
       ]
     },
     {
       "name": "Chuck Rainey",
       "targetId": "Chuck Rainey",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "14106"
+        "14106",
+        "15837",
+        "15838",
+        "15842",
+        "15843"
       ]
     },
     {
@@ -672,9 +827,11 @@
     {
       "name": "David Spinozza",
       "targetId": "David Spinozza",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15593"
+        "15593",
+        "15837",
+        "15838"
       ]
     },
     {
@@ -979,6 +1136,271 @@
       "trackCount": 1,
       "tracks": [
         "15646"
+      ]
+    },
+    {
+      "name": "Dr. John",
+      "targetId": "Dr. John",
+      "trackCount": 7,
+      "tracks": [
+        "15837",
+        "15838",
+        "15842",
+        "15843",
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "David \"Fathead\" Newman",
+      "targetId": "David \"Fathead\" Newman",
+      "trackCount": 2,
+      "tracks": [
+        "15837",
+        "15838"
+      ]
+    },
+    {
+      "name": "Ernie Royal",
+      "targetId": "Ernie Royal",
+      "trackCount": 1,
+      "tracks": [
+        "15837"
+      ]
+    },
+    {
+      "name": "Joe Wilder",
+      "targetId": "Joe Wilder",
+      "trackCount": 1,
+      "tracks": [
+        "15837"
+      ]
+    },
+    {
+      "name": "Frank Wess",
+      "targetId": "Frank Wess",
+      "trackCount": 1,
+      "tracks": [
+        "15837"
+      ]
+    },
+    {
+      "name": "Seldon Powell",
+      "targetId": "Seldon Powell",
+      "trackCount": 1,
+      "tracks": [
+        "15837"
+      ]
+    },
+    {
+      "name": "Charlie Fowlkes",
+      "targetId": "Charlie Fowlkes",
+      "trackCount": 1,
+      "tracks": [
+        "15837"
+      ]
+    },
+    {
+      "name": "Wilmer Wise",
+      "targetId": "Wilmer Wise",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Daniel Orlock",
+      "targetId": "Daniel Orlock",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Robert Moore",
+      "targetId": "Robert Moore",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Paul Ingraham",
+      "targetId": "Paul Ingraham",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Jonathan Dorn",
+      "targetId": "Jonathan Dorn",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Jeanette Brown",
+      "targetId": "Jeanette Brown",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Judy Clay",
+      "targetId": "Judy Clay",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Myrna Smith",
+      "targetId": "Myrna Smith",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Sylvia Shemwell",
+      "targetId": "Sylvia Shemwell",
+      "trackCount": 1,
+      "tracks": [
+        "15838"
+      ]
+    },
+    {
+      "name": "Joe Cocker",
+      "targetId": "Joe Cocker",
+      "trackCount": 2,
+      "tracks": [
+        "15842",
+        "15843"
+      ]
+    },
+    {
+      "name": "Allen Toussaint",
+      "targetId": "Allen Toussaint",
+      "trackCount": 2,
+      "tracks": [
+        "15842",
+        "15843"
+      ]
+    },
+    {
+      "name": "Ronald Eades",
+      "targetId": "Ronald Eades",
+      "trackCount": 1,
+      "tracks": [
+        "15843"
+      ]
+    },
+    {
+      "name": "Harvey Thompson",
+      "targetId": "Harvey Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "15843"
+      ]
+    },
+    {
+      "name": "Charles Rose",
+      "targetId": "Charles Rose",
+      "trackCount": 1,
+      "tracks": [
+        "15843"
+      ]
+    },
+    {
+      "name": "Harrison Calloway Jr.",
+      "targetId": "Harrison Calloway Jr.",
+      "trackCount": 1,
+      "tracks": [
+        "15843"
+      ]
+    },
+    {
+      "name": "Wayne Jackson",
+      "targetId": "Wayne Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "15843"
+      ]
+    },
+    {
+      "name": "Hugh McCracken",
+      "targetId": "Hugh McCracken",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "John Tropea",
+      "targetId": "John Tropea",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Will Lee",
+      "targetId": "Will Lee",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Arthur Jenkins",
+      "targetId": "Arthur Jenkins",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Neil Larsen",
+      "targetId": "Neil Larsen",
+      "trackCount": 1,
+      "tracks": [
+        "15866"
+      ]
+    },
+    {
+      "name": "Buzzy Feiten",
+      "targetId": "Buzzy Feiten",
+      "trackCount": 1,
+      "tracks": [
+        "15867"
+      ]
+    },
+    {
+      "name": "Plas Johnson",
+      "targetId": "Plas Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "15868"
+      ]
+    },
+    {
+      "name": "Alvin Batiste",
+      "targetId": "Alvin Batiste",
+      "trackCount": 1,
+      "tracks": [
+        "15868"
       ]
     }
   ]

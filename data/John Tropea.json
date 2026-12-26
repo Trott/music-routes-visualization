@@ -1,6 +1,6 @@
 {
   "source": "John Tropea",
-  "trackCount": 2,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "12670",
@@ -41,6 +41,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15866",
+      "names": [
+        "Street Side"
+      ],
+      "releases": [
+        {
+          "names": [
+            "City Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. John"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15867",
+      "names": [
+        "Snake Eyes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "City Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. John"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15868",
+      "names": [
+        "Sonata / He's a Hero"
+      ],
+      "releases": [
+        {
+          "names": [
+            "City Lights"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. John"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -55,9 +115,12 @@
     {
       "name": "Hugh McCracken",
       "targetId": "Hugh McCracken",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "12670"
+        "12670",
+        "15866",
+        "15867",
+        "15868"
       ]
     },
     {
@@ -71,9 +134,12 @@
     {
       "name": "Steve Gadd",
       "targetId": "Steve Gadd",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "12670"
+        "12670",
+        "15866",
+        "15867",
+        "15868"
       ]
     },
     {
@@ -283,6 +349,78 @@
       "trackCount": 1,
       "tracks": [
         "15486"
+      ]
+    },
+    {
+      "name": "Dr. John",
+      "targetId": "Dr. John",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Richard Tee",
+      "targetId": "Richard Tee",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Will Lee",
+      "targetId": "Will Lee",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Arthur Jenkins",
+      "targetId": "Arthur Jenkins",
+      "trackCount": 3,
+      "tracks": [
+        "15866",
+        "15867",
+        "15868"
+      ]
+    },
+    {
+      "name": "Neil Larsen",
+      "targetId": "Neil Larsen",
+      "trackCount": 1,
+      "tracks": [
+        "15866"
+      ]
+    },
+    {
+      "name": "Buzzy Feiten",
+      "targetId": "Buzzy Feiten",
+      "trackCount": 1,
+      "tracks": [
+        "15867"
+      ]
+    },
+    {
+      "name": "Plas Johnson",
+      "targetId": "Plas Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "15868"
+      ]
+    },
+    {
+      "name": "Alvin Batiste",
+      "targetId": "Alvin Batiste",
+      "trackCount": 1,
+      "tracks": [
+        "15868"
       ]
     }
   ]

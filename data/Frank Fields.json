@@ -1,6 +1,6 @@
 {
   "source": "Frank Fields",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "4500",
@@ -38,6 +38,46 @@
         {
           "names": [
             "Clarence \"Frogman\" Henry"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15853",
+      "names": [
+        "Storm Warning"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mos' Scocious: The Dr. John Anthology"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mac Rebennack"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15854",
+      "names": [
+        "Sahara"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mos' Scocious: The Dr. John Anthology"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mac Rebennack & His Orchestra"
           ]
         }
       ]
@@ -79,18 +119,21 @@
     {
       "name": "Alvin \"Red\" Tyler",
       "targetId": "Alvin \"Red\" Tyler",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4500"
+        "4500",
+        "15853"
       ]
     },
     {
       "name": "Lee Allen",
       "targetId": "Lee Allen",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "4500",
-        "13433"
+        "13433",
+        "15853",
+        "15854"
       ]
     },
     {
@@ -139,6 +182,40 @@
       "trackCount": 1,
       "tracks": [
         "13433"
+      ]
+    },
+    {
+      "name": "Dr. John",
+      "targetId": "Dr. John",
+      "trackCount": 2,
+      "tracks": [
+        "15853",
+        "15854"
+      ]
+    },
+    {
+      "name": "Allen Toussaint",
+      "targetId": "Allen Toussaint",
+      "trackCount": 1,
+      "tracks": [
+        "15853"
+      ]
+    },
+    {
+      "name": "Charles Williams",
+      "targetId": "Charles Williams",
+      "trackCount": 2,
+      "tracks": [
+        "15853",
+        "15854"
+      ]
+    },
+    {
+      "name": "Melvin Lastie",
+      "targetId": "Melvin Lastie",
+      "trackCount": 1,
+      "tracks": [
+        "15853"
       ]
     }
   ]
