@@ -1,6 +1,6 @@
 {
   "source": "Warren Haynes",
-  "trackCount": 3,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "11261",
@@ -206,6 +206,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16390",
+      "names": [
+        "Tear Me Down"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Deep End, Volume 1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gov't Mule"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -221,9 +241,10 @@
     {
       "name": "Matt Abts",
       "targetId": "Matt Abts",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "11261"
+        "11261",
+        "16390"
       ]
     },
     {
@@ -560,6 +581,22 @@
       "trackCount": 1,
       "tracks": [
         "15869"
+      ]
+    },
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 1,
+      "tracks": [
+        "16390"
+      ]
+    },
+    {
+      "name": "Bernie Worrell",
+      "targetId": "Bernie Worrell",
+      "trackCount": 1,
+      "tracks": [
+        "16390"
       ]
     }
   ]

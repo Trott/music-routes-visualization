@@ -1,6 +1,6 @@
 {
   "source": "Priest \"Soopafly\" Brooks",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "711",
@@ -21,15 +21,57 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16412",
+      "names": [
+        "Bootdullivan Is Soopafly"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Album of the Year #1 Funkateer"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16416",
+      "names": [
+        "Chicken & Fries"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Album of the Year #1 Funkateer"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Bootsy Collins",
       "targetId": "Bootsy Collins",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "711"
+        "711",
+        "16412",
+        "16416"
       ]
     },
     {
@@ -94,6 +136,54 @@
       "trackCount": 1,
       "tracks": [
         "711"
+      ]
+    },
+    {
+      "name": "Ouiwey Collins",
+      "targetId": "Ouiwey Collins",
+      "trackCount": 1,
+      "tracks": [
+        "16412"
+      ]
+    },
+    {
+      "name": "Kokane",
+      "targetId": "Kokane",
+      "trackCount": 1,
+      "tracks": [
+        "16412"
+      ]
+    },
+    {
+      "name": "Daz Dillinger",
+      "targetId": "Daz Dillinger",
+      "trackCount": 1,
+      "tracks": [
+        "16412"
+      ]
+    },
+    {
+      "name": "Myra Washington",
+      "targetId": "Myra Washington",
+      "trackCount": 1,
+      "tracks": [
+        "16416"
+      ]
+    },
+    {
+      "name": "Baby Triggy",
+      "targetId": "Baby Triggy",
+      "trackCount": 1,
+      "tracks": [
+        "16416"
+      ]
+    },
+    {
+      "name": "FANTAAZMA",
+      "targetId": "FANTAAZMA",
+      "trackCount": 1,
+      "tracks": [
+        "16416"
       ]
     }
   ]

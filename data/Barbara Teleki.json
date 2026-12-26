@@ -1,0 +1,73 @@
+{
+  "source": "Barbara Teleki",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "16439",
+      "names": [
+        "Bucket Girls"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Metal Health"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins & Buckethead"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16448",
+      "names": [
+        "Barbie T & Me (Tribute to Buckethead)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Album of the Year #1 Funkateer"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16439",
+        "16448"
+      ]
+    },
+    {
+      "name": "Buckethead",
+      "targetId": "Buckethead",
+      "trackCount": 1,
+      "tracks": [
+        "16439"
+      ]
+    },
+    {
+      "name": "Nate Alien8",
+      "targetId": "Nate Alien8",
+      "trackCount": 1,
+      "tracks": [
+        "16439"
+      ]
+    }
+  ]
+}

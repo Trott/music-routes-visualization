@@ -1,0 +1,89 @@
+{
+  "source": "Razzberry",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "16385",
+      "names": [
+        "Yummy, I Got the Munchies"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tha Funk Capital of the World"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16431",
+      "names": [
+        "Sleigh Ride"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Christmas Is 4 Ever"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16385",
+        "16431"
+      ]
+    },
+    {
+      "name": "Musiq Soulchild",
+      "targetId": "Musiq Soulchild",
+      "trackCount": 1,
+      "tracks": [
+        "16385"
+      ]
+    },
+    {
+      "name": "Tom Joyner",
+      "targetId": "Tom Joyner",
+      "trackCount": 1,
+      "tracks": [
+        "16385"
+      ]
+    },
+    {
+      "name": "Charlie Daniels",
+      "targetId": "Charlie Daniels",
+      "trackCount": 1,
+      "tracks": [
+        "16431"
+      ]
+    },
+    {
+      "name": "Leroy \"Sugarfoot\" Bonner",
+      "targetId": "Leroy \"Sugarfoot\" Bonner",
+      "trackCount": 1,
+      "tracks": [
+        "16431"
+      ]
+    }
+  ]
+}

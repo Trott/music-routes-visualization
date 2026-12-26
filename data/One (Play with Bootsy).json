@@ -1,0 +1,74 @@
+{
+  "source": "One",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "16404",
+      "names": [
+        "Groove Eternal"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Play with Bootsy: A Tribute to the Funk"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16405",
+      "names": [
+        "Dance to the Music"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Play with Bootsy: A Tribute to the Funk"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16404",
+        "16405"
+      ]
+    },
+    {
+      "name": "Bobby Womack",
+      "targetId": "Bobby Womack",
+      "trackCount": 1,
+      "tracks": [
+        "16404"
+      ]
+    },
+    {
+      "name": "Ingo Schröder",
+      "targetId": "Ingo Schröder",
+      "trackCount": 2,
+      "tracks": [
+        "16404",
+        "16405"
+      ]
+    }
+  ]
+}

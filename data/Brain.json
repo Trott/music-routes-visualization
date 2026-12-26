@@ -1,6 +1,6 @@
 {
   "source": "Brain",
-  "trackCount": 15,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "147",
@@ -306,15 +306,56 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16333",
+      "names": [
+        "Animal Behavior"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Funkcronomicon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Praxis"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16450",
+      "names": [
+        "Life-IS IN-Deliver"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Living on Another Frequency"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Science Faxtion"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Bernie Worrell",
       "targetId": "Bernie Worrell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "147"
+        "147",
+        "16333"
       ]
     },
     {
@@ -333,10 +374,12 @@
     {
       "name": "Buckethead",
       "targetId": "Buckethead",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "147",
-        "6290"
+        "6290",
+        "16333",
+        "16450"
       ]
     },
     {
@@ -527,6 +570,39 @@
       "trackCount": 1,
       "tracks": [
         "15762"
+      ]
+    },
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16333",
+        "16450"
+      ]
+    },
+    {
+      "name": "AF Next Man Flip",
+      "targetId": "AF Next Man Flip",
+      "trackCount": 1,
+      "tracks": [
+        "16333"
+      ]
+    },
+    {
+      "name": "Bill Laswell",
+      "targetId": "Bill Laswell",
+      "trackCount": 1,
+      "tracks": [
+        "16333"
+      ]
+    },
+    {
+      "name": "Greg Hampton",
+      "targetId": "Greg Hampton",
+      "trackCount": 1,
+      "tracks": [
+        "16450"
       ]
     }
   ]

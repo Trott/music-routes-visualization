@@ -1,6 +1,6 @@
 {
   "source": "Bill Laswell",
-  "trackCount": 18,
+  "trackCount": 20,
   "tracks": [
     {
       "_id": "2027",
@@ -361,6 +361,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16333",
+      "names": [
+        "Animal Behavior"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Funkcronomicon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Praxis"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16334",
+      "names": [
+        "Sax Machine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Funkcronomicon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Maceo Parker"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -376,7 +416,7 @@
     {
       "name": "Bernie Worrell",
       "targetId": "Bernie Worrell",
-      "trackCount": 10,
+      "trackCount": 12,
       "tracks": [
         "12564",
         "12565",
@@ -387,7 +427,9 @@
         "12570",
         "12571",
         "12572",
-        "12573"
+        "12573",
+        "16333",
+        "16334"
       ]
     },
     {
@@ -675,6 +717,71 @@
       "trackCount": 1,
       "tracks": [
         "15426"
+      ]
+    },
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16333",
+        "16334"
+      ]
+    },
+    {
+      "name": "Buckethead",
+      "targetId": "Buckethead",
+      "trackCount": 1,
+      "tracks": [
+        "16333"
+      ]
+    },
+    {
+      "name": "AF Next Man Flip",
+      "targetId": "AF Next Man Flip",
+      "trackCount": 1,
+      "tracks": [
+        "16333"
+      ]
+    },
+    {
+      "name": "Brain",
+      "targetId": "Brain",
+      "trackCount": 1,
+      "tracks": [
+        "16333"
+      ]
+    },
+    {
+      "name": "Maceo Parker",
+      "targetId": "Maceo Parker",
+      "trackCount": 1,
+      "tracks": [
+        "16334"
+      ]
+    },
+    {
+      "name": "Bobby Byrd",
+      "targetId": "Bobby Byrd",
+      "trackCount": 1,
+      "tracks": [
+        "16334"
+      ]
+    },
+    {
+      "name": "Fred Wesley",
+      "targetId": "Fred Wesley",
+      "trackCount": 1,
+      "tracks": [
+        "16334"
+      ]
+    },
+    {
+      "name": "T-Bone",
+      "targetId": "T-Bone",
+      "trackCount": 1,
+      "tracks": [
+        "16334"
       ]
     }
   ]

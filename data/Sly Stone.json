@@ -1,6 +1,6 @@
 {
   "source": "Sly Stone",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "13446",
@@ -38,6 +38,26 @@
         {
           "names": [
             "Sly And The Family Stone"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16340",
+      "names": [
+        "Tell the World"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Funkcronomicon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Maceo Parker"
           ]
         }
       ]
@@ -96,6 +116,30 @@
       "tracks": [
         "13446",
         "13454"
+      ]
+    },
+    {
+      "name": "Maceo Parker",
+      "targetId": "Maceo Parker",
+      "trackCount": 1,
+      "tracks": [
+        "16340"
+      ]
+    },
+    {
+      "name": "Bobby Byrd",
+      "targetId": "Bobby Byrd",
+      "trackCount": 1,
+      "tracks": [
+        "16340"
+      ]
+    },
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 1,
+      "tracks": [
+        "16340"
       ]
     }
   ]

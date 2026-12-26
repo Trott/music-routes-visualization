@@ -1,6 +1,6 @@
 {
   "source": "John Jabo Starks",
-  "trackCount": 6,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "4553",
@@ -121,70 +121,202 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16305",
+      "names": [
+        "Super Bad, Pts. 1 & 2"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16306",
+      "names": [
+        "Talkin' Loud & Sayin' Nothing"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16308",
+      "names": [
+        "Soul Power, Pts. 1 & 2"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16309",
+      "names": [
+        "Brother Rapp/Ain't It Funky Now (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Star Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "James Brown"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16454",
+      "names": [
+        "Doin' the Do (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "James Brown's Funky People, Part 3"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bobby Byrd"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Bootsy Collins",
       "targetId": "Bootsy Collins",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "4553"
+        "4553",
+        "16305",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
       "name": "James Brown",
       "targetId": "James Brown",
-      "trackCount": 6,
+      "trackCount": 11,
       "tracks": [
         "4553",
         "13742",
         "13744",
         "13751",
         "13752",
-        "13753"
+        "13753",
+        "16305",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
       "name": "Bobby Byrd",
       "targetId": "Bobby Byrd",
-      "trackCount": 2,
+      "trackCount": 7,
       "tracks": [
         "4553",
-        "13744"
+        "13744",
+        "16305",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
       "name": "Catfish Collins",
       "targetId": "Catfish Collins",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "4553"
+        "4553",
+        "16305",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
       "name": "Robert Chopper McCullough",
       "targetId": "Robert Chopper McCullough",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "4553"
+        "4553",
+        "16305",
+        "16306"
       ]
     },
     {
       "name": "Clayton Gunnells",
       "targetId": "Clayton Gunnells",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "4553"
+        "4553",
+        "16305",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
       "name": "Darryl Hassan Jamison",
       "targetId": "Darryl Hassan Jamison",
-      "trackCount": 2,
+      "trackCount": 7,
       "tracks": [
         "4553",
-        "13751"
+        "13751",
+        "16305",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
@@ -244,13 +376,17 @@
     {
       "name": "St. Clair Pinckney",
       "targetId": "St. Clair Pinckney",
-      "trackCount": 5,
+      "trackCount": 9,
       "tracks": [
         "13742",
         "13744",
         "13751",
         "13752",
-        "13753"
+        "13753",
+        "16306",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
@@ -292,11 +428,14 @@
     {
       "name": "Fred Wesley",
       "targetId": "Fred Wesley",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "13751",
         "13752",
-        "13753"
+        "13753",
+        "16308",
+        "16309",
+        "16454"
       ]
     },
     {
@@ -321,11 +460,14 @@
     {
       "name": "Hearlon \"Cheese\" Martin",
       "targetId": "Hearlon \"Cheese\" Martin",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "13751",
         "13752",
-        "13753"
+        "13753",
+        "16306",
+        "16309",
+        "16454"
       ]
     },
     {
@@ -335,6 +477,24 @@
       "tracks": [
         "13751",
         "13753"
+      ]
+    },
+    {
+      "name": "Johnny Griggs",
+      "targetId": "Johnny Griggs",
+      "trackCount": 3,
+      "tracks": [
+        "16305",
+        "16306",
+        "16308"
+      ]
+    },
+    {
+      "name": "Bobby Roach",
+      "targetId": "Bobby Roach",
+      "trackCount": 1,
+      "tracks": [
+        "16308"
       ]
     }
   ]

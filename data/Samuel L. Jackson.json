@@ -1,0 +1,65 @@
+{
+  "source": "Samuel L. Jackson",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "16375",
+      "names": [
+        "After These Messages"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tha Funk Capital of the World"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16445",
+      "names": [
+        "Afflictions"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Metal Health"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins & Buckethead"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16375",
+        "16445"
+      ]
+    },
+    {
+      "name": "Buckethead",
+      "targetId": "Buckethead",
+      "trackCount": 1,
+      "tracks": [
+        "16445"
+      ]
+    }
+  ]
+}

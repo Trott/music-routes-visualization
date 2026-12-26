@@ -1,6 +1,6 @@
 {
   "source": "Eddie Hazel",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "34",
@@ -21,15 +21,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16335",
+      "names": [
+        "Orbitron Attack"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Funkcronomicon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eddie Hazel"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Bernie Worrell",
       "targetId": "Bernie Worrell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "34"
+        "34",
+        "16335"
       ]
     },
     {
@@ -43,9 +64,10 @@
     {
       "name": "Bootsy Collins",
       "targetId": "Bootsy Collins",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "34"
+        "34",
+        "16335"
       ]
     },
     {
@@ -62,6 +84,14 @@
       "trackCount": 1,
       "tracks": [
         "34"
+      ]
+    },
+    {
+      "name": "Jerome Brailey",
+      "targetId": "Jerome Brailey",
+      "trackCount": 1,
+      "tracks": [
+        "16335"
       ]
     }
   ]

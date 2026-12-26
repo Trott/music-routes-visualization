@@ -1,6 +1,6 @@
 {
   "source": "Chuck D",
-  "trackCount": 10,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "98",
@@ -221,6 +221,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16356",
+      "names": [
+        "Illusions"
+      ],
+      "releases": [
+        {
+          "names": [
+            "World Wide Funk"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16372",
+      "names": [
+        "Hip Hop @ Funk U"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tha Funk Capital of the World"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bootsy Collins"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -388,6 +428,47 @@
         "12583",
         "12584",
         "12585"
+      ]
+    },
+    {
+      "name": "Bootsy Collins",
+      "targetId": "Bootsy Collins",
+      "trackCount": 2,
+      "tracks": [
+        "16356",
+        "16372"
+      ]
+    },
+    {
+      "name": "Buckethead",
+      "targetId": "Buckethead",
+      "trackCount": 1,
+      "tracks": [
+        "16356"
+      ]
+    },
+    {
+      "name": "Ice Cube",
+      "targetId": "Ice Cube",
+      "trackCount": 1,
+      "tracks": [
+        "16372"
+      ]
+    },
+    {
+      "name": "Snoop Dogg",
+      "targetId": "Snoop Dogg",
+      "trackCount": 1,
+      "tracks": [
+        "16372"
+      ]
+    },
+    {
+      "name": "Swavay",
+      "targetId": "Swavay",
+      "trackCount": 1,
+      "tracks": [
+        "16372"
       ]
     }
   ]
