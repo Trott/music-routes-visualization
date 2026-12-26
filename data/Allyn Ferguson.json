@@ -1,6 +1,6 @@
 {
   "source": "Allyn Ferguson",
-  "trackCount": 1,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "10136",
@@ -21,6 +21,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16549",
+      "names": [
+        "And With the Sorrows of This Joyousness"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Stars of Jazz, July 21, 1958"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Kenneth Patchen with the Chamber Jazz Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16550",
+      "names": [
+        "Lonesome Boy Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Stars of Jazz, July 21, 1958"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Kenneth Patchen with the Chamber Jazz Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16564",
+      "names": [
+        "Zip"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Plays Pal Joey"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chamber Jazz Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16565",
+      "names": [
+        "The Lady Is a Tramp"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Plays Pal Joey"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chamber Jazz Sextet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -35,41 +115,84 @@
     {
       "name": "Modesto Briseno",
       "targetId": "Modesto Briseno",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "10136"
+        "10136",
+        "16549",
+        "16550",
+        "16564",
+        "16565"
       ]
     },
     {
       "name": "Frank Leal",
       "targetId": "Frank Leal",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "10136"
+        "10136",
+        "16549",
+        "16550",
+        "16564",
+        "16565"
       ]
     },
     {
       "name": "Kenneth Patchen",
       "targetId": "Kenneth Patchen",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "10136"
+        "10136",
+        "16549",
+        "16550"
       ]
     },
     {
       "name": "Fred Dutton",
       "targetId": "Fred Dutton",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "10136"
+        "10136",
+        "16564",
+        "16565"
       ]
     },
     {
       "name": "Tom Reynolds",
       "targetId": "Tom Reynolds",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "10136"
+        "10136",
+        "16564",
+        "16565"
+      ]
+    },
+    {
+      "name": "Bob Enevoldsen",
+      "targetId": "Bob Enevoldsen",
+      "trackCount": 2,
+      "tracks": [
+        "16549",
+        "16550"
+      ]
+    },
+    {
+      "name": "Dent Hand",
+      "targetId": "Dent Hand",
+      "trackCount": 4,
+      "tracks": [
+        "16549",
+        "16550",
+        "16564",
+        "16565"
+      ]
+    },
+    {
+      "name": "Roy Roten",
+      "targetId": "Roy Roten",
+      "trackCount": 2,
+      "tracks": [
+        "16549",
+        "16550"
       ]
     }
   ]

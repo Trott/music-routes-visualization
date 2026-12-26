@@ -1,6 +1,6 @@
 {
   "source": "Tony Della Ratta",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13825",
@@ -21,15 +21,52 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16607",
+      "names": [
+        "Strong Bad Is A Bad Guy (extended Record Store Day 2023 remix)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Strong Bad Is A Bad Guy (extended Record Store Day 2023 remix)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Palace Family Steak House"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Rich Trott",
       "targetId": "Rich Trott",
+      "trackCount": 2,
+      "tracks": [
+        "13825",
+        "16607"
+      ]
+    },
+    {
+      "name": "Erik Ellestad",
+      "targetId": "Erik Ellestad",
       "trackCount": 1,
       "tracks": [
-        "13825"
+        "16607"
+      ]
+    },
+    {
+      "name": "Reid Steiner",
+      "targetId": "Reid Steiner",
+      "trackCount": 1,
+      "tracks": [
+        "16607"
       ]
     }
   ]
