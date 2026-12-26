@@ -1,6 +1,6 @@
 {
   "source": "Robbie Wulfsohn",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "16039",
@@ -21,23 +21,67 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16260",
+      "names": [
+        "Synchronicity (Live in Dallas)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Power Station Tour (West Coast)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cory Wong"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16261",
+      "names": [
+        "Starting Line (Live at the Wiltern)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live at the Wiltern"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cory Wong"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Cory Wong",
       "targetId": "Cory Wong",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "16039"
+        "16039",
+        "16260",
+        "16261"
       ]
     },
     {
       "name": "Kevin Gastonguay",
       "targetId": "Kevin Gastonguay",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "16039"
+        "16039",
+        "16260",
+        "16261"
       ]
     },
     {
@@ -59,9 +103,11 @@
     {
       "name": "Petar Janjic",
       "targetId": "Petar Janjic",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "16039"
+        "16039",
+        "16260",
+        "16261"
       ]
     },
     {
@@ -70,6 +116,68 @@
       "trackCount": 1,
       "tracks": [
         "16039"
+      ]
+    },
+    {
+      "name": "Eddie Barbash",
+      "targetId": "Eddie Barbash",
+      "trackCount": 2,
+      "tracks": [
+        "16260",
+        "16261"
+      ]
+    },
+    {
+      "name": "Kenni Holmen",
+      "targetId": "Kenni Holmen",
+      "trackCount": 2,
+      "tracks": [
+        "16260",
+        "16261"
+      ]
+    },
+    {
+      "name": "Jay Webb",
+      "targetId": "Jay Webb",
+      "trackCount": 2,
+      "tracks": [
+        "16260",
+        "16261"
+      ]
+    },
+    {
+      "name": "Michael Nelson",
+      "targetId": "Michael Nelson",
+      "trackCount": 2,
+      "tracks": [
+        "16260",
+        "16261"
+      ]
+    },
+    {
+      "name": "Jake Botts",
+      "targetId": "Jake Botts",
+      "trackCount": 2,
+      "tracks": [
+        "16260",
+        "16261"
+      ]
+    },
+    {
+      "name": "Sonny Thompson",
+      "targetId": "Sonny Thompson",
+      "trackCount": 2,
+      "tracks": [
+        "16260",
+        "16261"
+      ]
+    },
+    {
+      "name": "Sierra Hull",
+      "targetId": "Sierra Hull",
+      "trackCount": 1,
+      "tracks": [
+        "16261"
       ]
     }
   ]
