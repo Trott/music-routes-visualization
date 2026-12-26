@@ -1,6 +1,6 @@
 {
   "source": "Jorge Rossy",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "14747",
@@ -21,6 +21,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16469",
+      "names": [
+        "Dirty Showtune"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Dirty Show Tunes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Reid Anderson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16472",
+      "names": [
+        "I'll Remember April"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Guilty - Live at the Jamboree"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chris Cheek"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16528",
+      "names": [
+        "My Old Flame"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Costumes Are Mandatory"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ethan Iverson, Lee Konitz, Larry Grenadier & Jorge Rossy"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -38,6 +98,64 @@
       "trackCount": 1,
       "tracks": [
         "14747"
+      ]
+    },
+    {
+      "name": "Ethan Iverson",
+      "targetId": "Ethan Iverson",
+      "trackCount": 3,
+      "tracks": [
+        "16469",
+        "16472",
+        "16528"
+      ]
+    },
+    {
+      "name": "Reid Anderson",
+      "targetId": "Reid Anderson",
+      "trackCount": 1,
+      "tracks": [
+        "16469"
+      ]
+    },
+    {
+      "name": "Mark Turner",
+      "targetId": "Mark Turner",
+      "trackCount": 1,
+      "tracks": [
+        "16469"
+      ]
+    },
+    {
+      "name": "Chris Cheek",
+      "targetId": "Chris Cheek",
+      "trackCount": 1,
+      "tracks": [
+        "16472"
+      ]
+    },
+    {
+      "name": "Ben Street",
+      "targetId": "Ben Street",
+      "trackCount": 1,
+      "tracks": [
+        "16472"
+      ]
+    },
+    {
+      "name": "Lee Konitz",
+      "targetId": "Lee Konitz",
+      "trackCount": 1,
+      "tracks": [
+        "16528"
+      ]
+    },
+    {
+      "name": "Larry Grenadier",
+      "targetId": "Larry Grenadier",
+      "trackCount": 1,
+      "tracks": [
+        "16528"
       ]
     }
   ]

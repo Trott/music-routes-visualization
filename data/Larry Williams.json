@@ -1,6 +1,6 @@
 {
   "source": "Larry Williams",
-  "trackCount": 18,
+  "trackCount": 19,
   "tracks": [
     {
       "_id": "124",
@@ -361,6 +361,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16487",
+      "names": [
+        "Chinese Café / Unchained Melody"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wild Things Run Fast"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -432,9 +452,10 @@
     {
       "name": "Steve Lukather",
       "targetId": "Steve Lukather",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "124"
+        "124",
+        "16487"
       ]
     },
     {
@@ -1327,6 +1348,30 @@
       "trackCount": 1,
       "tracks": [
         "15816"
+      ]
+    },
+    {
+      "name": "John Guerin",
+      "targetId": "John Guerin",
+      "trackCount": 1,
+      "tracks": [
+        "16487"
+      ]
+    },
+    {
+      "name": "Joni Mitchell",
+      "targetId": "Joni Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "16487"
+      ]
+    },
+    {
+      "name": "Larry Klein",
+      "targetId": "Larry Klein",
+      "trackCount": 1,
+      "tracks": [
+        "16487"
       ]
     }
   ]

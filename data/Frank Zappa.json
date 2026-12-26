@@ -1,6 +1,6 @@
 {
   "source": "Frank Zappa",
-  "trackCount": 95,
+  "trackCount": 97,
   "tracks": [
     {
       "_id": "336",
@@ -1901,6 +1901,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16519",
+      "names": [
+        "How Would You Like to Have a Head Like That"
+      ],
+      "releases": [
+        {
+          "names": [
+            "King Kong: Jean-Luc Ponty Plays the Music of Frank Zappa"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jean-Luc Ponty"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16523",
+      "names": [
+        "Lil' Clanton Shuffle (Unedited Master)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hot Rats Sessions"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Frank Zappa"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1965,9 +2005,10 @@
     {
       "name": "Ernie Watts",
       "targetId": "Ernie Watts",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4485"
+        "4485",
+        "16519"
       ]
     },
     {
@@ -1988,18 +2029,20 @@
     {
       "name": "John Guerin",
       "targetId": "John Guerin",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "337",
         "339",
         "341",
-        "4235"
+        "4235",
+        "16519",
+        "16523"
       ]
     },
     {
       "name": "Max Bennett",
       "targetId": "Max Bennett",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "337",
         "338",
@@ -2008,7 +2051,8 @@
         "341",
         "4233",
         "4235",
-        "4241"
+        "4241",
+        "16523"
       ]
     },
     {
@@ -2060,7 +2104,7 @@
     {
       "name": "Ian Underwood",
       "targetId": "Ian Underwood",
-      "trackCount": 25,
+      "trackCount": 26,
       "tracks": [
         "336",
         "337",
@@ -2086,7 +2130,8 @@
         "12497",
         "12596",
         "12602",
-        "12625"
+        "12625",
+        "16523"
       ]
     },
     {
@@ -2100,11 +2145,12 @@
     {
       "name": "Sugar Cane Harris",
       "targetId": "Sugar Cane Harris",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "337",
         "340",
-        "4241"
+        "4241",
+        "16523"
       ]
     },
     {
@@ -2195,7 +2241,7 @@
     {
       "name": "George Duke",
       "targetId": "George Duke",
-      "trackCount": 14,
+      "trackCount": 15,
       "tracks": [
         "909",
         "910",
@@ -2210,7 +2256,8 @@
         "8443",
         "8444",
         "12497",
-        "12596"
+        "12596",
+        "16519"
       ]
     },
     {
@@ -2526,11 +2573,12 @@
     {
       "name": "Jean-Luc Ponty",
       "targetId": "Jean-Luc Ponty",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "341",
         "915",
-        "12596"
+        "12596",
+        "16519"
       ]
     },
     {
@@ -3059,6 +3107,14 @@
       "trackCount": 1,
       "tracks": [
         "12853"
+      ]
+    },
+    {
+      "name": "Wilton Felder",
+      "targetId": "Wilton Felder",
+      "trackCount": 1,
+      "tracks": [
+        "16519"
       ]
     }
   ]

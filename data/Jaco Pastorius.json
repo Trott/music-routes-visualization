@@ -1,6 +1,6 @@
 {
   "source": "Jaco Pastorius",
-  "trackCount": 12,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "92",
@@ -241,15 +241,120 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16484",
+      "names": [
+        "Refuge of the Roads"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hejira"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16491",
+      "names": [
+        "Overture / Cotton Avenue"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Don Juan's Reckless Daughter"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16492",
+      "names": [
+        "Jericho"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Don Juan's Reckless Daughter"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16493",
+      "names": [
+        "Paprika Plains"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Don Juan's Reckless Daughter"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16494",
+      "names": [
+        "Off Night Backstreet"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Don Juan's Reckless Daughter"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Joni Mitchell",
       "targetId": "Joni Mitchell",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "92"
+        "92",
+        "16484",
+        "16491",
+        "16492",
+        "16493",
+        "16494"
       ]
     },
     {
@@ -295,7 +400,7 @@
     {
       "name": "Don Alias",
       "targetId": "Don Alias",
-      "trackCount": 9,
+      "trackCount": 10,
       "tracks": [
         "10296",
         "10306",
@@ -305,7 +410,8 @@
         "10311",
         "10312",
         "10313",
-        "10315"
+        "10315",
+        "16492"
       ]
     },
     {
@@ -325,10 +431,12 @@
     {
       "name": "Wayne Shorter",
       "targetId": "Wayne Shorter",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "10311",
-        "12907"
+        "12907",
+        "16492",
+        "16493"
       ]
     },
     {
@@ -558,6 +666,50 @@
       "trackCount": 1,
       "tracks": [
         "12907"
+      ]
+    },
+    {
+      "name": "John Guerin",
+      "targetId": "John Guerin",
+      "trackCount": 5,
+      "tracks": [
+        "16484",
+        "16491",
+        "16492",
+        "16493",
+        "16494"
+      ]
+    },
+    {
+      "name": "Chuck Findley",
+      "targetId": "Chuck Findley",
+      "trackCount": 1,
+      "tracks": [
+        "16484"
+      ]
+    },
+    {
+      "name": "Tom Scott",
+      "targetId": "Tom Scott",
+      "trackCount": 1,
+      "tracks": [
+        "16484"
+      ]
+    },
+    {
+      "name": "J.D. Souther",
+      "targetId": "J.D. Souther",
+      "trackCount": 1,
+      "tracks": [
+        "16494"
+      ]
+    },
+    {
+      "name": "Glenn Frey",
+      "targetId": "Glenn Frey",
+      "trackCount": 1,
+      "tracks": [
+        "16494"
       ]
     }
   ]

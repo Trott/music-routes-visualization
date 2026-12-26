@@ -1,6 +1,6 @@
 {
   "source": "Larry Grenadier",
-  "trackCount": 11,
+  "trackCount": 13,
   "tracks": [
     {
       "_id": "9193",
@@ -223,6 +223,46 @@
         {
           "names": [
             "Chris Potter"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16465",
+      "names": [
+        "The Eternal Verities"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Every Note Is True"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ethan Iverson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16528",
+      "names": [
+        "My Old Flame"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Costumes Are Mandatory"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ethan Iverson, Lee Konitz, Larry Grenadier & Jorge Rossy"
           ]
         }
       ]
@@ -560,6 +600,39 @@
       "trackCount": 1,
       "tracks": [
         "14745"
+      ]
+    },
+    {
+      "name": "Ethan Iverson",
+      "targetId": "Ethan Iverson",
+      "trackCount": 2,
+      "tracks": [
+        "16465",
+        "16528"
+      ]
+    },
+    {
+      "name": "Jack DeJohnette",
+      "targetId": "Jack DeJohnette",
+      "trackCount": 1,
+      "tracks": [
+        "16465"
+      ]
+    },
+    {
+      "name": "Lee Konitz",
+      "targetId": "Lee Konitz",
+      "trackCount": 1,
+      "tracks": [
+        "16528"
+      ]
+    },
+    {
+      "name": "Jorge Rossy",
+      "targetId": "Jorge Rossy",
+      "trackCount": 1,
+      "tracks": [
+        "16528"
       ]
     }
   ]

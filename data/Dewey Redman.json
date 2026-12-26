@@ -1,6 +1,6 @@
 {
   "source": "Dewey Redman",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "13535",
@@ -18,6 +18,46 @@
         {
           "names": [
             "Charlie Haden"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16507",
+      "names": [
+        "Dewey Eyed, Dewey Played"
+      ],
+      "releases": [
+        {
+          "names": [
+            "School Work"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ethan Iverson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16508",
+      "names": [
+        "Wisconsin Primitiv"
+      ],
+      "releases": [
+        {
+          "names": [
+            "School Work"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ethan Iverson"
           ]
         }
       ]
@@ -110,6 +150,33 @@
       "trackCount": 1,
       "tracks": [
         "13535"
+      ]
+    },
+    {
+      "name": "Ethan Iverson",
+      "targetId": "Ethan Iverson",
+      "trackCount": 2,
+      "tracks": [
+        "16507",
+        "16508"
+      ]
+    },
+    {
+      "name": "Johannes Weidenmueller",
+      "targetId": "Johannes Weidenmueller",
+      "trackCount": 2,
+      "tracks": [
+        "16507",
+        "16508"
+      ]
+    },
+    {
+      "name": "Falk Willis",
+      "targetId": "Falk Willis",
+      "trackCount": 2,
+      "tracks": [
+        "16507",
+        "16508"
       ]
     }
   ]

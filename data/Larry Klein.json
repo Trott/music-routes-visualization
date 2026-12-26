@@ -1,6 +1,6 @@
 {
   "source": "Larry Klein",
-  "trackCount": 8,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "600",
@@ -161,6 +161,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16487",
+      "names": [
+        "Chinese Café / Unchained Melody"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wild Things Run Fast"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16488",
+      "names": [
+        "Moon at the Window"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wild Things Run Fast"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16489",
+      "names": [
+        "Be Cool"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wild Things Run Fast"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16490",
+      "names": [
+        "Man to Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wild Things Run Fast"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -175,9 +255,13 @@
     {
       "name": "Joni Mitchell",
       "targetId": "Joni Mitchell",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "3844"
+        "3844",
+        "16487",
+        "16488",
+        "16489",
+        "16490"
       ]
     },
     {
@@ -465,6 +549,93 @@
       "trackCount": 1,
       "tracks": [
         "3844"
+      ]
+    },
+    {
+      "name": "John Guerin",
+      "targetId": "John Guerin",
+      "trackCount": 4,
+      "tracks": [
+        "16487",
+        "16488",
+        "16489",
+        "16490"
+      ]
+    },
+    {
+      "name": "Steve Lukather",
+      "targetId": "Steve Lukather",
+      "trackCount": 2,
+      "tracks": [
+        "16487",
+        "16490"
+      ]
+    },
+    {
+      "name": "Larry Williams",
+      "targetId": "Larry Williams",
+      "trackCount": 1,
+      "tracks": [
+        "16487"
+      ]
+    },
+    {
+      "name": "Wayne Shorter",
+      "targetId": "Wayne Shorter",
+      "trackCount": 2,
+      "tracks": [
+        "16488",
+        "16489"
+      ]
+    },
+    {
+      "name": "Russell Ferrante",
+      "targetId": "Russell Ferrante",
+      "trackCount": 3,
+      "tracks": [
+        "16488",
+        "16489",
+        "16490"
+      ]
+    },
+    {
+      "name": "Kenny Rankin",
+      "targetId": "Kenny Rankin",
+      "trackCount": 1,
+      "tracks": [
+        "16489"
+      ]
+    },
+    {
+      "name": "Robert De La Garza",
+      "targetId": "Robert De La Garza",
+      "trackCount": 1,
+      "tracks": [
+        "16489"
+      ]
+    },
+    {
+      "name": "Skip Cottrell",
+      "targetId": "Skip Cottrell",
+      "trackCount": 1,
+      "tracks": [
+        "16489"
+      ]
+    },
+    {
+      "name": "Victor Feldman",
+      "targetId": "Victor Feldman",
+      "trackCount": 1,
+      "tracks": [
+        "16490"
+      ]
+    },
+    {
+      "name": "James Taylor",
+      "targetId": "James Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "16490"
       ]
     }
   ]

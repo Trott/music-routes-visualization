@@ -1,6 +1,6 @@
 {
   "source": "James Taylor",
-  "trackCount": 15,
+  "trackCount": 18,
   "tracks": [
     {
       "_id": "541",
@@ -301,15 +301,78 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16477",
+      "names": [
+        "In France They Kiss on Main Street"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16481",
+      "names": [
+        "The Hissing of Summer Lawns"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16490",
+      "names": [
+        "Man to Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Wild Things Run Fast"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Joni Mitchell",
       "targetId": "Joni Mitchell",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "10485"
+        "10485",
+        "16477",
+        "16481",
+        "16490"
       ]
     },
     {
@@ -738,6 +801,107 @@
       "trackCount": 1,
       "tracks": [
         "15825"
+      ]
+    },
+    {
+      "name": "John Guerin",
+      "targetId": "John Guerin",
+      "trackCount": 3,
+      "tracks": [
+        "16477",
+        "16481",
+        "16490"
+      ]
+    },
+    {
+      "name": "Graham Nash",
+      "targetId": "Graham Nash",
+      "trackCount": 1,
+      "tracks": [
+        "16477"
+      ]
+    },
+    {
+      "name": "David Crosby",
+      "targetId": "David Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "16477"
+      ]
+    },
+    {
+      "name": "Robben Ford",
+      "targetId": "Robben Ford",
+      "trackCount": 1,
+      "tracks": [
+        "16477"
+      ]
+    },
+    {
+      "name": "Jeff \"Skunk\" Baxter",
+      "targetId": "Jeff \"Skunk\" Baxter",
+      "trackCount": 1,
+      "tracks": [
+        "16477"
+      ]
+    },
+    {
+      "name": "Victor Feldman",
+      "targetId": "Victor Feldman",
+      "trackCount": 3,
+      "tracks": [
+        "16477",
+        "16481",
+        "16490"
+      ]
+    },
+    {
+      "name": "Max Bennett",
+      "targetId": "Max Bennett",
+      "trackCount": 2,
+      "tracks": [
+        "16477",
+        "16481"
+      ]
+    },
+    {
+      "name": "Chuck Findley",
+      "targetId": "Chuck Findley",
+      "trackCount": 1,
+      "tracks": [
+        "16481"
+      ]
+    },
+    {
+      "name": "Bud Shank",
+      "targetId": "Bud Shank",
+      "trackCount": 1,
+      "tracks": [
+        "16481"
+      ]
+    },
+    {
+      "name": "Larry Klein",
+      "targetId": "Larry Klein",
+      "trackCount": 1,
+      "tracks": [
+        "16490"
+      ]
+    },
+    {
+      "name": "Steve Lukather",
+      "targetId": "Steve Lukather",
+      "trackCount": 1,
+      "tracks": [
+        "16490"
+      ]
+    },
+    {
+      "name": "Russell Ferrante",
+      "targetId": "Russell Ferrante",
+      "trackCount": 1,
+      "tracks": [
+        "16490"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "David Sanborn",
-  "trackCount": 8,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "135",
@@ -158,6 +158,46 @@
         {
           "names": [
             "DMS"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16505",
+      "names": [
+        "Monkey See – Monkey Do"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Art of Tea"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Franks"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16506",
+      "names": [
+        "Mr. Blue"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Art of Tea"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Franks"
           ]
         }
       ]
@@ -385,11 +425,13 @@
     {
       "name": "Joe Sample",
       "targetId": "Joe Sample",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "13374",
         "13375",
-        "13376"
+        "13376",
+        "16505",
+        "16506"
       ]
     },
     {
@@ -454,6 +496,42 @@
       "trackCount": 1,
       "tracks": [
         "14136"
+      ]
+    },
+    {
+      "name": "John Guerin",
+      "targetId": "John Guerin",
+      "trackCount": 2,
+      "tracks": [
+        "16505",
+        "16506"
+      ]
+    },
+    {
+      "name": "Michael Franks",
+      "targetId": "Michael Franks",
+      "trackCount": 2,
+      "tracks": [
+        "16505",
+        "16506"
+      ]
+    },
+    {
+      "name": "Wilton Felder",
+      "targetId": "Wilton Felder",
+      "trackCount": 2,
+      "tracks": [
+        "16505",
+        "16506"
+      ]
+    },
+    {
+      "name": "Larry Carlton",
+      "targetId": "Larry Carlton",
+      "trackCount": 2,
+      "tracks": [
+        "16505",
+        "16506"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Larry Carlton",
-  "trackCount": 19,
+  "trackCount": 29,
   "tracks": [
     {
       "_id": "92",
@@ -406,17 +406,221 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16478",
+      "names": [
+        "Edith and the Kingpin"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16479",
+      "names": [
+        "Don't Interrupt the Sorrow"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16480",
+      "names": [
+        "Shades of Scarlet Conquering"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16485",
+      "names": [
+        "Blue Motel Room"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hejira"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16500",
+      "names": [
+        "Sunday Rider"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Goodbye Girl"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "David Gates"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16501",
+      "names": [
+        "Little Italy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Careless"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Stephen Bishop"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16504",
+      "names": [
+        "Jive"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Art of Tea"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Franks"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16505",
+      "names": [
+        "Monkey See – Monkey Do"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Art of Tea"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Franks"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16506",
+      "names": [
+        "Mr. Blue"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Art of Tea"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Franks"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16531",
+      "names": [
+        "Touch"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Touch"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "John Klemmer"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Joni Mitchell",
       "targetId": "Joni Mitchell",
-      "trackCount": 3,
+      "trackCount": 7,
       "tracks": [
         "92",
         "150",
-        "4486"
+        "4486",
+        "16478",
+        "16479",
+        "16480",
+        "16485"
       ]
     },
     {
@@ -474,7 +678,7 @@
     {
       "name": "Victor Feldman",
       "targetId": "Victor Feldman",
-      "trackCount": 8,
+      "trackCount": 11,
       "tracks": [
         "150",
         "2652",
@@ -483,16 +687,20 @@
         "9161",
         "9162",
         "9163",
-        "9164"
+        "9164",
+        "16479",
+        "16480",
+        "16501"
       ]
     },
     {
       "name": "Chuck Findley",
       "targetId": "Chuck Findley",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4486",
-        "9162"
+        "9162",
+        "16478"
       ]
     },
     {
@@ -524,9 +732,19 @@
     {
       "name": "John Guerin",
       "targetId": "John Guerin",
-      "trackCount": 1,
+      "trackCount": 11,
       "tracks": [
-        "4486"
+        "4486",
+        "16478",
+        "16479",
+        "16480",
+        "16485",
+        "16500",
+        "16501",
+        "16504",
+        "16505",
+        "16506",
+        "16531"
       ]
     },
     {
@@ -813,10 +1031,14 @@
     {
       "name": "Joe Sample",
       "targetId": "Joe Sample",
-      "trackCount": 2,
+      "trackCount": 6,
       "tracks": [
         "9160",
-        "9161"
+        "9161",
+        "16478",
+        "16504",
+        "16505",
+        "16506"
       ]
     },
     {
@@ -1010,6 +1232,159 @@
       "trackCount": 1,
       "tracks": [
         "14209"
+      ]
+    },
+    {
+      "name": "Wilton Felder",
+      "targetId": "Wilton Felder",
+      "trackCount": 5,
+      "tracks": [
+        "16478",
+        "16479",
+        "16504",
+        "16505",
+        "16506"
+      ]
+    },
+    {
+      "name": "Bud Shank",
+      "targetId": "Bud Shank",
+      "trackCount": 1,
+      "tracks": [
+        "16478"
+      ]
+    },
+    {
+      "name": "Robben Ford",
+      "targetId": "Robben Ford",
+      "trackCount": 1,
+      "tracks": [
+        "16479"
+      ]
+    },
+    {
+      "name": "Max Bennett",
+      "targetId": "Max Bennett",
+      "trackCount": 2,
+      "tracks": [
+        "16480",
+        "16501"
+      ]
+    },
+    {
+      "name": "Chuck Domanico",
+      "targetId": "Chuck Domanico",
+      "trackCount": 2,
+      "tracks": [
+        "16485",
+        "16531"
+      ]
+    },
+    {
+      "name": "David Gates",
+      "targetId": "David Gates",
+      "trackCount": 1,
+      "tracks": [
+        "16500"
+      ]
+    },
+    {
+      "name": "Larry Knechtel",
+      "targetId": "Larry Knechtel",
+      "trackCount": 1,
+      "tracks": [
+        "16500"
+      ]
+    },
+    {
+      "name": "Stephen Bishop",
+      "targetId": "Stephen Bishop",
+      "trackCount": 1,
+      "tracks": [
+        "16501"
+      ]
+    },
+    {
+      "name": "Tommy Tedesco",
+      "targetId": "Tommy Tedesco",
+      "trackCount": 1,
+      "tracks": [
+        "16501"
+      ]
+    },
+    {
+      "name": "Chaka Khan",
+      "targetId": "Chaka Khan",
+      "trackCount": 1,
+      "tracks": [
+        "16501"
+      ]
+    },
+    {
+      "name": "Steve Paietta",
+      "targetId": "Steve Paietta",
+      "trackCount": 1,
+      "tracks": [
+        "16501"
+      ]
+    },
+    {
+      "name": "Michael Franks",
+      "targetId": "Michael Franks",
+      "trackCount": 3,
+      "tracks": [
+        "16504",
+        "16505",
+        "16506"
+      ]
+    },
+    {
+      "name": "Michael Brecker",
+      "targetId": "Michael Brecker",
+      "trackCount": 1,
+      "tracks": [
+        "16504"
+      ]
+    },
+    {
+      "name": "David Sanborn",
+      "targetId": "David Sanborn",
+      "trackCount": 2,
+      "tracks": [
+        "16505",
+        "16506"
+      ]
+    },
+    {
+      "name": "John Klemmer",
+      "targetId": "John Klemmer",
+      "trackCount": 1,
+      "tracks": [
+        "16531"
+      ]
+    },
+    {
+      "name": "Dave Grusin",
+      "targetId": "Dave Grusin",
+      "trackCount": 1,
+      "tracks": [
+        "16531"
+      ]
+    },
+    {
+      "name": "Joe Porcaro",
+      "targetId": "Joe Porcaro",
+      "trackCount": 1,
+      "tracks": [
+        "16531"
+      ]
+    },
+    {
+      "name": "Emil Richards",
+      "targetId": "Emil Richards",
+      "trackCount": 1,
+      "tracks": [
+        "16531"
       ]
     }
   ]

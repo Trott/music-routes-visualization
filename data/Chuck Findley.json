@@ -1,6 +1,6 @@
 {
   "source": "Chuck Findley",
-  "trackCount": 10,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "121",
@@ -211,6 +211,146 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16478",
+      "names": [
+        "Edith and the Kingpin"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16481",
+      "names": [
+        "The Hissing of Summer Lawns"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16482",
+      "names": [
+        "The Boho Dance"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16483",
+      "names": [
+        "Harry's House / Centerpiece"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Hissing of Summer Lawns"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16484",
+      "names": [
+        "Refuge of the Roads"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hejira"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16495",
+      "names": [
+        "Trouble Child"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Court and Spark"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16498",
+      "names": [
+        "Twisted"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Court and Spark"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -241,9 +381,16 @@
     {
       "name": "Joni Mitchell",
       "targetId": "Joni Mitchell",
-      "trackCount": 1,
+      "trackCount": 8,
       "tracks": [
-        "4486"
+        "4486",
+        "16478",
+        "16481",
+        "16482",
+        "16483",
+        "16484",
+        "16495",
+        "16498"
       ]
     },
     {
@@ -291,13 +438,14 @@
     {
       "name": "Tom Scott",
       "targetId": "Tom Scott",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "121",
         "4062",
         "4486",
         "9162",
-        "12784"
+        "12784",
+        "16484"
       ]
     },
     {
@@ -369,11 +517,12 @@
     {
       "name": "Victor Feldman",
       "targetId": "Victor Feldman",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "121",
         "3288",
-        "9162"
+        "9162",
+        "16481"
       ]
     },
     {
@@ -463,18 +612,26 @@
     {
       "name": "Larry Carlton",
       "targetId": "Larry Carlton",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4486",
-        "9162"
+        "9162",
+        "16478"
       ]
     },
     {
       "name": "John Guerin",
       "targetId": "John Guerin",
-      "trackCount": 1,
+      "trackCount": 8,
       "tracks": [
-        "4486"
+        "4486",
+        "16478",
+        "16481",
+        "16482",
+        "16483",
+        "16484",
+        "16495",
+        "16498"
       ]
     },
     {
@@ -608,9 +765,10 @@
     {
       "name": "Robben Ford",
       "targetId": "Robben Ford",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "12784"
+        "12784",
+        "16483"
       ]
     },
     {
@@ -1092,6 +1250,85 @@
       "trackCount": 1,
       "tracks": [
         "9162"
+      ]
+    },
+    {
+      "name": "Joe Sample",
+      "targetId": "Joe Sample",
+      "trackCount": 2,
+      "tracks": [
+        "16478",
+        "16483"
+      ]
+    },
+    {
+      "name": "Wilton Felder",
+      "targetId": "Wilton Felder",
+      "trackCount": 2,
+      "tracks": [
+        "16478",
+        "16498"
+      ]
+    },
+    {
+      "name": "Bud Shank",
+      "targetId": "Bud Shank",
+      "trackCount": 3,
+      "tracks": [
+        "16478",
+        "16481",
+        "16482"
+      ]
+    },
+    {
+      "name": "James Taylor",
+      "targetId": "James Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "16481"
+      ]
+    },
+    {
+      "name": "Max Bennett",
+      "targetId": "Max Bennett",
+      "trackCount": 4,
+      "tracks": [
+        "16481",
+        "16482",
+        "16483",
+        "16495"
+      ]
+    },
+    {
+      "name": "Jaco Pastorius",
+      "targetId": "Jaco Pastorius",
+      "trackCount": 1,
+      "tracks": [
+        "16484"
+      ]
+    },
+    {
+      "name": "Dennis Budimir",
+      "targetId": "Dennis Budimir",
+      "trackCount": 1,
+      "tracks": [
+        "16495"
+      ]
+    },
+    {
+      "name": "Cheech Marin",
+      "targetId": "Cheech Marin",
+      "trackCount": 1,
+      "tracks": [
+        "16498"
+      ]
+    },
+    {
+      "name": "Tommy Chong",
+      "targetId": "Tommy Chong",
+      "trackCount": 1,
+      "tracks": [
+        "16498"
       ]
     }
   ]

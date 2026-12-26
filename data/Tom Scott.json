@@ -1,6 +1,6 @@
 {
   "source": "Tom Scott",
-  "trackCount": 22,
+  "trackCount": 25,
   "tracks": [
     {
       "_id": "62",
@@ -471,6 +471,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16484",
+      "names": [
+        "Refuge of the Roads"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hejira"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joni Mitchell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16520",
+      "names": [
+        "Portrait"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Spirit Feel"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Roger Kellaway featuring Tom Scott"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16534",
+      "names": [
+        "Rural Still Life"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Rural Still Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tom Scott"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -504,9 +564,10 @@
     {
       "name": "Joni Mitchell",
       "targetId": "Joni Mitchell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4486"
+        "4486",
+        "16484"
       ]
     },
     {
@@ -729,13 +790,14 @@
     {
       "name": "Chuck Findley",
       "targetId": "Chuck Findley",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "121",
         "4062",
         "4486",
         "9162",
-        "12784"
+        "12784",
+        "16484"
       ]
     },
     {
@@ -879,11 +941,14 @@
     {
       "name": "John Guerin",
       "targetId": "John Guerin",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "4486",
         "12782",
-        "12783"
+        "12783",
+        "16484",
+        "16520",
+        "16534"
       ]
     },
     {
@@ -1986,10 +2051,11 @@
     {
       "name": "Roger Kellaway",
       "targetId": "Roger Kellaway",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "12782",
-        "12783"
+        "12783",
+        "16520"
       ]
     },
     {
@@ -2040,6 +2106,31 @@
       "trackCount": 1,
       "tracks": [
         "9162"
+      ]
+    },
+    {
+      "name": "Jaco Pastorius",
+      "targetId": "Jaco Pastorius",
+      "trackCount": 1,
+      "tracks": [
+        "16484"
+      ]
+    },
+    {
+      "name": "Chuck Domanico",
+      "targetId": "Chuck Domanico",
+      "trackCount": 2,
+      "tracks": [
+        "16520",
+        "16534"
+      ]
+    },
+    {
+      "name": "Mike Lang",
+      "targetId": "Mike Lang",
+      "trackCount": 1,
+      "tracks": [
+        "16534"
       ]
     }
   ]

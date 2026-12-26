@@ -1,6 +1,6 @@
 {
   "source": "Albert \"Tootie\" Heath",
-  "trackCount": 4,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "5279",
@@ -81,6 +81,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16474",
+      "names": [
+        "The Charleston"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tootie's Tempo"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Albert \"Tootie\" Heath / Ethan Iverson / Ben Street"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -104,6 +124,22 @@
         "5280",
         "5281",
         "5282"
+      ]
+    },
+    {
+      "name": "Ethan Iverson",
+      "targetId": "Ethan Iverson",
+      "trackCount": 1,
+      "tracks": [
+        "16474"
+      ]
+    },
+    {
+      "name": "Ben Street",
+      "targetId": "Ben Street",
+      "trackCount": 1,
+      "tracks": [
+        "16474"
       ]
     }
   ]
