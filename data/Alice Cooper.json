@@ -1,6 +1,6 @@
 {
   "source": "Alice Cooper",
-  "trackCount": 16,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "879",
@@ -321,6 +321,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15775",
+      "names": [
+        "Wake the Dead"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Along Came a Spider"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Alice Cooper"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -335,9 +355,10 @@
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "879"
+        "879",
+        "15775"
       ]
     },
     {
@@ -559,6 +580,30 @@
       "trackCount": 1,
       "tracks": [
         "9249"
+      ]
+    },
+    {
+      "name": "Bernard Fowler",
+      "targetId": "Bernard Fowler",
+      "trackCount": 1,
+      "tracks": [
+        "15775"
+      ]
+    },
+    {
+      "name": "Danny Saber",
+      "targetId": "Danny Saber",
+      "trackCount": 1,
+      "tracks": [
+        "15775"
+      ]
+    },
+    {
+      "name": "Greg Hampton",
+      "targetId": "Greg Hampton",
+      "trackCount": 1,
+      "tracks": [
+        "15775"
       ]
     }
   ]

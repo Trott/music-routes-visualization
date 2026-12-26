@@ -1,6 +1,6 @@
 {
   "source": "Tony Iommi",
-  "trackCount": 9,
+  "trackCount": 15,
   "tracks": [
     {
       "_id": "79",
@@ -181,6 +181,141 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15747",
+      "names": [
+        "God Is Dead?"
+      ],
+      "releases": [
+        {
+          "names": [
+            "13"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15748",
+      "names": [
+        "Spiral Architect"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Reunion"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15763",
+      "names": [
+        "Who's Fooling Who"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15764",
+      "names": [
+        "For Heaven's Sake 2000"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Loud Rocks"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        },
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        },
+        {
+          "names": [
+            "Wu-Tang Clan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15765",
+      "names": [
+        "Paranoid"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Party at the Palace"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        },
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15771",
+      "names": [
+        "You Won't Change Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Technical Ecstasy"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -203,10 +338,11 @@
     {
       "name": "Laurence Cottle",
       "targetId": "Laurence Cottle",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "79",
-        "80"
+        "80",
+        "15763"
       ]
     },
     {
@@ -228,7 +364,7 @@
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 7,
+      "trackCount": 13,
       "tracks": [
         "955",
         "956",
@@ -236,13 +372,19 @@
         "958",
         "959",
         "960",
-        "961"
+        "961",
+        "15747",
+        "15748",
+        "15763",
+        "15764",
+        "15765",
+        "15771"
       ]
     },
     {
       "name": "Geezer Butler",
       "targetId": "Geezer Butler",
-      "trackCount": 7,
+      "trackCount": 10,
       "tracks": [
         "955",
         "956",
@@ -250,13 +392,16 @@
         "958",
         "959",
         "960",
-        "961"
+        "961",
+        "15747",
+        "15748",
+        "15771"
       ]
     },
     {
       "name": "Bill Ward",
       "targetId": "Bill Ward",
-      "trackCount": 7,
+      "trackCount": 10,
       "tracks": [
         "955",
         "956",
@@ -264,7 +409,66 @@
         "958",
         "959",
         "960",
-        "961"
+        "961",
+        "15748",
+        "15763",
+        "15771"
+      ]
+    },
+    {
+      "name": "Brad Wilk",
+      "targetId": "Brad Wilk",
+      "trackCount": 1,
+      "tracks": [
+        "15747"
+      ]
+    },
+    {
+      "name": "Geoff Nicholls",
+      "targetId": "Geoff Nicholls",
+      "trackCount": 1,
+      "tracks": [
+        "15748"
+      ]
+    },
+    {
+      "name": "Bob Marlette",
+      "targetId": "Bob Marlette",
+      "trackCount": 1,
+      "tracks": [
+        "15764"
+      ]
+    },
+    {
+      "name": "Mark Binder",
+      "targetId": "Mark Binder",
+      "trackCount": 1,
+      "tracks": [
+        "15764"
+      ]
+    },
+    {
+      "name": "Phil Collins",
+      "targetId": "Phil Collins",
+      "trackCount": 1,
+      "tracks": [
+        "15765"
+      ]
+    },
+    {
+      "name": "Pino Palladino",
+      "targetId": "Pino Palladino",
+      "trackCount": 1,
+      "tracks": [
+        "15765"
+      ]
+    },
+    {
+      "name": "Jezz Woodroffe",
+      "targetId": "Jezz Woodroffe",
+      "trackCount": 1,
+      "tracks": [
+        "15771"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Eric Clapton",
-  "trackCount": 84,
+  "trackCount": 86,
   "tracks": [
     {
       "_id": "16",
@@ -1721,6 +1721,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15741",
+      "names": [
+        "One of Those Days"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Patient Number 9"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15766",
+      "names": [
+        "All You Need Is Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Party at the Palace"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Paul McCartney and Friends"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1740,10 +1780,11 @@
     {
       "name": "Paul McCartney",
       "targetId": "Paul McCartney",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "226",
-        "11052"
+        "11052",
+        "15766"
       ]
     },
     {
@@ -2384,9 +2425,10 @@
     {
       "name": "Brian Wilson",
       "targetId": "Brian Wilson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8457"
+        "8457",
+        "15766"
       ]
     },
     {
@@ -3299,6 +3341,95 @@
       "trackCount": 1,
       "tracks": [
         "13381"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 2,
+      "tracks": [
+        "15741",
+        "15766"
+      ]
+    },
+    {
+      "name": "Andrew Watt",
+      "targetId": "Andrew Watt",
+      "trackCount": 1,
+      "tracks": [
+        "15741"
+      ]
+    },
+    {
+      "name": "Chad Smith",
+      "targetId": "Chad Smith",
+      "trackCount": 1,
+      "tracks": [
+        "15741"
+      ]
+    },
+    {
+      "name": "Zakk Wylde",
+      "targetId": "Zakk Wylde",
+      "trackCount": 1,
+      "tracks": [
+        "15741"
+      ]
+    },
+    {
+      "name": "Duff McKagan",
+      "targetId": "Duff McKagan",
+      "trackCount": 1,
+      "tracks": [
+        "15741"
+      ]
+    },
+    {
+      "name": "James Poyser",
+      "targetId": "James Poyser",
+      "trackCount": 1,
+      "tracks": [
+        "15741"
+      ]
+    },
+    {
+      "name": "Rod Stewart",
+      "targetId": "Rod Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "15766"
+      ]
+    },
+    {
+      "name": "Joe Cocker",
+      "targetId": "Joe Cocker",
+      "trackCount": 1,
+      "tracks": [
+        "15766"
+      ]
+    },
+    {
+      "name": "Roger Taylor (Queen drummer)",
+      "targetId": "Roger Taylor (Queen drummer)",
+      "trackCount": 1,
+      "tracks": [
+        "15766"
+      ]
+    },
+    {
+      "name": "Brian May",
+      "targetId": "Brian May",
+      "trackCount": 1,
+      "tracks": [
+        "15766"
+      ]
+    },
+    {
+      "name": "Cliff Richard",
+      "targetId": "Cliff Richard",
+      "trackCount": 1,
+      "tracks": [
+        "15766"
       ]
     }
   ]

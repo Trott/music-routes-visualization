@@ -1,6 +1,6 @@
 {
   "source": "Scott Kirkland",
-  "trackCount": 12,
+  "trackCount": 13,
   "tracks": [
     {
       "_id": "7640",
@@ -241,6 +241,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15759",
+      "names": [
+        "Nowhere to Run (Vapor Trail)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Chef Aid: The South Park Album"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Crystal Method"
+          ]
+        },
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        },
+        {
+          "names": [
+            "DMX"
+          ]
+        },
+        {
+          "names": [
+            "Ol' Dirty Bastard"
+          ]
+        },
+        {
+          "names": [
+            "Fuzzbubble"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -281,7 +321,7 @@
     {
       "name": "Ken Jordan",
       "targetId": "Ken Jordan",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "7640",
         "7641",
@@ -294,7 +334,8 @@
         "7648",
         "7649",
         "7650",
-        "7651"
+        "7651",
+        "15759"
       ]
     },
     {
@@ -352,6 +393,30 @@
       "trackCount": 1,
       "tracks": [
         "7651"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 1,
+      "tracks": [
+        "15759"
+      ]
+    },
+    {
+      "name": "DMX",
+      "targetId": "DMX",
+      "trackCount": 1,
+      "tracks": [
+        "15759"
+      ]
+    },
+    {
+      "name": "Ol' Dirty Bastard",
+      "targetId": "Ol' Dirty Bastard",
+      "trackCount": 1,
+      "tracks": [
+        "15759"
       ]
     }
   ]

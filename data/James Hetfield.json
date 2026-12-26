@@ -1,6 +1,6 @@
 {
   "source": "James Hetfield",
-  "trackCount": 27,
+  "trackCount": 28,
   "tracks": [
     {
       "_id": "927",
@@ -558,13 +558,38 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15768",
+      "names": [
+        "Iron Man / Paranoid"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The 25th Anniversary Rock & Roll Hall of Fame Concerts"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Metallica"
+          ]
+        },
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Lars Ulrich",
       "targetId": "Lars Ulrich",
-      "trackCount": 27,
+      "trackCount": 28,
       "tracks": [
         "927",
         "6384",
@@ -592,13 +617,14 @@
         "14798",
         "14799",
         "14800",
-        "14801"
+        "14801",
+        "15768"
       ]
     },
     {
       "name": "Kirk Hammett",
       "targetId": "Kirk Hammett",
-      "trackCount": 26,
+      "trackCount": 27,
       "tracks": [
         "6384",
         "6385",
@@ -625,7 +651,8 @@
         "14798",
         "14799",
         "14800",
-        "14801"
+        "14801",
+        "15768"
       ]
     },
     {
@@ -690,7 +717,7 @@
     {
       "name": "Robert Trujillo",
       "targetId": "Robert Trujillo",
-      "trackCount": 13,
+      "trackCount": 14,
       "tracks": [
         "13205",
         "14790",
@@ -704,7 +731,8 @@
         "14798",
         "14799",
         "14800",
-        "14801"
+        "14801",
+        "15768"
       ]
     },
     {
@@ -781,6 +809,14 @@
         "14799",
         "14800",
         "14801"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 1,
+      "tracks": [
+        "15768"
       ]
     }
   ]

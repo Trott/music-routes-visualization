@@ -1,6 +1,6 @@
 {
   "source": "Les Claypool",
-  "trackCount": 43,
+  "trackCount": 44,
   "tracks": [
     {
       "_id": "147",
@@ -861,6 +861,31 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15762",
+      "names": [
+        "N.I.B."
+      ],
+      "releases": [
+        {
+          "names": [
+            "Nativity in Black II: A Tribute to Black Sabbath"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Primus"
+          ]
+        },
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -875,13 +900,14 @@
     {
       "name": "Brain",
       "targetId": "Brain",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "147",
         "15155",
         "15175",
         "15177",
-        "15184"
+        "15184",
+        "15762"
       ]
     },
     {
@@ -935,7 +961,7 @@
     {
       "name": "Larry Lalonde",
       "targetId": "Larry Lalonde",
-      "trackCount": 14,
+      "trackCount": 15,
       "tracks": [
         "4090",
         "4091",
@@ -950,7 +976,8 @@
         "4100",
         "4101",
         "4102",
-        "15155"
+        "15155",
+        "15762"
       ]
     },
     {
@@ -1167,6 +1194,14 @@
       "trackCount": 1,
       "tracks": [
         "15316"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 1,
+      "tracks": [
+        "15762"
       ]
     }
   ]

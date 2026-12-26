@@ -1,6 +1,6 @@
 {
   "source": "Bill Ward",
-  "trackCount": 8,
+  "trackCount": 13,
   "tracks": [
     {
       "_id": "955",
@@ -161,6 +161,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15748",
+      "names": [
+        "Spiral Architect"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Reunion"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15763",
+      "names": [
+        "Who's Fooling Who"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15771",
+      "names": [
+        "You Won't Change Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Technical Ecstasy"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15772",
+      "names": [
+        "Bombers (Can Open Bomb Bays)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ward One: Along the Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bill Ward"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15773",
+      "names": [
+        "Jack's Land"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ward One: Along the Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bill Ward"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -175,35 +275,7 @@
     {
       "name": "Tony Iommi",
       "targetId": "Tony Iommi",
-      "trackCount": 7,
-      "tracks": [
-        "955",
-        "956",
-        "957",
-        "958",
-        "959",
-        "960",
-        "961"
-      ]
-    },
-    {
-      "name": "Ozzy Osbourne",
-      "targetId": "Ozzy Osbourne",
-      "trackCount": 7,
-      "tracks": [
-        "955",
-        "956",
-        "957",
-        "958",
-        "959",
-        "960",
-        "961"
-      ]
-    },
-    {
-      "name": "Geezer Butler",
-      "targetId": "Geezer Butler",
-      "trackCount": 8,
+      "trackCount": 10,
       "tracks": [
         "955",
         "956",
@@ -212,7 +284,45 @@
         "959",
         "960",
         "961",
-        "5215"
+        "15748",
+        "15763",
+        "15771"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 12,
+      "tracks": [
+        "955",
+        "956",
+        "957",
+        "958",
+        "959",
+        "960",
+        "961",
+        "15748",
+        "15763",
+        "15771",
+        "15772",
+        "15773"
+      ]
+    },
+    {
+      "name": "Geezer Butler",
+      "targetId": "Geezer Butler",
+      "trackCount": 10,
+      "tracks": [
+        "955",
+        "956",
+        "957",
+        "958",
+        "959",
+        "960",
+        "961",
+        "5215",
+        "15748",
+        "15771"
       ]
     },
     {
@@ -237,6 +347,103 @@
       "trackCount": 1,
       "tracks": [
         "5215"
+      ]
+    },
+    {
+      "name": "Geoff Nicholls",
+      "targetId": "Geoff Nicholls",
+      "trackCount": 1,
+      "tracks": [
+        "15748"
+      ]
+    },
+    {
+      "name": "Laurence Cottle",
+      "targetId": "Laurence Cottle",
+      "trackCount": 1,
+      "tracks": [
+        "15763"
+      ]
+    },
+    {
+      "name": "Jezz Woodroffe",
+      "targetId": "Jezz Woodroffe",
+      "trackCount": 1,
+      "tracks": [
+        "15771"
+      ]
+    },
+    {
+      "name": "Mike Slarve",
+      "targetId": "Mike Slarve",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Lorraine Perry",
+      "targetId": "Lorraine Perry",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Keith Lynch",
+      "targetId": "Keith Lynch",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Rue Phillips",
+      "targetId": "Rue Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Bob Daisley",
+      "targetId": "Bob Daisley",
+      "trackCount": 2,
+      "tracks": [
+        "15772",
+        "15773"
+      ]
+    },
+    {
+      "name": "Mike Rodgers",
+      "targetId": "Mike Rodgers",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Bob Applebaum",
+      "targetId": "Bob Applebaum",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Lanny Cordola",
+      "targetId": "Lanny Cordola",
+      "trackCount": 1,
+      "tracks": [
+        "15773"
+      ]
+    },
+    {
+      "name": "Jimmy Yeager",
+      "targetId": "Jimmy Yeager",
+      "trackCount": 1,
+      "tracks": [
+        "15773"
       ]
     }
   ]

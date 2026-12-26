@@ -1,6 +1,6 @@
 {
   "source": "Lee Kerslake",
-  "trackCount": 32,
+  "trackCount": 34,
   "tracks": [
     {
       "_id": "143",
@@ -641,31 +641,77 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15714",
+      "names": [
+        "Mr. Crowley"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blizzard of Ozz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15715",
+      "names": [
+        "Diary of a Madman"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Diary of a Madman"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Bob Daisley",
       "targetId": "Bob Daisley",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
       "name": "Randy Rhoads",
       "targetId": "Randy Rhoads",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
@@ -852,6 +898,22 @@
         "8728",
         "8729",
         "8730"
+      ]
+    },
+    {
+      "name": "Don Airey",
+      "targetId": "Don Airey",
+      "trackCount": 1,
+      "tracks": [
+        "15714"
+      ]
+    },
+    {
+      "name": "Johnny Cook",
+      "targetId": "Johnny Cook",
+      "trackCount": 1,
+      "tracks": [
+        "15715"
       ]
     }
   ]

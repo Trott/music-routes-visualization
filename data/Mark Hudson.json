@@ -1,6 +1,6 @@
 {
   "source": "Mark Hudson",
-  "trackCount": 14,
+  "trackCount": 16,
   "tracks": [
     {
       "_id": "7848",
@@ -281,6 +281,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15731",
+      "names": [
+        "Sunshine of Your Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Under Cover"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15732",
+      "names": [
+        "Woman"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Under Cover"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -355,15 +395,17 @@
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "7854"
+        "7854",
+        "15731",
+        "15732"
       ]
     },
     {
       "name": "Jim Cox",
       "targetId": "Jim Cox",
-      "trackCount": 10,
+      "trackCount": 12,
       "tracks": [
         "7848",
         "7849",
@@ -374,7 +416,9 @@
         "7857",
         "7858",
         "7859",
-        "10286"
+        "10286",
+        "15731",
+        "15732"
       ]
     },
     {
@@ -517,7 +561,7 @@
     {
       "name": "Steve Dudas",
       "targetId": "Steve Dudas",
-      "trackCount": 13,
+      "trackCount": 15,
       "tracks": [
         "7848",
         "7849",
@@ -531,7 +575,9 @@
         "7857",
         "7858",
         "7859",
-        "10286"
+        "10286",
+        "15731",
+        "15732"
       ]
     },
     {
@@ -941,6 +987,49 @@
       "trackCount": 1,
       "tracks": [
         "10286"
+      ]
+    },
+    {
+      "name": "Chris Wyse",
+      "targetId": "Chris Wyse",
+      "trackCount": 2,
+      "tracks": [
+        "15731",
+        "15732"
+      ]
+    },
+    {
+      "name": "Mike Bordin",
+      "targetId": "Mike Bordin",
+      "trackCount": 2,
+      "tracks": [
+        "15731",
+        "15732"
+      ]
+    },
+    {
+      "name": "Paul Santo",
+      "targetId": "Paul Santo",
+      "trackCount": 1,
+      "tracks": [
+        "15731"
+      ]
+    },
+    {
+      "name": "Michael Landau",
+      "targetId": "Michael Landau",
+      "trackCount": 2,
+      "tracks": [
+        "15731",
+        "15732"
+      ]
+    },
+    {
+      "name": "Tabby Callaghan",
+      "targetId": "Tabby Callaghan",
+      "trackCount": 1,
+      "tracks": [
+        "15732"
       ]
     }
   ]

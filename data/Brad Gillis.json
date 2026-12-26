@@ -1,6 +1,6 @@
 {
   "source": "Brad Gillis",
-  "trackCount": 10,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "25",
@@ -201,6 +201,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15716",
+      "names": [
+        "The Wizard"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Speak of the Devil"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -287,9 +307,10 @@
     {
       "name": "Tommy Aldridge",
       "targetId": "Tommy Aldridge",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15716"
       ]
     },
     {
@@ -463,9 +484,10 @@
     {
       "name": "Rudy Sarzo",
       "targetId": "Rudy Sarzo",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15716"
       ]
     },
     {
@@ -578,6 +600,14 @@
         "4526",
         "4527",
         "4528"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 1,
+      "tracks": [
+        "15716"
       ]
     }
   ]

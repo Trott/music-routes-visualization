@@ -1,6 +1,6 @@
 {
   "source": "Don Airey",
-  "trackCount": 13,
+  "trackCount": 15,
   "tracks": [
     {
       "_id": "9421",
@@ -261,15 +261,56 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15714",
+      "names": [
+        "Mr. Crowley"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blizzard of Ozz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15717",
+      "names": [
+        "Bark at the Moon"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bark at the Moon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Tommy Aldridge",
       "targetId": "Tommy Aldridge",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "12478"
+        "12478",
+        "15717"
       ]
     },
     {
@@ -394,6 +435,48 @@
       "trackCount": 1,
       "tracks": [
         "12478"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 2,
+      "tracks": [
+        "15714",
+        "15717"
+      ]
+    },
+    {
+      "name": "Randy Rhoads",
+      "targetId": "Randy Rhoads",
+      "trackCount": 1,
+      "tracks": [
+        "15714"
+      ]
+    },
+    {
+      "name": "Bob Daisley",
+      "targetId": "Bob Daisley",
+      "trackCount": 2,
+      "tracks": [
+        "15714",
+        "15717"
+      ]
+    },
+    {
+      "name": "Lee Kerslake",
+      "targetId": "Lee Kerslake",
+      "trackCount": 1,
+      "tracks": [
+        "15714"
+      ]
+    },
+    {
+      "name": "Jake E. Lee",
+      "targetId": "Jake E. Lee",
+      "trackCount": 1,
+      "tracks": [
+        "15717"
       ]
     }
   ]

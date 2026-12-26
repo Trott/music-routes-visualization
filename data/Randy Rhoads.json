@@ -1,6 +1,6 @@
 {
   "source": "Randy Rhoads",
-  "trackCount": 2,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "143",
@@ -41,6 +41,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15714",
+      "names": [
+        "Mr. Crowley"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blizzard of Ozz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15715",
+      "names": [
+        "Diary of a Madman"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Diary of a Madman"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15719",
+      "names": [
+        "Mr. Crowley"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tribute"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15724",
+      "names": [
+        "Steal Away (The Night)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blizzard of Ozz (2002 reissue)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -55,25 +135,33 @@
     {
       "name": "Bob Daisley",
       "targetId": "Bob Daisley",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715",
+        "15719",
+        "15724"
       ]
     },
     {
       "name": "Lee Kerslake",
       "targetId": "Lee Kerslake",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
@@ -90,6 +178,70 @@
       "trackCount": 1,
       "tracks": [
         "286"
+      ]
+    },
+    {
+      "name": "Don Airey",
+      "targetId": "Don Airey",
+      "trackCount": 1,
+      "tracks": [
+        "15714"
+      ]
+    },
+    {
+      "name": "Johnny Cook",
+      "targetId": "Johnny Cook",
+      "trackCount": 1,
+      "tracks": [
+        "15715"
+      ]
+    },
+    {
+      "name": "Rudy Sarzo",
+      "targetId": "Rudy Sarzo",
+      "trackCount": 1,
+      "tracks": [
+        "15719"
+      ]
+    },
+    {
+      "name": "Tommy Aldridge",
+      "targetId": "Tommy Aldridge",
+      "trackCount": 1,
+      "tracks": [
+        "15719"
+      ]
+    },
+    {
+      "name": "Lindsay Bridgwater",
+      "targetId": "Lindsay Bridgwater",
+      "trackCount": 1,
+      "tracks": [
+        "15719"
+      ]
+    },
+    {
+      "name": "Robert Trujillo",
+      "targetId": "Robert Trujillo",
+      "trackCount": 1,
+      "tracks": [
+        "15724"
+      ]
+    },
+    {
+      "name": "Mike Bordin",
+      "targetId": "Mike Bordin",
+      "trackCount": 1,
+      "tracks": [
+        "15724"
+      ]
+    },
+    {
+      "name": "John Shanks",
+      "targetId": "John Shanks",
+      "trackCount": 1,
+      "tracks": [
+        "15724"
       ]
     }
   ]

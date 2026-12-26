@@ -1,6 +1,6 @@
 {
   "source": "Chris Chaney",
-  "trackCount": 8,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "6030",
@@ -161,6 +161,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15742",
+      "names": [
+        "Nothing Feels Right"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Patient Number 9"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15769",
+      "names": [
+        "Crucify the Dead"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Slash"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Slash"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -188,9 +228,10 @@
     {
       "name": "Lenny Castro",
       "targetId": "Lenny Castro",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9537"
+        "9537",
+        "15769"
       ]
     },
     {
@@ -222,9 +263,10 @@
     {
       "name": "Slash",
       "targetId": "Slash",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9537"
+        "9537",
+        "15769"
       ]
     },
     {
@@ -303,9 +345,10 @@
     {
       "name": "Josh Freese",
       "targetId": "Josh Freese",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9537"
+        "9537",
+        "15769"
       ]
     },
     {
@@ -349,6 +392,55 @@
       "trackCount": 1,
       "tracks": [
         "13201"
+      ]
+    },
+    {
+      "name": "Ozzy Osbourne",
+      "targetId": "Ozzy Osbourne",
+      "trackCount": 2,
+      "tracks": [
+        "15742",
+        "15769"
+      ]
+    },
+    {
+      "name": "Andrew Watt",
+      "targetId": "Andrew Watt",
+      "trackCount": 1,
+      "tracks": [
+        "15742"
+      ]
+    },
+    {
+      "name": "Chad Smith",
+      "targetId": "Chad Smith",
+      "trackCount": 1,
+      "tracks": [
+        "15742"
+      ]
+    },
+    {
+      "name": "Zakk Wylde",
+      "targetId": "Zakk Wylde",
+      "trackCount": 1,
+      "tracks": [
+        "15742"
+      ]
+    },
+    {
+      "name": "Taylor Hawkins",
+      "targetId": "Taylor Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "15769"
+      ]
+    },
+    {
+      "name": "Kevin Churko",
+      "targetId": "Kevin Churko",
+      "trackCount": 1,
+      "tracks": [
+        "15769"
       ]
     }
   ]

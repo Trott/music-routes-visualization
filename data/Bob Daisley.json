@@ -1,6 +1,6 @@
 {
   "source": "Bob Daisley",
-  "trackCount": 11,
+  "trackCount": 19,
   "tracks": [
     {
       "_id": "72",
@@ -221,6 +221,166 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15714",
+      "names": [
+        "Mr. Crowley"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blizzard of Ozz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15715",
+      "names": [
+        "Diary of a Madman"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Diary of a Madman"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15717",
+      "names": [
+        "Bark at the Moon"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bark at the Moon"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15720",
+      "names": [
+        "No More Tears"
+      ],
+      "releases": [
+        {
+          "names": [
+            "No More Tears"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ozzy Osbourne"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15750",
+      "names": [
+        "Led Clones"
+      ],
+      "releases": [
+        {
+          "names": [
+            "After the War"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gary Moore"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15751",
+      "names": [
+        "Speak for Yourself"
+      ],
+      "releases": [
+        {
+          "names": [
+            "After the War"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gary Moore"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15772",
+      "names": [
+        "Bombers (Can Open Bomb Bays)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ward One: Along the Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bill Ward"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15773",
+      "names": [
+        "Jack's Land"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ward One: Along the Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bill Ward"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -235,9 +395,10 @@
     {
       "name": "Cozy Powell",
       "targetId": "Cozy Powell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "72"
+        "72",
+        "15750"
       ]
     },
     {
@@ -259,25 +420,37 @@
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 1,
+      "trackCount": 9,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715",
+        "15717",
+        "15720",
+        "15750",
+        "15751",
+        "15772",
+        "15773"
       ]
     },
     {
       "name": "Randy Rhoads",
       "targetId": "Randy Rhoads",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
       "name": "Lee Kerslake",
       "targetId": "Lee Kerslake",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "143"
+        "143",
+        "15714",
+        "15715"
       ]
     },
     {
@@ -336,6 +509,178 @@
       "trackCount": 1,
       "tracks": [
         "10115"
+      ]
+    },
+    {
+      "name": "Don Airey",
+      "targetId": "Don Airey",
+      "trackCount": 2,
+      "tracks": [
+        "15714",
+        "15717"
+      ]
+    },
+    {
+      "name": "Johnny Cook",
+      "targetId": "Johnny Cook",
+      "trackCount": 1,
+      "tracks": [
+        "15715"
+      ]
+    },
+    {
+      "name": "Jake E. Lee",
+      "targetId": "Jake E. Lee",
+      "trackCount": 1,
+      "tracks": [
+        "15717"
+      ]
+    },
+    {
+      "name": "Tommy Aldridge",
+      "targetId": "Tommy Aldridge",
+      "trackCount": 1,
+      "tracks": [
+        "15717"
+      ]
+    },
+    {
+      "name": "Zakk Wylde",
+      "targetId": "Zakk Wylde",
+      "trackCount": 1,
+      "tracks": [
+        "15720"
+      ]
+    },
+    {
+      "name": "Randy Castillo",
+      "targetId": "Randy Castillo",
+      "trackCount": 1,
+      "tracks": [
+        "15720"
+      ]
+    },
+    {
+      "name": "John Sinclair",
+      "targetId": "John Sinclair",
+      "trackCount": 1,
+      "tracks": [
+        "15720"
+      ]
+    },
+    {
+      "name": "Gary Moore",
+      "targetId": "Gary Moore",
+      "trackCount": 2,
+      "tracks": [
+        "15750",
+        "15751"
+      ]
+    },
+    {
+      "name": "Neil Carter",
+      "targetId": "Neil Carter",
+      "trackCount": 2,
+      "tracks": [
+        "15750",
+        "15751"
+      ]
+    },
+    {
+      "name": "Chris Thompson",
+      "targetId": "Chris Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "15750"
+      ]
+    },
+    {
+      "name": "Simon Phillips",
+      "targetId": "Simon Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "15751"
+      ]
+    },
+    {
+      "name": "Andrew Eldritch",
+      "targetId": "Andrew Eldritch",
+      "trackCount": 1,
+      "tracks": [
+        "15751"
+      ]
+    },
+    {
+      "name": "Bill Ward",
+      "targetId": "Bill Ward",
+      "trackCount": 2,
+      "tracks": [
+        "15772",
+        "15773"
+      ]
+    },
+    {
+      "name": "Mike Slarve",
+      "targetId": "Mike Slarve",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Lorraine Perry",
+      "targetId": "Lorraine Perry",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Keith Lynch",
+      "targetId": "Keith Lynch",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Rue Phillips",
+      "targetId": "Rue Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Mike Rodgers",
+      "targetId": "Mike Rodgers",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Bob Applebaum",
+      "targetId": "Bob Applebaum",
+      "trackCount": 1,
+      "tracks": [
+        "15772"
+      ]
+    },
+    {
+      "name": "Lanny Cordola",
+      "targetId": "Lanny Cordola",
+      "trackCount": 1,
+      "tracks": [
+        "15773"
+      ]
+    },
+    {
+      "name": "Jimmy Yeager",
+      "targetId": "Jimmy Yeager",
+      "trackCount": 1,
+      "tracks": [
+        "15773"
       ]
     }
   ]
