@@ -1,0 +1,66 @@
+{
+  "source": "Davis Schulz",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "16167",
+      "names": [
+        "Nicht Cool"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Album Eins"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Marti Fischer"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16172",
+      "names": [
+        "Promenade"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Album Eins"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Marti Fischer"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Cory Wong",
+      "targetId": "Cory Wong",
+      "trackCount": 2,
+      "tracks": [
+        "16167",
+        "16172"
+      ]
+    },
+    {
+      "name": "Marti Fischer",
+      "targetId": "Marti Fischer",
+      "trackCount": 2,
+      "tracks": [
+        "16167",
+        "16172"
+      ]
+    }
+  ]
+}

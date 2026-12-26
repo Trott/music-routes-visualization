@@ -1,6 +1,6 @@
 {
   "source": "Bill Peterson",
-  "trackCount": 5,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "3444",
@@ -101,6 +101,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16163",
+      "names": [
+        "Hatch"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Quartet/Quintet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cory Wong"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16164",
+      "names": [
+        "Vapors"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Quartet/Quintet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cory Wong"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -156,6 +196,24 @@
         "11905",
         "11906",
         "11907"
+      ]
+    },
+    {
+      "name": "Cory Wong",
+      "targetId": "Cory Wong",
+      "trackCount": 2,
+      "tracks": [
+        "16163",
+        "16164"
+      ]
+    },
+    {
+      "name": "Zach Schmidt",
+      "targetId": "Zach Schmidt",
+      "trackCount": 2,
+      "tracks": [
+        "16163",
+        "16164"
       ]
     }
   ]

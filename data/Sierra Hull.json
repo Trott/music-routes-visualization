@@ -1,6 +1,6 @@
 {
   "source": "Sierra Hull",
-  "trackCount": 11,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "14212",
@@ -236,16 +236,37 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16074",
+      "names": [
+        "Western Winds"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Trail Songs (Dawn)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cory Wong"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Cory Wong",
       "targetId": "Cory Wong",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14212",
-        "14214"
+        "14214",
+        "16074"
       ]
     },
     {
@@ -278,10 +299,11 @@
     {
       "name": "Petar Janjic",
       "targetId": "Petar Janjic",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "14212",
-        "14214"
+        "14214",
+        "16074"
       ]
     },
     {
@@ -635,6 +657,14 @@
       "trackCount": 1,
       "tracks": [
         "14309"
+      ]
+    },
+    {
+      "name": "Seth Tackaberry",
+      "targetId": "Seth Tackaberry",
+      "trackCount": 1,
+      "tracks": [
+        "16074"
       ]
     }
   ]
