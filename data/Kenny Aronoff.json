@@ -1,6 +1,6 @@
 {
   "source": "Kenny Aronoff",
-  "trackCount": 30,
+  "trackCount": 32,
   "tracks": [
     {
       "_id": "3990",
@@ -606,6 +606,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15886",
+      "names": [
+        "Dopamine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Fused"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi & Glenn Hughes"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15890",
+      "names": [
+        "Black Oblivion"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1174,6 +1214,31 @@
       "trackCount": 1,
       "tracks": [
         "9902"
+      ]
+    },
+    {
+      "name": "Tony Iommi",
+      "targetId": "Tony Iommi",
+      "trackCount": 2,
+      "tracks": [
+        "15886",
+        "15890"
+      ]
+    },
+    {
+      "name": "Glenn Hughes",
+      "targetId": "Glenn Hughes",
+      "trackCount": 1,
+      "tracks": [
+        "15886"
+      ]
+    },
+    {
+      "name": "Billy Corgan",
+      "targetId": "Billy Corgan",
+      "trackCount": 1,
+      "tracks": [
+        "15890"
       ]
     }
   ]

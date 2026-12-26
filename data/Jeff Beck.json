@@ -1,6 +1,6 @@
 {
   "source": "Jeff Beck",
-  "trackCount": 15,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "71",
@@ -301,6 +301,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15949",
+      "names": [
+        "Cat Moves"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tilt"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cozy Powell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15951",
+      "names": [
+        "Going Down"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jeff Beck Group"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jeff Beck Group"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -403,9 +443,11 @@
     {
       "name": "Cozy Powell",
       "targetId": "Cozy Powell",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "71"
+        "71",
+        "15949",
+        "15951"
       ]
     },
     {
@@ -788,9 +830,10 @@
     {
       "name": "Max Middleton",
       "targetId": "Max Middleton",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13901"
+        "13901",
+        "15951"
       ]
     },
     {
@@ -975,6 +1018,38 @@
       "trackCount": 1,
       "tracks": [
         "15743"
+      ]
+    },
+    {
+      "name": "Jack Bruce",
+      "targetId": "Jack Bruce",
+      "trackCount": 1,
+      "tracks": [
+        "15949"
+      ]
+    },
+    {
+      "name": "David Sancious",
+      "targetId": "David Sancious",
+      "trackCount": 1,
+      "tracks": [
+        "15949"
+      ]
+    },
+    {
+      "name": "Bobby Tench",
+      "targetId": "Bobby Tench",
+      "trackCount": 1,
+      "tracks": [
+        "15951"
+      ]
+    },
+    {
+      "name": "Clive Chaman",
+      "targetId": "Clive Chaman",
+      "trackCount": 1,
+      "tracks": [
+        "15951"
       ]
     }
   ]

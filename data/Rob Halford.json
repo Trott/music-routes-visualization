@@ -1,6 +1,6 @@
 {
   "source": "Rob Halford",
-  "trackCount": 39,
+  "trackCount": 40,
   "tracks": [
     {
       "_id": "25",
@@ -781,6 +781,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15964",
+      "names": [
+        "Man on the Silver Mountain"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ronnie James Dio: This Is Your Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rob Halford, Vinny Appice, Doug Aldrich, Jeff Pilson & Scott Warren"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -883,9 +903,10 @@
     {
       "name": "Vinny Appice",
       "targetId": "Vinny Appice",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15964"
       ]
     },
     {
@@ -1027,9 +1048,10 @@
     {
       "name": "Jeff Pilson",
       "targetId": "Jeff Pilson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15964"
       ]
     },
     {
@@ -1298,6 +1320,22 @@
         "8513",
         "8514",
         "8515"
+      ]
+    },
+    {
+      "name": "Doug Aldrich",
+      "targetId": "Doug Aldrich",
+      "trackCount": 1,
+      "tracks": [
+        "15964"
+      ]
+    },
+    {
+      "name": "Scott Warren",
+      "targetId": "Scott Warren",
+      "trackCount": 1,
+      "tracks": [
+        "15964"
       ]
     }
   ]

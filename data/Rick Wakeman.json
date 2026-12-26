@@ -1,6 +1,6 @@
 {
   "source": "Rick Wakeman",
-  "trackCount": 17,
+  "trackCount": 18,
   "tracks": [
     {
       "_id": "305",
@@ -341,6 +341,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15870",
+      "names": [
+        "Sabbra Cadabra"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sabbath Bloody Sabbath"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -368,11 +388,12 @@
     {
       "name": "Ozzy Osbourne",
       "targetId": "Ozzy Osbourne",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "4011",
         "15721",
-        "15756"
+        "15756",
+        "15870"
       ]
     },
     {
@@ -632,10 +653,11 @@
     {
       "name": "Geezer Butler",
       "targetId": "Geezer Butler",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "15721",
-        "15756"
+        "15756",
+        "15870"
       ]
     },
     {
@@ -669,6 +691,22 @@
       "trackCount": 1,
       "tracks": [
         "15756"
+      ]
+    },
+    {
+      "name": "Tony Iommi",
+      "targetId": "Tony Iommi",
+      "trackCount": 1,
+      "tracks": [
+        "15870"
+      ]
+    },
+    {
+      "name": "Bill Ward",
+      "targetId": "Bill Ward",
+      "trackCount": 1,
+      "tracks": [
+        "15870"
       ]
     }
   ]

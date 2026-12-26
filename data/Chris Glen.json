@@ -1,6 +1,6 @@
 {
   "source": "Chris Glen",
-  "trackCount": 15,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "9433",
@@ -301,13 +301,53 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15947",
+      "names": [
+        "The Right Side"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tilt"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cozy Powell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15954",
+      "names": [
+        "Ready to Rock"
+      ],
+      "releases": [
+        {
+          "names": [
+            "MSG"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Michael Schenker Group"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Michael Schenker",
       "targetId": "Michael Schenker",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "9433",
         "9434",
@@ -316,13 +356,14 @@
         "9437",
         "9438",
         "9439",
-        "9440"
+        "9440",
+        "15954"
       ]
     },
     {
       "name": "Gary Barden",
       "targetId": "Gary Barden",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "9433",
         "9434",
@@ -331,7 +372,8 @@
         "9437",
         "9438",
         "9439",
-        "9440"
+        "9440",
+        "15954"
       ]
     },
     {
@@ -411,6 +453,47 @@
         "9445",
         "9446",
         "9447"
+      ]
+    },
+    {
+      "name": "Cozy Powell",
+      "targetId": "Cozy Powell",
+      "trackCount": 2,
+      "tracks": [
+        "15947",
+        "15954"
+      ]
+    },
+    {
+      "name": "Elmer Gantry",
+      "targetId": "Elmer Gantry",
+      "trackCount": 1,
+      "tracks": [
+        "15947"
+      ]
+    },
+    {
+      "name": "Kirby Gregory",
+      "targetId": "Kirby Gregory",
+      "trackCount": 1,
+      "tracks": [
+        "15947"
+      ]
+    },
+    {
+      "name": "Mel Collins",
+      "targetId": "Mel Collins",
+      "trackCount": 1,
+      "tracks": [
+        "15947"
+      ]
+    },
+    {
+      "name": "Paul Raymond",
+      "targetId": "Paul Raymond",
+      "trackCount": 1,
+      "tracks": [
+        "15954"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Bob Marlette",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "15764",
@@ -31,6 +31,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15888",
+      "names": [
+        "Meat"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -45,9 +65,10 @@
     {
       "name": "Tony Iommi",
       "targetId": "Tony Iommi",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15764"
+        "15764",
+        "15888"
       ]
     },
     {
@@ -56,6 +77,30 @@
       "trackCount": 1,
       "tracks": [
         "15764"
+      ]
+    },
+    {
+      "name": "Skin",
+      "targetId": "Skin",
+      "trackCount": 1,
+      "tracks": [
+        "15888"
+      ]
+    },
+    {
+      "name": "Martin \"Ace\" Kent",
+      "targetId": "Martin \"Ace\" Kent",
+      "trackCount": 1,
+      "tracks": [
+        "15888"
+      ]
+    },
+    {
+      "name": "John Tempesta",
+      "targetId": "John Tempesta",
+      "trackCount": 1,
+      "tracks": [
+        "15888"
       ]
     }
   ]

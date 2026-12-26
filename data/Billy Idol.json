@@ -1,6 +1,6 @@
 {
   "source": "Billy Idol",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "13232",
@@ -31,6 +31,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15893",
+      "names": [
+        "Into the Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -56,6 +76,30 @@
       "trackCount": 1,
       "tracks": [
         "13232"
+      ]
+    },
+    {
+      "name": "Tony Iommi",
+      "targetId": "Tony Iommi",
+      "trackCount": 1,
+      "tracks": [
+        "15893"
+      ]
+    },
+    {
+      "name": "Ben Shepherd",
+      "targetId": "Ben Shepherd",
+      "trackCount": 1,
+      "tracks": [
+        "15893"
+      ]
+    },
+    {
+      "name": "Matt Cameron",
+      "targetId": "Matt Cameron",
+      "trackCount": 1,
+      "tracks": [
+        "15893"
       ]
     }
   ]

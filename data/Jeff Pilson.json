@@ -1,6 +1,6 @@
 {
   "source": "Jeff Pilson",
-  "trackCount": 27,
+  "trackCount": 29,
   "tracks": [
     {
       "_id": "25",
@@ -541,15 +541,56 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15941",
+      "names": [
+        "Institutional Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Angry Machines"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15964",
+      "names": [
+        "Man on the Silver Mountain"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ronnie James Dio: This Is Your Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rob Halford, Vinny Appice, Doug Aldrich, Jeff Pilson & Scott Warren"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Ronnie James Dio",
       "targetId": "Ronnie James Dio",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15941"
       ]
     },
     {
@@ -618,9 +659,10 @@
     {
       "name": "Rob Halford",
       "targetId": "Rob Halford",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15964"
       ]
     },
     {
@@ -674,9 +716,11 @@
     {
       "name": "Vinny Appice",
       "targetId": "Vinny Appice",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "25"
+        "25",
+        "15941",
+        "15964"
       ]
     },
     {
@@ -958,6 +1002,31 @@
       "trackCount": 1,
       "tracks": [
         "8635"
+      ]
+    },
+    {
+      "name": "Tracy G",
+      "targetId": "Tracy G",
+      "trackCount": 1,
+      "tracks": [
+        "15941"
+      ]
+    },
+    {
+      "name": "Scott Warren",
+      "targetId": "Scott Warren",
+      "trackCount": 2,
+      "tracks": [
+        "15941",
+        "15964"
+      ]
+    },
+    {
+      "name": "Doug Aldrich",
+      "targetId": "Doug Aldrich",
+      "trackCount": 1,
+      "tracks": [
+        "15964"
       ]
     }
   ]

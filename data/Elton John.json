@@ -1,6 +1,6 @@
 {
   "source": "Elton John",
-  "trackCount": 47,
+  "trackCount": 49,
   "tracks": [
     {
       "_id": "333",
@@ -966,17 +966,58 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15897",
+      "names": [
+        "The Show Must Go On (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Freddie Mercury Tribute Concert"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Queen"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15990",
+      "names": [
+        "Whatever Gets You Thru the Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Walls and Bridges"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "John Lennon"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "John Lennon",
       "targetId": "John Lennon",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "7519",
         "7520",
-        "7521"
+        "7521",
+        "15990"
       ]
     },
     {
@@ -1064,17 +1105,19 @@
     {
       "name": "Jim Keltner",
       "targetId": "Jim Keltner",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4473"
+        "4473",
+        "15990"
       ]
     },
     {
       "name": "Klaus Voormann",
       "targetId": "Klaus Voormann",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "4473"
+        "4473",
+        "15990"
       ]
     },
     {
@@ -2479,6 +2522,86 @@
       "trackCount": 1,
       "tracks": [
         "15734"
+      ]
+    },
+    {
+      "name": "Brian May",
+      "targetId": "Brian May",
+      "trackCount": 1,
+      "tracks": [
+        "15897"
+      ]
+    },
+    {
+      "name": "Tony Iommi",
+      "targetId": "Tony Iommi",
+      "trackCount": 1,
+      "tracks": [
+        "15897"
+      ]
+    },
+    {
+      "name": "John Deacon",
+      "targetId": "John Deacon",
+      "trackCount": 1,
+      "tracks": [
+        "15897"
+      ]
+    },
+    {
+      "name": "Roger Taylor (Queen drummer)",
+      "targetId": "Roger Taylor (Queen drummer)",
+      "trackCount": 1,
+      "tracks": [
+        "15897"
+      ]
+    },
+    {
+      "name": "Vinny Appice",
+      "targetId": "Vinny Appice",
+      "trackCount": 1,
+      "tracks": [
+        "15990"
+      ]
+    },
+    {
+      "name": "Bobby Keys",
+      "targetId": "Bobby Keys",
+      "trackCount": 1,
+      "tracks": [
+        "15990"
+      ]
+    },
+    {
+      "name": "Ken Ascher",
+      "targetId": "Ken Ascher",
+      "trackCount": 1,
+      "tracks": [
+        "15990"
+      ]
+    },
+    {
+      "name": "Jesse Ed Davis",
+      "targetId": "Jesse Ed Davis",
+      "trackCount": 1,
+      "tracks": [
+        "15990"
+      ]
+    },
+    {
+      "name": "Eddie Mottau",
+      "targetId": "Eddie Mottau",
+      "trackCount": 1,
+      "tracks": [
+        "15990"
+      ]
+    },
+    {
+      "name": "Arthur Jenkins",
+      "targetId": "Arthur Jenkins",
+      "trackCount": 1,
+      "tracks": [
+        "15990"
       ]
     }
   ]

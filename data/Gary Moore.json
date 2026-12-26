@@ -1,6 +1,6 @@
 {
   "source": "Gary Moore",
-  "trackCount": 2,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "15750",
@@ -26,6 +26,66 @@
       "_id": "15751",
       "names": [
         "Speak for Yourself"
+      ],
+      "releases": [
+        {
+          "names": [
+            "After the War"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gary Moore"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15943",
+      "names": [
+        "Killer"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Over the Top"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cozy Powell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15950",
+      "names": [
+        "The Blister"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tilt"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cozy Powell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15991",
+      "names": [
+        "The Messiah Will Come Again"
       ],
       "releases": [
         {
@@ -74,9 +134,12 @@
     {
       "name": "Cozy Powell",
       "targetId": "Cozy Powell",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "15750"
+        "15750",
+        "15943",
+        "15950",
+        "15991"
       ]
     },
     {
@@ -101,6 +164,40 @@
       "trackCount": 1,
       "tracks": [
         "15751"
+      ]
+    },
+    {
+      "name": "Jack Bruce",
+      "targetId": "Jack Bruce",
+      "trackCount": 1,
+      "tracks": [
+        "15943"
+      ]
+    },
+    {
+      "name": "Don Airey",
+      "targetId": "Don Airey",
+      "trackCount": 3,
+      "tracks": [
+        "15943",
+        "15950",
+        "15991"
+      ]
+    },
+    {
+      "name": "John Cook",
+      "targetId": "John Cook",
+      "trackCount": 1,
+      "tracks": [
+        "15950"
+      ]
+    },
+    {
+      "name": "Laurence Cottle",
+      "targetId": "Laurence Cottle",
+      "trackCount": 1,
+      "tracks": [
+        "15991"
       ]
     }
   ]

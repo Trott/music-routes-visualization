@@ -1,6 +1,6 @@
 {
   "source": "Rudy Sarzo",
-  "trackCount": 5,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "25",
@@ -101,15 +101,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15932",
+      "names": [
+        "God Rest You Merry, Gentlemen"
+      ],
+      "releases": [
+        {
+          "names": [
+            "We Wish You a Metal Xmas and a Headbanging New Year"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ronnie James Dio, Tony Iommi, Rudy Sarzo & Simon Wright"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Ronnie James Dio",
       "targetId": "Ronnie James Dio",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15932"
       ]
     },
     {
@@ -494,6 +515,22 @@
       "trackCount": 1,
       "tracks": [
         "15719"
+      ]
+    },
+    {
+      "name": "Tony Iommi",
+      "targetId": "Tony Iommi",
+      "trackCount": 1,
+      "tracks": [
+        "15932"
+      ]
+    },
+    {
+      "name": "Simon Wright",
+      "targetId": "Simon Wright",
+      "trackCount": 1,
+      "tracks": [
+        "15932"
       ]
     }
   ]

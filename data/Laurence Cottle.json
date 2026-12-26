@@ -1,6 +1,6 @@
 {
   "source": "Laurence Cottle",
-  "trackCount": 3,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "79",
@@ -61,15 +61,117 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15879",
+      "names": [
+        "When Death Calls"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Headless Cross"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Black Sabbath"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15889",
+      "names": [
+        "Patterns"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15891",
+      "names": [
+        "Flame On"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15892",
+      "names": [
+        "Just Say No to Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Iommi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tony Iommi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15991",
+      "names": [
+        "The Messiah Will Come Again"
+      ],
+      "releases": [
+        {
+          "names": [
+            "After the War"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gary Moore"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Brian May",
       "targetId": "Brian May",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "80"
+        "80",
+        "15879",
+        "15891"
       ]
     },
     {
@@ -83,19 +185,25 @@
     {
       "name": "Tony Iommi",
       "targetId": "Tony Iommi",
-      "trackCount": 3,
+      "trackCount": 7,
       "tracks": [
         "79",
         "80",
-        "15763"
+        "15763",
+        "15879",
+        "15889",
+        "15891",
+        "15892"
       ]
     },
     {
       "name": "Matt Cameron",
       "targetId": "Matt Cameron",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "79"
+        "79",
+        "15891",
+        "15892"
       ]
     },
     {
@@ -120,6 +228,79 @@
       "trackCount": 1,
       "tracks": [
         "15763"
+      ]
+    },
+    {
+      "name": "Tony Martin (Black Sabbath)",
+      "targetId": "Tony Martin (Black Sabbath)",
+      "trackCount": 1,
+      "tracks": [
+        "15879"
+      ]
+    },
+    {
+      "name": "Geoff Nicholls",
+      "targetId": "Geoff Nicholls",
+      "trackCount": 1,
+      "tracks": [
+        "15879"
+      ]
+    },
+    {
+      "name": "Cozy Powell",
+      "targetId": "Cozy Powell",
+      "trackCount": 2,
+      "tracks": [
+        "15879",
+        "15991"
+      ]
+    },
+    {
+      "name": "Serj Tankian",
+      "targetId": "Serj Tankian",
+      "trackCount": 1,
+      "tracks": [
+        "15889"
+      ]
+    },
+    {
+      "name": "Jimmy Copley",
+      "targetId": "Jimmy Copley",
+      "trackCount": 1,
+      "tracks": [
+        "15889"
+      ]
+    },
+    {
+      "name": "Ian Astbury",
+      "targetId": "Ian Astbury",
+      "trackCount": 1,
+      "tracks": [
+        "15891"
+      ]
+    },
+    {
+      "name": "Peter Steele",
+      "targetId": "Peter Steele",
+      "trackCount": 1,
+      "tracks": [
+        "15892"
+      ]
+    },
+    {
+      "name": "Gary Moore",
+      "targetId": "Gary Moore",
+      "trackCount": 1,
+      "tracks": [
+        "15991"
+      ]
+    },
+    {
+      "name": "Don Airey",
+      "targetId": "Don Airey",
+      "trackCount": 1,
+      "tracks": [
+        "15991"
       ]
     }
   ]

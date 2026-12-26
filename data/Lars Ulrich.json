@@ -1,6 +1,6 @@
 {
   "source": "Lars Ulrich",
-  "trackCount": 28,
+  "trackCount": 30,
   "tracks": [
     {
       "_id": "927",
@@ -583,13 +583,53 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15997",
+      "names": [
+        "Supernaut (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Taylor Hawkins Tribute Concert (Los Angeles)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Foo Fighters"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15998",
+      "names": [
+        "Sabbra Cadabra (Live)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live at the Fillmore, San Francisco, CA – December 10, 2011"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Metallica"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "James Hetfield",
       "targetId": "James Hetfield",
-      "trackCount": 28,
+      "trackCount": 29,
       "tracks": [
         "927",
         "6384",
@@ -618,13 +658,14 @@
         "14799",
         "14800",
         "14801",
-        "15768"
+        "15768",
+        "15998"
       ]
     },
     {
       "name": "Kirk Hammett",
       "targetId": "Kirk Hammett",
-      "trackCount": 27,
+      "trackCount": 28,
       "tracks": [
         "6384",
         "6385",
@@ -652,7 +693,8 @@
         "14799",
         "14800",
         "14801",
-        "15768"
+        "15768",
+        "15998"
       ]
     },
     {
@@ -817,6 +859,31 @@
       "trackCount": 1,
       "tracks": [
         "15768"
+      ]
+    },
+    {
+      "name": "Sebastian Bach",
+      "targetId": "Sebastian Bach",
+      "trackCount": 1,
+      "tracks": [
+        "15997"
+      ]
+    },
+    {
+      "name": "Geezer Butler",
+      "targetId": "Geezer Butler",
+      "trackCount": 2,
+      "tracks": [
+        "15997",
+        "15998"
+      ]
+    },
+    {
+      "name": "Dave Grohl",
+      "targetId": "Dave Grohl",
+      "trackCount": 1,
+      "tracks": [
+        "15997"
       ]
     }
   ]

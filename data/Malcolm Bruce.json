@@ -1,0 +1,81 @@
+{
+  "source": "Malcolm Bruce",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "15901",
+      "names": [
+        "Short Stories"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ward One: Along the Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bill Ward"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15903",
+      "names": [
+        "Light Up the Candles (Let There Be Peace Tonight)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ward One: Along the Way"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bill Ward"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Bill Ward",
+      "targetId": "Bill Ward",
+      "trackCount": 2,
+      "tracks": [
+        "15901",
+        "15903"
+      ]
+    },
+    {
+      "name": "Keith Lynch",
+      "targetId": "Keith Lynch",
+      "trackCount": 1,
+      "tracks": [
+        "15903"
+      ]
+    },
+    {
+      "name": "Jack Bruce",
+      "targetId": "Jack Bruce",
+      "trackCount": 1,
+      "tracks": [
+        "15903"
+      ]
+    },
+    {
+      "name": "Leonice Shinneman",
+      "targetId": "Leonice Shinneman",
+      "trackCount": 1,
+      "tracks": [
+        "15903"
+      ]
+    }
+  ]
+}

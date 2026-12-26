@@ -1,6 +1,6 @@
 {
   "source": "Jimmy Bain",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "25",
@@ -21,23 +21,88 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15938",
+      "names": [
+        "Holy Diver"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Holy Diver"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15939",
+      "names": [
+        "The Last in Line"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Last in Line"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15963",
+      "names": [
+        "Stargazer"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Rising"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rainbow"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Ronnie James Dio",
       "targetId": "Ronnie James Dio",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "25"
+        "25",
+        "15938",
+        "15939",
+        "15963"
       ]
     },
     {
       "name": "Vivian Campbell",
       "targetId": "Vivian Campbell",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "25"
+        "25",
+        "15938",
+        "15939"
       ]
     },
     {
@@ -123,9 +188,11 @@
     {
       "name": "Vinny Appice",
       "targetId": "Vinny Appice",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "25"
+        "25",
+        "15938",
+        "15939"
       ]
     },
     {
@@ -291,9 +358,10 @@
     {
       "name": "Claude Schnell",
       "targetId": "Claude Schnell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15939"
       ]
     },
     {
@@ -334,6 +402,30 @@
       "trackCount": 1,
       "tracks": [
         "25"
+      ]
+    },
+    {
+      "name": "Cozy Powell",
+      "targetId": "Cozy Powell",
+      "trackCount": 1,
+      "tracks": [
+        "15963"
+      ]
+    },
+    {
+      "name": "Ritchie Blackmore",
+      "targetId": "Ritchie Blackmore",
+      "trackCount": 1,
+      "tracks": [
+        "15963"
+      ]
+    },
+    {
+      "name": "Tony Carey",
+      "targetId": "Tony Carey",
+      "trackCount": 1,
+      "tracks": [
+        "15963"
       ]
     }
   ]

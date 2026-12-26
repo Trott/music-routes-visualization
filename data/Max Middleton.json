@@ -1,6 +1,6 @@
 {
   "source": "Max Middleton",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "13901",
@@ -21,15 +21,56 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15946",
+      "names": [
+        "The Loner"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Over the Top"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cozy Powell"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15951",
+      "names": [
+        "Going Down"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jeff Beck Group"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jeff Beck Group"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Jeff Beck",
       "targetId": "Jeff Beck",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13901"
+        "13901",
+        "15951"
       ]
     },
     {
@@ -46,6 +87,47 @@
       "trackCount": 1,
       "tracks": [
         "13901"
+      ]
+    },
+    {
+      "name": "Cozy Powell",
+      "targetId": "Cozy Powell",
+      "trackCount": 2,
+      "tracks": [
+        "15946",
+        "15951"
+      ]
+    },
+    {
+      "name": "Jack Bruce",
+      "targetId": "Jack Bruce",
+      "trackCount": 1,
+      "tracks": [
+        "15946"
+      ]
+    },
+    {
+      "name": "Clem Clempson",
+      "targetId": "Clem Clempson",
+      "trackCount": 1,
+      "tracks": [
+        "15946"
+      ]
+    },
+    {
+      "name": "Bobby Tench",
+      "targetId": "Bobby Tench",
+      "trackCount": 1,
+      "tracks": [
+        "15951"
+      ]
+    },
+    {
+      "name": "Clive Chaman",
+      "targetId": "Clive Chaman",
+      "trackCount": 1,
+      "tracks": [
+        "15951"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Barry Dunaway",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "74",
@@ -41,15 +41,36 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15956",
+      "names": [
+        "Facing the Animal"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Facing the Animal"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Yngwie Malmsteen"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Yngwie Malmsteen",
       "targetId": "Yngwie Malmsteen",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "75"
+        "75",
+        "15956"
       ]
     },
     {
@@ -106,6 +127,30 @@
       "trackCount": 1,
       "tracks": [
         "75"
+      ]
+    },
+    {
+      "name": "Cozy Powell",
+      "targetId": "Cozy Powell",
+      "trackCount": 1,
+      "tracks": [
+        "15956"
+      ]
+    },
+    {
+      "name": "Mats Levén",
+      "targetId": "Mats Levén",
+      "trackCount": 1,
+      "tracks": [
+        "15956"
+      ]
+    },
+    {
+      "name": "Mats Olausson",
+      "targetId": "Mats Olausson",
+      "trackCount": 1,
+      "tracks": [
+        "15956"
       ]
     }
   ]

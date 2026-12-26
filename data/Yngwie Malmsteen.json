@@ -1,6 +1,6 @@
 {
   "source": "Yngwie Malmsteen",
-  "trackCount": 4,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "25",
@@ -81,15 +81,56 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "15956",
+      "names": [
+        "Facing the Animal"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Facing the Animal"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Yngwie Malmsteen"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "15971",
+      "names": [
+        "Dream On"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Not the Same Old Song and Dance: A Tribute to Aerosmith"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ronnie James Dio & Yngwie Malmsteen"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Ronnie James Dio",
       "targetId": "Ronnie James Dio",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "25"
+        "25",
+        "15971"
       ]
     },
     {
@@ -399,9 +440,10 @@
     {
       "name": "Barry Dunaway",
       "targetId": "Barry Dunaway",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "75"
+        "75",
+        "15956"
       ]
     },
     {
@@ -496,6 +538,54 @@
       "trackCount": 1,
       "tracks": [
         "4032"
+      ]
+    },
+    {
+      "name": "Cozy Powell",
+      "targetId": "Cozy Powell",
+      "trackCount": 1,
+      "tracks": [
+        "15956"
+      ]
+    },
+    {
+      "name": "Mats Levén",
+      "targetId": "Mats Levén",
+      "trackCount": 1,
+      "tracks": [
+        "15956"
+      ]
+    },
+    {
+      "name": "Mats Olausson",
+      "targetId": "Mats Olausson",
+      "trackCount": 1,
+      "tracks": [
+        "15956"
+      ]
+    },
+    {
+      "name": "Stuart Hamm",
+      "targetId": "Stuart Hamm",
+      "trackCount": 1,
+      "tracks": [
+        "15971"
+      ]
+    },
+    {
+      "name": "Paul Taylor",
+      "targetId": "Paul Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "15971"
+      ]
+    },
+    {
+      "name": "Gregg Bissonette",
+      "targetId": "Gregg Bissonette",
+      "trackCount": 1,
+      "tracks": [
+        "15971"
       ]
     }
   ]
