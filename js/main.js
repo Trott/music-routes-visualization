@@ -54,7 +54,12 @@ d3.json("data/" + id + ".json")
     };
 
     const vertices = [
-      { name: links.source, trackCount: links.trackCount, targetId: id },
+      {
+        name: links.source,
+        disambiguation: links.sourceDisambiguation,
+        trackCount: links.trackCount,
+        targetId: id,
+      },
     ].concat(links.targets);
     vertices.forEach(function (link, index) {
       link.source = vertices[0];
@@ -148,7 +153,7 @@ d3.json("data/" + id + ".json")
     });
 
     const showDiscography = function (datum) {
-      const isSource = datum.name === links.source;
+      const isSource = datum === vertices[0];
 
       d3.select(".visualization").style("display", "none");
 
@@ -160,6 +165,19 @@ d3.json("data/" + id + ".json")
         h1.text(links.source + " tracks");
       } else {
         h1.append("span").text(links.source + "/" + datum.name + " tracks");
+      }
+
+      if (links.sourceDisambiguation) {
+        container
+          .append("p")
+          .attr("class", "disambiguation")
+          .text(links.source + ": " + links.sourceDisambiguation);
+      }
+      if (!isSource && datum.disambiguation) {
+        container
+          .append("p")
+          .attr("class", "disambiguation")
+          .text(datum.name + ": " + datum.disambiguation);
       }
 
       container
@@ -210,7 +228,15 @@ d3.json("data/" + id + ".json")
         row = table.append("tr");
         const track = tracks[i];
         // TODO: append each name etc. separated by semi-colons
-        row.append("td").text('"' + track.names[0] + '"');
+        const title = row.append("td");
+        if (track.url && /^https?:\/\//i.test(track.url)) {
+          title
+            .append("a")
+            .attr("href", track.url)
+            .text('"' + track.names[0] + '"');
+        } else {
+          title.text('"' + track.names[0] + '"');
+        }
         row.append("td").text(track.artists[0].names[0]);
         row
           .append("td")
@@ -242,6 +268,10 @@ d3.json("data/" + id + ".json")
       .attr("r", nodeRadius)
       .attr("class", "node")
       .on("click", showDetails);
+
+    nodes.append("title").text(function (d) {
+      return d.disambiguation ? d.name + ": " + d.disambiguation : d.name;
+    });
 
     const text = svg
       .append("g")

@@ -25,6 +25,9 @@ const individualIds = individuals.map(function (elem) {
 });
 const individualTrack = require(sourceDataDir + "/individual_track.json");
 const tracks = require(sourceDataDir + "/tracks.json");
+const individualsById = new Map(
+  individuals.map((person) => [person._id, person]),
+);
 
 const getName = function (id) {
   return individuals.filter(function (elem) {
@@ -79,6 +82,7 @@ const generateJson = function (individualId) {
     .map(function (elem) {
       return {
         name: getName(elem.individual_id),
+        disambiguation: individualsById.get(elem.individual_id).disambiguation,
         targetId: elem.individual_id,
         trackCount: trackCounts[elem.individual_id],
         tracks: trackArrays[elem.individual_id],
@@ -89,6 +93,7 @@ const generateJson = function (individualId) {
   const formattedOutput = JSON.stringify(
     {
       source: sourceLabel,
+      sourceDisambiguation: individualsById.get(individualId).disambiguation,
       trackCount: tracksWithIndividual.length,
       tracks: tracksDetailsForIndividual,
       targets: connectedIndividuals,
