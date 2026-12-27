@@ -1,6 +1,6 @@
 {
   "source": "Geologist",
-  "trackCount": 9,
+  "trackCount": 15,
   "tracks": [
     {
       "_id": "8586",
@@ -199,13 +199,145 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16806",
+      "names": [
+        "FloriDada"
+      ],
+      "url": "https://anmlcollectve.bandcamp.com/track/floridada-1",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2582527766/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Painting With"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Animal Collective"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16807",
+      "names": [
+        "Hocus Pocus"
+      ],
+      "url": "https://anmlcollectve.bandcamp.com/track/hocus-pocus",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2994279196/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Painting With"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Animal Collective"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16808",
+      "names": [
+        "Genie's Open"
+      ],
+      "url": "https://anmlcollectve.bandcamp.com/track/genies-open",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3242847292/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Isn’t It Now?"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Animal Collective"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16809",
+      "names": [
+        "Defeat"
+      ],
+      "url": "https://anmlcollectve.bandcamp.com/track/defeat-2",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3033042222/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Isn’t It Now?"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Animal Collective"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16817",
+      "names": [
+        "Ends Meet"
+      ],
+      "url": "https://pandabearmusic.bandcamp.com/track/ends-meet",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2380880849/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Sinister Grift"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Panda Bear"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16818",
+      "names": [
+        "Left in the Cold"
+      ],
+      "url": "https://pandabearmusic.bandcamp.com/track/left-in-the-cold",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=789395440/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Sinister Grift"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Panda Bear"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Avey Tare",
       "targetId": "Avey Tare",
-      "trackCount": 9,
+      "trackCount": 14,
       "tracks": [
         "8586",
         "8587",
@@ -215,13 +347,18 @@
         "8591",
         "8592",
         "8593",
-        "8594"
+        "8594",
+        "16806",
+        "16807",
+        "16808",
+        "16809",
+        "16817"
       ]
     },
     {
       "name": "Deakin",
       "targetId": "Deakin",
-      "trackCount": 9,
+      "trackCount": 12,
       "tracks": [
         "8586",
         "8587",
@@ -231,13 +368,16 @@
         "8591",
         "8592",
         "8593",
-        "8594"
+        "8594",
+        "16808",
+        "16809",
+        "16818"
       ]
     },
     {
       "name": "Panda Bear",
       "targetId": "Panda Bear",
-      "trackCount": 9,
+      "trackCount": 15,
       "tracks": [
         "8586",
         "8587",
@@ -247,7 +387,85 @@
         "8591",
         "8592",
         "8593",
-        "8594"
+        "8594",
+        "16806",
+        "16807",
+        "16808",
+        "16809",
+        "16817",
+        "16818"
+      ]
+    },
+    {
+      "name": "Colin Stetson",
+      "targetId": "Colin Stetson",
+      "trackCount": 1,
+      "tracks": [
+        "16806"
+      ]
+    },
+    {
+      "name": "John Cale",
+      "targetId": "John Cale",
+      "trackCount": 1,
+      "tracks": [
+        "16807"
+      ]
+    },
+    {
+      "name": "Sara Schoenbeck",
+      "targetId": "Sara Schoenbeck",
+      "trackCount": 1,
+      "tracks": [
+        "16808"
+      ]
+    },
+    {
+      "name": "Samara Lubelski",
+      "targetId": "Samara Lubelski",
+      "trackCount": 1,
+      "tracks": [
+        "16809"
+      ]
+    },
+    {
+      "name": "Leila Bordreuil",
+      "targetId": "Leila Bordreuil",
+      "trackCount": 1,
+      "tracks": [
+        "16809"
+      ]
+    },
+    {
+      "name": "Ben Chapoteau-Katz",
+      "targetId": "Ben Chapoteau-Katz",
+      "trackCount": 1,
+      "tracks": [
+        "16809"
+      ]
+    },
+    {
+      "name": "Maria Reis",
+      "targetId": "Maria Reis",
+      "trackCount": 1,
+      "tracks": [
+        "16817"
+      ]
+    },
+    {
+      "name": "Rivka Ravede",
+      "targetId": "Rivka Ravede",
+      "trackCount": 1,
+      "tracks": [
+        "16817"
+      ]
+    },
+    {
+      "name": "Walsh Kunkel",
+      "targetId": "Walsh Kunkel",
+      "trackCount": 1,
+      "tracks": [
+        "16818"
       ]
     }
   ]

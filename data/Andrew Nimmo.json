@@ -1,6 +1,6 @@
 {
   "source": "Andrew Nimmo",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "15075",
@@ -26,15 +26,70 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16836",
+      "names": [
+        "gabriel's horns"
+      ],
+      "url": "https://jh0st.bandcamp.com/track/gabriels-horns",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3017980449/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "b3nd3r"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "jh0st × Stephen Bender × Andrew Nimmo"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16837",
+      "names": [
+        "fresh anthem"
+      ],
+      "url": "https://jh0st.bandcamp.com/track/fresh-anthem",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1888554459/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "b3nd3r"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "jh0st × Stephen Bender × Andrew Nimmo"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "jh0st",
       "targetId": "jh0st",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15075"
+        "15075",
+        "16836",
+        "16837"
+      ]
+    },
+    {
+      "name": "Stephen Bender",
+      "targetId": "Stephen Bender",
+      "trackCount": 2,
+      "tracks": [
+        "16836",
+        "16837"
       ]
     }
   ]

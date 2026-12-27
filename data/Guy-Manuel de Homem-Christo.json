@@ -1,6 +1,6 @@
 {
   "source": "Guy-Manuel de Homem-Christo",
-  "trackCount": 6,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "5999",
@@ -133,20 +133,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16814",
+      "names": [
+        "Doin' It Right"
+      ],
+      "url": "https://open.spotify.com/track/36c4JohayB9qd64eidQMBi",
+      "embedUrl": "https://open.spotify.com/embed/track/36c4JohayB9qd64eidQMBi",
+      "releases": [
+        {
+          "names": [
+            "Random Access Memories"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Daft Punk"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16815",
+      "names": [
+        "Lose Yourself to Dance"
+      ],
+      "url": "https://open.spotify.com/track/5CMjjywI0eZMixPeqNd75R",
+      "embedUrl": "https://open.spotify.com/embed/track/5CMjjywI0eZMixPeqNd75R",
+      "releases": [
+        {
+          "names": [
+            "Random Access Memories"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Daft Punk"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Thomas Bangalter",
       "targetId": "Thomas Bangalter",
-      "trackCount": 6,
+      "trackCount": 8,
       "tracks": [
         "5999",
         "6000",
         "6001",
         "6002",
         "6003",
-        "6004"
+        "6004",
+        "16814",
+        "16815"
       ]
     },
     {
@@ -164,6 +210,46 @@
       "trackCount": 1,
       "tracks": [
         "6004"
+      ]
+    },
+    {
+      "name": "Panda Bear",
+      "targetId": "Panda Bear",
+      "trackCount": 1,
+      "tracks": [
+        "16814"
+      ]
+    },
+    {
+      "name": "Pharrell Williams",
+      "targetId": "Pharrell Williams",
+      "trackCount": 1,
+      "tracks": [
+        "16815"
+      ]
+    },
+    {
+      "name": "Nile Rodgers",
+      "targetId": "Nile Rodgers",
+      "trackCount": 1,
+      "tracks": [
+        "16815"
+      ]
+    },
+    {
+      "name": "Nathan East",
+      "targetId": "Nathan East",
+      "trackCount": 1,
+      "tracks": [
+        "16815"
+      ]
+    },
+    {
+      "name": "John \"J. R.\" Robinson",
+      "targetId": "John \"J. R.\" Robinson",
+      "trackCount": 1,
+      "tracks": [
+        "16815"
       ]
     }
   ]
