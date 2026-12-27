@@ -1,6 +1,6 @@
 {
   "source": "Jim MacPherson",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "9841",
@@ -23,31 +23,104 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16888",
+      "names": [
+        "A Good Time Pushed"
+      ],
+      "url": "https://kimdeal.bandcamp.com/track/a-good-time-pushed",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=4090119702/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Nobody Loves You More"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Kim Deal"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16893",
+      "names": [
+        "Divine Mascis"
+      ],
+      "url": "https://thebreeders.bandcamp.com/track/divine-mascis",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1700522291/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Last Splash (30th Anniversary Edition)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Breeders"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Kim Deal",
       "targetId": "Kim Deal",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9841"
+        "9841",
+        "16888",
+        "16893"
       ]
     },
     {
       "name": "Kelley Deal",
       "targetId": "Kelley Deal",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9841"
+        "9841",
+        "16888",
+        "16893"
       ]
     },
     {
       "name": "Josephine Wiggs",
       "targetId": "Josephine Wiggs",
+      "trackCount": 2,
+      "tracks": [
+        "9841",
+        "16893"
+      ]
+    },
+    {
+      "name": "Patrick Himes",
+      "targetId": "Patrick Himes",
       "trackCount": 1,
       "tracks": [
-        "9841"
+        "16888"
+      ]
+    },
+    {
+      "name": "Raymond McGinley",
+      "targetId": "Raymond McGinley",
+      "trackCount": 1,
+      "tracks": [
+        "16888"
+      ]
+    },
+    {
+      "name": "J Mascis",
+      "targetId": "J Mascis",
+      "trackCount": 1,
+      "tracks": [
+        "16893"
       ]
     }
   ]
