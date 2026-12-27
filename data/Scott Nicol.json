@@ -1,12 +1,13 @@
 {
   "source": "Scott Nicol",
-  "trackCount": 10,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "1451",
       "names": [
         "CIA"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./6-CIA.mp3",
       "releases": [
         {
           "names": [
@@ -27,6 +28,7 @@
       "names": [
         "Colma"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./3-Colma.mp3",
       "releases": [
         {
           "names": [
@@ -47,6 +49,7 @@
       "names": [
         "Dammit Janet"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./Bonus-1-Dammit_Janet.mp3",
       "releases": [
         {
           "names": [
@@ -67,6 +70,7 @@
       "names": [
         "Genesis"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./5-Genesis.mp3",
       "releases": [
         {
           "names": [
@@ -87,6 +91,7 @@
       "names": [
         "Happy"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./7-Happy.mp3",
       "releases": [
         {
           "names": [
@@ -107,6 +112,7 @@
       "names": [
         "Julian"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./Bonus-3-Julian.mp3",
       "releases": [
         {
           "names": [
@@ -127,6 +133,7 @@
       "names": [
         "Kim Novack"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./4-Kim_Novack.mp3",
       "releases": [
         {
           "names": [
@@ -147,6 +154,7 @@
       "names": [
         "Raw"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./2-Raw.mp3",
       "releases": [
         {
           "names": [
@@ -167,6 +175,7 @@
       "names": [
         "Rawk Song"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./1-Rawk_Song.mp3",
       "releases": [
         {
           "names": [
@@ -187,6 +196,7 @@
       "names": [
         "Stephen"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./Bonus-2-Stephen.mp3",
       "releases": [
         {
           "names": [
@@ -201,13 +211,35 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16783",
+      "names": [
+        "Youth"
+      ],
+      "url": "https://nomadrock.bandcamp.com/track/youth",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3421215224/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "NOMAD"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Nomad"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Manny Ponce",
       "targetId": "Manny Ponce",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "1451",
         "1452",
@@ -218,13 +250,14 @@
         "1457",
         "1458",
         "1459",
-        "1460"
+        "1460",
+        "16783"
       ]
     },
     {
       "name": "Christy Novack",
       "targetId": "Christy Novack",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "1451",
         "1452",
@@ -235,7 +268,8 @@
         "1457",
         "1458",
         "1459",
-        "1460"
+        "1460",
+        "16783"
       ]
     },
     {
@@ -281,6 +315,14 @@
         "1452",
         "1455",
         "1457"
+      ]
+    },
+    {
+      "name": "Bryan MacLaughlin",
+      "targetId": "Bryan MacLaughlin",
+      "trackCount": 1,
+      "tracks": [
+        "16783"
       ]
     }
   ]

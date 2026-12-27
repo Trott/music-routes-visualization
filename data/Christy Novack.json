@@ -1,12 +1,13 @@
 {
   "source": "Christy Novack",
-  "trackCount": 13,
+  "trackCount": 15,
   "tracks": [
     {
       "_id": "1451",
       "names": [
         "CIA"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./6-CIA.mp3",
       "releases": [
         {
           "names": [
@@ -27,6 +28,7 @@
       "names": [
         "Colma"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./3-Colma.mp3",
       "releases": [
         {
           "names": [
@@ -47,6 +49,7 @@
       "names": [
         "Dammit Janet"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./Bonus-1-Dammit_Janet.mp3",
       "releases": [
         {
           "names": [
@@ -67,6 +70,7 @@
       "names": [
         "Genesis"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./5-Genesis.mp3",
       "releases": [
         {
           "names": [
@@ -87,6 +91,7 @@
       "names": [
         "Happy"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./7-Happy.mp3",
       "releases": [
         {
           "names": [
@@ -107,6 +112,7 @@
       "names": [
         "Julian"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./Bonus-3-Julian.mp3",
       "releases": [
         {
           "names": [
@@ -127,6 +133,7 @@
       "names": [
         "Kim Novack"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./4-Kim_Novack.mp3",
       "releases": [
         {
           "names": [
@@ -147,6 +154,7 @@
       "names": [
         "Raw"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./2-Raw.mp3",
       "releases": [
         {
           "names": [
@@ -167,6 +175,7 @@
       "names": [
         "Rawk Song"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./1-Rawk_Song.mp3",
       "releases": [
         {
           "names": [
@@ -187,6 +196,7 @@
       "names": [
         "Stephen"
       ],
+      "url": "https://www.control-r.com/MP3s/Control-R_v.1.0/Raw-E.P./Bonus-2-Stephen.mp3",
       "releases": [
         {
           "names": [
@@ -267,12 +277,75 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16783",
+      "names": [
+        "Youth"
+      ],
+      "url": "https://nomadrock.bandcamp.com/track/youth",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3421215224/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "NOMAD"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Nomad"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16784",
+      "names": [
+        "Horror Show"
+      ],
+      "url": "https://skingraftrecords.bandcamp.com/track/horror-show",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=366921312/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "SKiN GRAFT Records Presents... Sounds To Make You Shudder!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "USA Nails"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Manny Ponce",
       "targetId": "Manny Ponce",
+      "trackCount": 12,
+      "tracks": [
+        "1451",
+        "1452",
+        "1453",
+        "1454",
+        "1455",
+        "1456",
+        "1457",
+        "1458",
+        "1459",
+        "1460",
+        "14150",
+        "16783"
+      ]
+    },
+    {
+      "name": "Scott Nicol",
+      "targetId": "Scott Nicol",
       "trackCount": 11,
       "tracks": [
         "1451",
@@ -285,24 +358,7 @@
         "1458",
         "1459",
         "1460",
-        "14150"
-      ]
-    },
-    {
-      "name": "Scott Nicol",
-      "targetId": "Scott Nicol",
-      "trackCount": 10,
-      "tracks": [
-        "1451",
-        "1452",
-        "1453",
-        "1454",
-        "1455",
-        "1456",
-        "1457",
-        "1458",
-        "1459",
-        "1460"
+        "16783"
       ]
     },
     {
@@ -389,6 +445,102 @@
       "trackCount": 1,
       "tracks": [
         "14519"
+      ]
+    },
+    {
+      "name": "Bryan MacLaughlin",
+      "targetId": "Bryan MacLaughlin",
+      "trackCount": 1,
+      "tracks": [
+        "16783"
+      ]
+    },
+    {
+      "name": "Steven Hodson",
+      "targetId": "Steven Hodson",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Gareth Thomas",
+      "targetId": "Gareth Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Dan Holloway",
+      "targetId": "Dan Holloway",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Tom Brewins",
+      "targetId": "Tom Brewins",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "AJ Herring",
+      "targetId": "AJ Herring",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Algernon Cornelius",
+      "targetId": "Algernon Cornelius",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Ben Beavers",
+      "targetId": "Ben Beavers",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Dave Sherman",
+      "targetId": "Dave Sherman",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Logan Perry",
+      "targetId": "Logan Perry",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Mkour Viliji",
+      "targetId": "Mkour Viliji",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
+      ]
+    },
+    {
+      "name": "Pete Hopper",
+      "targetId": "Pete Hopper",
+      "trackCount": 1,
+      "tracks": [
+        "16784"
       ]
     }
   ]
