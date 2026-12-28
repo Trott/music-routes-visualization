@@ -1,6 +1,6 @@
 {
   "source": "Louis Armstrong",
-  "trackCount": 25,
+  "trackCount": 30,
   "tracks": [
     {
       "_id": "1507",
@@ -534,6 +534,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17279",
+      "names": [
+        "Just Gone"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Gennett 5133"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "King Oliver's Creole Jazz Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17280",
+      "names": [
+        "Alligator Hop"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Gennett 5274"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "King Oliver And His Creole Jazz Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17290",
+      "names": [
+        "Dipper Mouth Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Gennett 5132"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "King Oliver's Creole Jazz Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17291",
+      "names": [
+        "Potato Head Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Complete Hot Five and Hot Seven Recordings"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Louis Armstrong and His Hot Seven"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17316",
+      "names": [
+        "The World's Jazz Crazy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The World's Jazz Crazy (And So Am I) / The Railroad Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Trixie Smith"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -663,11 +763,12 @@
     {
       "name": "Charlie Green",
       "targetId": "Charlie Green",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "5925",
         "5926",
-        "5927"
+        "5927",
+        "17316"
       ]
     },
     {
@@ -1030,6 +1131,127 @@
       "trackCount": 1,
       "tracks": [
         "15450"
+      ]
+    },
+    {
+      "name": "King Oliver",
+      "targetId": "King Oliver",
+      "trackCount": 3,
+      "tracks": [
+        "17279",
+        "17280",
+        "17290"
+      ]
+    },
+    {
+      "name": "Honoré Dutrey",
+      "targetId": "Honoré Dutrey",
+      "trackCount": 3,
+      "tracks": [
+        "17279",
+        "17280",
+        "17290"
+      ]
+    },
+    {
+      "name": "Johnny Dodds",
+      "targetId": "Johnny Dodds",
+      "trackCount": 4,
+      "tracks": [
+        "17279",
+        "17280",
+        "17290",
+        "17291"
+      ]
+    },
+    {
+      "name": "Lil Hardin Armstrong",
+      "targetId": "Lil Hardin Armstrong",
+      "trackCount": 5,
+      "tracks": [
+        "17279",
+        "17280",
+        "17290",
+        "17291",
+        "17316"
+      ]
+    },
+    {
+      "name": "Bill Johnson",
+      "targetId": "Bill Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "17279",
+        "17290"
+      ]
+    },
+    {
+      "name": "Baby Dodds",
+      "targetId": "Baby Dodds",
+      "trackCount": 4,
+      "tracks": [
+        "17279",
+        "17280",
+        "17290",
+        "17291"
+      ]
+    },
+    {
+      "name": "Stomp Evans",
+      "targetId": "Stomp Evans",
+      "trackCount": 1,
+      "tracks": [
+        "17280"
+      ]
+    },
+    {
+      "name": "Johnny St. Cyr",
+      "targetId": "Johnny St. Cyr",
+      "trackCount": 2,
+      "tracks": [
+        "17280",
+        "17291"
+      ]
+    },
+    {
+      "name": "John Thomas",
+      "disambiguation": "Trombonist with Louis Armstrong’s Hot Seven",
+      "targetId": "John Thomas (trombonist)",
+      "trackCount": 1,
+      "tracks": [
+        "17291"
+      ]
+    },
+    {
+      "name": "Pete Briggs",
+      "targetId": "Pete Briggs",
+      "trackCount": 1,
+      "tracks": [
+        "17291"
+      ]
+    },
+    {
+      "name": "Buster Bailey",
+      "targetId": "Buster Bailey",
+      "trackCount": 1,
+      "tracks": [
+        "17316"
+      ]
+    },
+    {
+      "name": "Charlie Dixon",
+      "targetId": "Charlie Dixon",
+      "trackCount": 1,
+      "tracks": [
+        "17316"
+      ]
+    },
+    {
+      "name": "Trixie Smith",
+      "targetId": "Trixie Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17316"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Gene Krupa",
-  "trackCount": 2,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "5923",
@@ -45,15 +45,157 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16991",
+      "names": [
+        "Cotton Tail"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Norman Granz' Jazz At The Philharmonic Hartford, 1953"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jam Session At Jazz At The Philharmonic"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17019",
+      "names": [
+        "Capital Idea"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Capital Idea / Overtime"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Gene Krupa Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17020",
+      "names": [
+        "Bloozy Woozy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Gene Krupa Sextet Album #3"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Gene Krupa Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17114",
+      "names": [
+        "Bird House"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Gene Krupa Plays Gerry Mulligan Arrangements"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gene Krupa And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17251",
+      "names": [
+        "Day By Day"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hey... Here's Gene Krupa!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gene Krupa Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17303",
+      "names": [
+        "Chloe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 3"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17306",
+      "names": [
+        "If Dreams Come True"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Benny Goodman",
       "targetId": "Benny Goodman",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "5923"
+        "5923",
+        "17303",
+        "17306"
       ]
     },
     {
@@ -156,9 +298,11 @@
     {
       "name": "Harry Goodman",
       "targetId": "Harry Goodman",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13439"
+        "13439",
+        "17303",
+        "17306"
       ]
     },
     {
@@ -215,6 +359,390 @@
       "trackCount": 1,
       "tracks": [
         "13439"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 3,
+      "tracks": [
+        "16991",
+        "17019",
+        "17020"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 2,
+      "tracks": [
+        "16991",
+        "17020"
+      ]
+    },
+    {
+      "name": "Benny Carter",
+      "targetId": "Benny Carter",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Willie Smith",
+      "targetId": "Willie Smith",
+      "trackCount": 2,
+      "tracks": [
+        "16991",
+        "17019"
+      ]
+    },
+    {
+      "name": "Flip Phillips",
+      "targetId": "Flip Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Oscar Peterson",
+      "targetId": "Oscar Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Herb Ellis",
+      "targetId": "Herb Ellis",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 2,
+      "tracks": [
+        "16991",
+        "17020"
+      ]
+    },
+    {
+      "name": "Teddy Wilson",
+      "targetId": "Teddy Wilson",
+      "trackCount": 2,
+      "tracks": [
+        "17019",
+        "17020"
+      ]
+    },
+    {
+      "name": "Steve Jordan",
+      "targetId": "Steve Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "17019"
+      ]
+    },
+    {
+      "name": "Israel Crosby",
+      "targetId": "Israel Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "17019"
+      ]
+    },
+    {
+      "name": "Eddie \"Lockjaw\" Davis",
+      "targetId": "Eddie \"Lockjaw\" Davis",
+      "trackCount": 1,
+      "tracks": [
+        "17020"
+      ]
+    },
+    {
+      "name": "Al DeRisi",
+      "targetId": "Al DeRisi",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Ernie Royal",
+      "targetId": "Ernie Royal",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Doc Severinsen",
+      "targetId": "Doc Severinsen",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Al Stewart",
+      "targetId": "Al Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Eddie Bert",
+      "targetId": "Eddie Bert",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Billy Byers",
+      "targetId": "Billy Byers",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Jimmy Cleveland",
+      "targetId": "Jimmy Cleveland",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Kai Winding",
+      "targetId": "Kai Winding",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Sam Marowitz",
+      "targetId": "Sam Marowitz",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Phil Woods",
+      "targetId": "Phil Woods",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Frank Socolow",
+      "targetId": "Frank Socolow",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Eddie Wasserman",
+      "targetId": "Eddie Wasserman",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Danny Bank",
+      "targetId": "Danny Bank",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Barry Galbraith",
+      "targetId": "Barry Galbraith",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Jimmy Gannon",
+      "targetId": "Jimmy Gannon",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Eddie Shu",
+      "targetId": "Eddie Shu",
+      "trackCount": 1,
+      "tracks": [
+        "17251"
+      ]
+    },
+    {
+      "name": "Dave McKenna",
+      "targetId": "Dave McKenna",
+      "trackCount": 1,
+      "tracks": [
+        "17251"
+      ]
+    },
+    {
+      "name": "Wendell Marshall",
+      "targetId": "Wendell Marshall",
+      "trackCount": 1,
+      "tracks": [
+        "17251"
+      ]
+    },
+    {
+      "name": "Ziggy Elman",
+      "targetId": "Ziggy Elman",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Chris Griffin",
+      "targetId": "Chris Griffin",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Harry James",
+      "targetId": "Harry James",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Red Ballard",
+      "targetId": "Red Ballard",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Murray McEachern",
+      "targetId": "Murray McEachern",
+      "trackCount": 1,
+      "tracks": [
+        "17303"
+      ]
+    },
+    {
+      "name": "George Koenig",
+      "targetId": "George Koenig",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Hymie Shertzer",
+      "targetId": "Hymie Shertzer",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Vido Musso",
+      "targetId": "Vido Musso",
+      "trackCount": 1,
+      "tracks": [
+        "17303"
+      ]
+    },
+    {
+      "name": "Art Rollini",
+      "targetId": "Art Rollini",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Jess Stacy",
+      "targetId": "Jess Stacy",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Allen Reuss",
+      "targetId": "Allen Reuss",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Vernon Brown",
+      "targetId": "Vernon Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17306"
+      ]
+    },
+    {
+      "name": "Babe Russin",
+      "targetId": "Babe Russin",
+      "trackCount": 1,
+      "tracks": [
+        "17306"
       ]
     }
   ]

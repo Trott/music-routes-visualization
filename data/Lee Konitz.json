@@ -1,6 +1,6 @@
 {
   "source": "Lee Konitz",
-  "trackCount": 15,
+  "trackCount": 19,
   "tracks": [
     {
       "_id": "8713",
@@ -342,13 +342,93 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17130",
+      "names": [
+        "Billie's Bounce"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Metronome All-Stars 1956"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Metronome All-Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17217",
+      "names": [
+        "Moonlight In Vermont"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Lee Konitz Meets Jimmy Giuffre"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lee Konitz - Jimmy Giuffre Octet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17225",
+      "names": [
+        "Early Spring"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Early Spring / Local 802 Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Metronome All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17305",
+      "names": [
+        "The Maids Of Cadiz"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Miles Davis + 19 - Miles Ahead"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Miles Davis With Gil Evans Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Miles Davis",
       "targetId": "Miles Davis",
-      "trackCount": 12,
+      "trackCount": 14,
       "tracks": [
         "13130",
         "13131",
@@ -361,15 +441,18 @@
         "13138",
         "13139",
         "13140",
-        "13141"
+        "13141",
+        "17225",
+        "17305"
       ]
     },
     {
       "name": "Paul Chambers",
       "targetId": "Paul Chambers",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8713"
+        "8713",
+        "17305"
       ]
     },
     {
@@ -397,7 +480,7 @@
     {
       "name": "Max Roach",
       "targetId": "Max Roach",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "13130",
         "13131",
@@ -406,7 +489,8 @@
         "13138",
         "13139",
         "13140",
-        "13141"
+        "13141",
+        "17225"
       ]
     },
     {
@@ -451,12 +535,13 @@
     {
       "name": "Kai Winding",
       "targetId": "Kai Winding",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "13130",
         "13131",
         "13132",
-        "13133"
+        "13133",
+        "17225"
       ]
     },
     {
@@ -473,9 +558,10 @@
     {
       "name": "Jimmy Cleveland",
       "targetId": "Jimmy Cleveland",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8713"
+        "8713",
+        "17305"
       ]
     },
     {
@@ -497,9 +583,10 @@
     {
       "name": "John Carisi",
       "targetId": "John Carisi",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8713"
+        "8713",
+        "17305"
       ]
     },
     {
@@ -521,9 +608,10 @@
     {
       "name": "Willie Ruff",
       "targetId": "Willie Ruff",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8713"
+        "8713",
+        "17305"
       ]
     },
     {
@@ -548,7 +636,7 @@
     {
       "name": "Bill Barber",
       "targetId": "Bill Barber",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "13130",
         "13131",
@@ -561,7 +649,8 @@
         "13138",
         "13139",
         "13140",
-        "13141"
+        "13141",
+        "17305"
       ]
     },
     {
@@ -681,6 +770,297 @@
       "trackCount": 1,
       "tracks": [
         "16528"
+      ]
+    },
+    {
+      "name": "Thad Jones",
+      "targetId": "Thad Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Eddie Bert",
+      "targetId": "Eddie Bert",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Tony Scott",
+      "targetId": "Tony Scott",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Al Cohn",
+      "targetId": "Al Cohn",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Zoot Sims",
+      "targetId": "Zoot Sims",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Serge Chaloff",
+      "targetId": "Serge Chaloff",
+      "trackCount": 2,
+      "tracks": [
+        "17130",
+        "17225"
+      ]
+    },
+    {
+      "name": "Teddy Charles",
+      "targetId": "Teddy Charles",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Billy Taylor",
+      "disambiguation": "Jazz pianist with Charlie Shavers",
+      "targetId": "Billy Taylor (pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Tal Farlow",
+      "targetId": "Tal Farlow",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Charles Mingus",
+      "targetId": "Charles Mingus",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Art Blakey",
+      "targetId": "Art Blakey",
+      "trackCount": 1,
+      "tracks": [
+        "17130"
+      ]
+    },
+    {
+      "name": "Hal McKusick",
+      "targetId": "Hal McKusick",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "Ted Brown",
+      "targetId": "Ted Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "Warne Marsh",
+      "targetId": "Warne Marsh",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "Jimmy Giuffre",
+      "targetId": "Jimmy Giuffre",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "Bill Evans",
+      "disambiguation": "Jazz pianist on Miles Davis’s Kind of Blue",
+      "targetId": "Bill Evans (American jazz pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "Buddy Clark",
+      "targetId": "Buddy Clark",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "Ronnie Free",
+      "targetId": "Ronnie Free",
+      "trackCount": 1,
+      "tracks": [
+        "17217"
+      ]
+    },
+    {
+      "name": "John LaPorta",
+      "targetId": "John LaPorta",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Terry Gibbs",
+      "targetId": "Terry Gibbs",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "George Shearing",
+      "targetId": "George Shearing",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Billy Bauer",
+      "targetId": "Billy Bauer",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Eddie Safranski",
+      "targetId": "Eddie Safranski",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Bernie Glow",
+      "targetId": "Bernie Glow",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Taft Jordan",
+      "targetId": "Taft Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Louis Mucci",
+      "targetId": "Louis Mucci",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Ernie Royal",
+      "targetId": "Ernie Royal",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Joe Bennett",
+      "targetId": "Joe Bennett",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Frank Rehak",
+      "targetId": "Frank Rehak",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Tom Mitchell",
+      "targetId": "Tom Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Tony Miranda",
+      "targetId": "Tony Miranda",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Sid Cooper",
+      "targetId": "Sid Cooper",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Romeo Penque",
+      "targetId": "Romeo Penque",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Danny Bank",
+      "targetId": "Danny Bank",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
+      ]
+    },
+    {
+      "name": "Art Taylor",
+      "targetId": "Art Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "17305"
       ]
     }
   ]

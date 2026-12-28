@@ -1,6 +1,6 @@
 {
   "source": "Slam Stewart",
-  "trackCount": 2,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "1644",
@@ -46,6 +46,126 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17003",
+      "names": [
+        "The Bottle's Empty"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Bottle's Empty / For Lovers Only"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Sir Walter Thomas And His Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17009",
+      "names": [
+        "Riffin' And Jivin'"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Riffin' And Jivin' / Worried And Blue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Don Byas' Swing Shifters"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17010",
+      "names": [
+        "Savoy Jam Party Part 2"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Savoy Jam Party: The Savoy Sessions"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Don Byas' Swing Shifters"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17124",
+      "names": [
+        "Twilight In Teheran"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Twilight In Teheran / Swing Street"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Buck Ram's All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17223",
+      "names": [
+        "Just You, Just Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Pres at His Very Best - Swinging Sounds of the 40's"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lester Young Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17257",
+      "names": [
+        "I'm Yours"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Complete Keynote Collection"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Coleman Hawkins Quintet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -60,9 +180,10 @@
     {
       "name": "Red Norvo",
       "targetId": "Red Norvo",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1644"
+        "1644",
+        "17124"
       ]
     },
     {
@@ -84,9 +205,11 @@
     {
       "name": "Teddy Wilson",
       "targetId": "Teddy Wilson",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1644"
+        "1644",
+        "17124",
+        "17257"
       ]
     },
     {
@@ -100,9 +223,187 @@
     {
       "name": "Don Byas",
       "targetId": "Don Byas",
+      "trackCount": 4,
+      "tracks": [
+        "13883",
+        "17009",
+        "17010",
+        "17124"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 3,
+      "tracks": [
+        "17003",
+        "17009",
+        "17010"
+      ]
+    },
+    {
+      "name": "Ernie Caceres",
+      "targetId": "Ernie Caceres",
+      "trackCount": 2,
+      "tracks": [
+        "17003",
+        "17124"
+      ]
+    },
+    {
+      "name": "Milt Yaner",
+      "targetId": "Milt Yaner",
       "trackCount": 1,
       "tracks": [
-        "13883"
+        "17003"
+      ]
+    },
+    {
+      "name": "Walter \"Foots\" Thomas",
+      "targetId": "Walter \"Foots\" Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "17003"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17003"
+      ]
+    },
+    {
+      "name": "Billy Taylor",
+      "disambiguation": "Jazz pianist with Charlie Shavers",
+      "targetId": "Billy Taylor (pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "17003"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 2,
+      "tracks": [
+        "17003",
+        "17124"
+      ]
+    },
+    {
+      "name": "Clyde Hart",
+      "targetId": "Clyde Hart",
+      "trackCount": 2,
+      "tracks": [
+        "17009",
+        "17010"
+      ]
+    },
+    {
+      "name": "Jack Parker",
+      "targetId": "Jack Parker",
+      "trackCount": 2,
+      "tracks": [
+        "17009",
+        "17010"
+      ]
+    },
+    {
+      "name": "Rudy Williams",
+      "targetId": "Rudy Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17010"
+      ]
+    },
+    {
+      "name": "Shad Collins",
+      "targetId": "Shad Collins",
+      "trackCount": 1,
+      "tracks": [
+        "17124"
+      ]
+    },
+    {
+      "name": "Frankie Newton",
+      "targetId": "Frankie Newton",
+      "trackCount": 1,
+      "tracks": [
+        "17124"
+      ]
+    },
+    {
+      "name": "Tyree Glenn",
+      "targetId": "Tyree Glenn",
+      "trackCount": 1,
+      "tracks": [
+        "17124"
+      ]
+    },
+    {
+      "name": "Earl Bostic",
+      "targetId": "Earl Bostic",
+      "trackCount": 1,
+      "tracks": [
+        "17124"
+      ]
+    },
+    {
+      "name": "Remo Palmieri",
+      "targetId": "Remo Palmieri",
+      "trackCount": 1,
+      "tracks": [
+        "17124"
+      ]
+    },
+    {
+      "name": "Lester Young",
+      "targetId": "Lester Young",
+      "trackCount": 1,
+      "tracks": [
+        "17223"
+      ]
+    },
+    {
+      "name": "Johnny Guarnieri",
+      "targetId": "Johnny Guarnieri",
+      "trackCount": 1,
+      "tracks": [
+        "17223"
+      ]
+    },
+    {
+      "name": "Sidney Catlett",
+      "targetId": "Sidney Catlett",
+      "trackCount": 1,
+      "tracks": [
+        "17223"
+      ]
+    },
+    {
+      "name": "Buck Clayton",
+      "targetId": "Buck Clayton",
+      "trackCount": 1,
+      "tracks": [
+        "17257"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "17257"
+      ]
+    },
+    {
+      "name": "Denzil Best",
+      "targetId": "Denzil Best",
+      "trackCount": 1,
+      "tracks": [
+        "17257"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Harry Goodman",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "13439",
@@ -23,15 +23,57 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17303",
+      "names": [
+        "Chloe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 3"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17306",
+      "names": [
+        "If Dreams Come True"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Gene Krupa",
       "targetId": "Gene Krupa",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "13439"
+        "13439",
+        "17303",
+        "17306"
       ]
     },
     {
@@ -120,6 +162,128 @@
       "trackCount": 1,
       "tracks": [
         "13439"
+      ]
+    },
+    {
+      "name": "Ziggy Elman",
+      "targetId": "Ziggy Elman",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Chris Griffin",
+      "targetId": "Chris Griffin",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Harry James",
+      "targetId": "Harry James",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Red Ballard",
+      "targetId": "Red Ballard",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Murray McEachern",
+      "targetId": "Murray McEachern",
+      "trackCount": 1,
+      "tracks": [
+        "17303"
+      ]
+    },
+    {
+      "name": "Benny Goodman",
+      "targetId": "Benny Goodman",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "George Koenig",
+      "targetId": "George Koenig",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Hymie Shertzer",
+      "targetId": "Hymie Shertzer",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Vido Musso",
+      "targetId": "Vido Musso",
+      "trackCount": 1,
+      "tracks": [
+        "17303"
+      ]
+    },
+    {
+      "name": "Art Rollini",
+      "targetId": "Art Rollini",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Jess Stacy",
+      "targetId": "Jess Stacy",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Allen Reuss",
+      "targetId": "Allen Reuss",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Vernon Brown",
+      "targetId": "Vernon Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17306"
+      ]
+    },
+    {
+      "name": "Babe Russin",
+      "targetId": "Babe Russin",
+      "trackCount": 1,
+      "tracks": [
+        "17306"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Chu Berry",
-  "trackCount": 1,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "13886",
@@ -23,23 +23,418 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16982",
+      "names": [
+        "That's All I Ask Of You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "That's All I Ask Of You / Dream Of Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday And Her Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17006",
+      "names": [
+        "Christopher Columbus"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz Potpourri Vol. 1 - 20 Collector Items 1924-1940"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Roy Eldridge And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17013",
+      "names": [
+        "Twenty Four Hours A Day"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Twenty Four Hours A Day / Yankee Doodle Never Went To Town"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Teddy Wilson And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17070",
+      "names": [
+        "Christopher Columbus"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vocalion (matrix 1331-1)"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Fletcher Henderson and His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17319",
+      "names": [
+        "Chili Con Conga"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Chili Con Conga / Vuelva"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cab Calloway And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Cab Calloway",
       "targetId": "Cab Calloway",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13886"
+        "13886",
+        "17319"
       ]
     },
     {
       "name": "Dizzy Gillespie",
       "targetId": "Dizzy Gillespie",
+      "trackCount": 2,
+      "tracks": [
+        "13886",
+        "17319"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
       "trackCount": 1,
       "tracks": [
-        "13886"
+        "16982"
+      ]
+    },
+    {
+      "name": "Tyree Glenn",
+      "targetId": "Tyree Glenn",
+      "trackCount": 1,
+      "tracks": [
+        "16982"
+      ]
+    },
+    {
+      "name": "Sonny White",
+      "targetId": "Sonny White",
+      "trackCount": 1,
+      "tracks": [
+        "16982"
+      ]
+    },
+    {
+      "name": "Al Casey",
+      "disambiguation": "American jazz guitarist (1915–2005)",
+      "targetId": "Al Casey (American jazz guitarist, 1915-2005)",
+      "trackCount": 1,
+      "tracks": [
+        "16982"
+      ]
+    },
+    {
+      "name": "John Williams",
+      "disambiguation": "Bassist with Billie Holiday in the 1930s",
+      "targetId": "John Williams (swing bassist)",
+      "trackCount": 1,
+      "tracks": [
+        "16982"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 3,
+      "tracks": [
+        "16982",
+        "17013",
+        "17319"
+      ]
+    },
+    {
+      "name": "Billie Holiday",
+      "targetId": "Billie Holiday",
+      "trackCount": 2,
+      "tracks": [
+        "16982",
+        "17013"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 3,
+      "tracks": [
+        "17006",
+        "17013",
+        "17070"
+      ]
+    },
+    {
+      "name": "Buster Bailey",
+      "targetId": "Buster Bailey",
+      "trackCount": 2,
+      "tracks": [
+        "17006",
+        "17070"
+      ]
+    },
+    {
+      "name": "Teddy Cole",
+      "targetId": "Teddy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17006"
+      ]
+    },
+    {
+      "name": "John Collins",
+      "disambiguation": "Guitarist with Nat King Cole",
+      "targetId": "John Collins (jazz guitarist)",
+      "trackCount": 1,
+      "tracks": [
+        "17006"
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "targetId": "John Kirby",
+      "trackCount": 3,
+      "tracks": [
+        "17006",
+        "17013",
+        "17070"
+      ]
+    },
+    {
+      "name": "Sidney Catlett",
+      "targetId": "Sidney Catlett",
+      "trackCount": 2,
+      "tracks": [
+        "17006",
+        "17070"
+      ]
+    },
+    {
+      "name": "Benny Morton",
+      "targetId": "Benny Morton",
+      "trackCount": 1,
+      "tracks": [
+        "17013"
+      ]
+    },
+    {
+      "name": "Teddy Wilson",
+      "targetId": "Teddy Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "17013"
+      ]
+    },
+    {
+      "name": "Dave Barbour",
+      "targetId": "Dave Barbour",
+      "trackCount": 1,
+      "tracks": [
+        "17013"
+      ]
+    },
+    {
+      "name": "Joe Thomas",
+      "disambiguation": "Trumpeter with Fletcher Henderson",
+      "targetId": "Joe Thomas (trumpeter)",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Dick Vance",
+      "targetId": "Dick Vance",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Fernando Arbello",
+      "targetId": "Fernando Arbello",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Ed Cuffee",
+      "targetId": "Ed Cuffee",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Scoops Carry",
+      "targetId": "Scoops Carry",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Elmer Williams",
+      "targetId": "Elmer Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Bob Lessey",
+      "targetId": "Bob Lessey",
+      "trackCount": 1,
+      "tracks": [
+        "17070"
+      ]
+    },
+    {
+      "name": "Mario Bauza",
+      "targetId": "Mario Bauza",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Doc Cheatham",
+      "targetId": "Doc Cheatham",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Lammar Wright",
+      "targetId": "Lammar Wright",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Keg Johnson",
+      "targetId": "Keg Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Claude Jones",
+      "targetId": "Claude Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "De Priest Wheeler",
+      "targetId": "De Priest Wheeler",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Andrew Brown",
+      "targetId": "Andrew Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Chauncey Haughton",
+      "targetId": "Chauncey Haughton",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Walter \"Foots\" Thomas",
+      "targetId": "Walter \"Foots\" Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Bennie Payne",
+      "targetId": "Bennie Payne",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Danny Barker",
+      "targetId": "Danny Barker",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
+      ]
+    },
+    {
+      "name": "Milt Hinton",
+      "targetId": "Milt Hinton",
+      "trackCount": 1,
+      "tracks": [
+        "17319"
       ]
     }
   ]

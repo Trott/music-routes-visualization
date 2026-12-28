@@ -1,6 +1,6 @@
 {
   "source": "Pete Pumiglio",
-  "trackCount": 2,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "8454",
@@ -43,6 +43,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17033",
+      "names": [
+        "The Penguin"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 8058"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raymond Scott Quintette"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17034",
+      "names": [
+        "The Happy Farmer"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 8144"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raymond Scott Quintette"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17035",
+      "names": [
+        "The Girl at the Typewriter"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Columbia 37359"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raymond Scott Quintette"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17036",
+      "names": [
+        "Sweet Lorraine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sweet Lorraine / Wanted"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Red McKenzie"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17325",
+      "names": [
+        "The Wild Dog"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Wild Dog / Really Blue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joe Venuti's Blue Four"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -65,41 +165,57 @@
     {
       "name": "Lou Shoobe",
       "targetId": "Lou Shoobe",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8454"
+        "8454",
+        "17036"
       ]
     },
     {
       "name": "Raymond Scott",
       "targetId": "Raymond Scott",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17035",
+        "17036"
       ]
     },
     {
       "name": "Johnny Williams",
       "targetId": "Johnny Williams",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17035",
+        "17036"
       ]
     },
     {
       "name": "Dave Wade",
       "targetId": "Dave Wade",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17036"
       ]
     },
     {
       "name": "Dave Harris",
       "targetId": "Dave Harris",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17035",
+        "17036"
       ]
     },
     {
@@ -196,6 +312,71 @@
       "trackCount": 1,
       "tracks": [
         "13445"
+      ]
+    },
+    {
+      "name": "Ted Harkins",
+      "targetId": "Ted Harkins",
+      "trackCount": 1,
+      "tracks": [
+        "17033"
+      ]
+    },
+    {
+      "name": "Fred Whiting",
+      "targetId": "Fred Whiting",
+      "trackCount": 2,
+      "tracks": [
+        "17034",
+        "17035"
+      ]
+    },
+    {
+      "name": "Russ Case",
+      "targetId": "Russ Case",
+      "trackCount": 1,
+      "tracks": [
+        "17035"
+      ]
+    },
+    {
+      "name": "Red McKenzie",
+      "targetId": "Red McKenzie",
+      "trackCount": 1,
+      "tracks": [
+        "17036"
+      ]
+    },
+    {
+      "name": "Joe Venuti",
+      "targetId": "Joe Venuti",
+      "trackCount": 1,
+      "tracks": [
+        "17325"
+      ]
+    },
+    {
+      "name": "Frank Signorelli",
+      "targetId": "Frank Signorelli",
+      "trackCount": 1,
+      "tracks": [
+        "17325"
+      ]
+    },
+    {
+      "name": "Eddie Lang",
+      "targetId": "Eddie Lang",
+      "trackCount": 1,
+      "tracks": [
+        "17325"
+      ]
+    },
+    {
+      "name": "Henry Burbig",
+      "targetId": "Henry Burbig",
+      "trackCount": 1,
+      "tracks": [
+        "17325"
       ]
     }
   ]

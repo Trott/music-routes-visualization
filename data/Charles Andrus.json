@@ -1,6 +1,6 @@
 {
   "source": "Charles Andrus",
-  "trackCount": 4,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "8445",
@@ -81,6 +81,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17253",
+      "names": [
+        "Summit Ridge Drive"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Swing Low, Sweet Clarinet"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Woody Herman Quartet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -137,6 +157,30 @@
         "8446",
         "8447",
         "8448"
+      ]
+    },
+    {
+      "name": "Woody Herman",
+      "targetId": "Woody Herman",
+      "trackCount": 1,
+      "tracks": [
+        "17253"
+      ]
+    },
+    {
+      "name": "Nat Pierce",
+      "targetId": "Nat Pierce",
+      "trackCount": 1,
+      "tracks": [
+        "17253"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17253"
       ]
     }
   ]

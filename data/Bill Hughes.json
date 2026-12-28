@@ -1,6 +1,6 @@
 {
   "source": "Bill Hughes",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "2253",
@@ -48,6 +48,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17132",
+      "names": [
+        "April In Paris"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Count Basie, Stan Getz, Sarah Vaughan - Echoes Of An Era: Live At Birdland Jazz Corner Of The World N.Y.C., N.Y., U.S.A."
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -62,10 +82,11 @@
     {
       "name": "Count Basie",
       "targetId": "Count Basie",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "2253",
-        "15476"
+        "15476",
+        "17132"
       ]
     },
     {
@@ -79,65 +100,73 @@
     {
       "name": "Wendell Culley",
       "targetId": "Wendell Culley",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Thad Jones",
       "targetId": "Thad Jones",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Reunald Jones",
       "targetId": "Reunald Jones",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Joe Newman",
       "targetId": "Joe Newman",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Henry Coker",
       "targetId": "Henry Coker",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Benny Powell",
       "targetId": "Benny Powell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Frank Foster",
       "targetId": "Frank Foster",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Charlie Fowlkes",
       "targetId": "Charlie Fowlkes",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
@@ -151,10 +180,11 @@
     {
       "name": "Freddie Green",
       "targetId": "Freddie Green",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "2253",
-        "15476"
+        "15476",
+        "17132"
       ]
     },
     {
@@ -176,17 +206,19 @@
     {
       "name": "Marshall Royal",
       "targetId": "Marshall Royal",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Eddie Jones",
       "targetId": "Eddie Jones",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
@@ -315,6 +347,30 @@
       "trackCount": 1,
       "tracks": [
         "15476"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17132"
+      ]
+    },
+    {
+      "name": "Ernie Wilkins",
+      "targetId": "Ernie Wilkins",
+      "trackCount": 1,
+      "tracks": [
+        "17132"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17132"
       ]
     }
   ]

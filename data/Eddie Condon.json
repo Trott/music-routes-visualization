@@ -1,6 +1,6 @@
 {
   "source": "Eddie Condon",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "15445",
@@ -26,6 +26,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17159",
+      "names": [
+        "What Is There To Say"
+      ],
+      "releases": [
+        {
+          "names": [
+            "What Is There To Say / Keep Smilin' At Trouble"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Freeman And His Windy City Five"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17317",
+      "names": [
+        "Friar's Point Shuffle"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Friar's Point Shuffle / Darktown Strutters' Ball"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jungle Kings"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -40,9 +80,10 @@
     {
       "name": "Bud Freeman",
       "targetId": "Bud Freeman",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15445"
+        "15445",
+        "17159"
       ]
     },
     {
@@ -75,6 +116,95 @@
       "trackCount": 1,
       "tracks": [
         "15445"
+      ]
+    },
+    {
+      "name": "Bunny Berigan",
+      "targetId": "Bunny Berigan",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Claude Thornhill",
+      "targetId": "Claude Thornhill",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Grachan Moncur",
+      "targetId": "Grachan Moncur",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Muggsy Spanier",
+      "targetId": "Muggsy Spanier",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
+      ]
+    },
+    {
+      "name": "Frank Teschemacher",
+      "targetId": "Frank Teschemacher",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
+      ]
+    },
+    {
+      "name": "Mezz Mezzrow",
+      "targetId": "Mezz Mezzrow",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
+      ]
+    },
+    {
+      "name": "Joe Sullivan",
+      "disambiguation": "Pianist with the Jungle Kings",
+      "targetId": "Joe Sullivan (jazz pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
+      ]
+    },
+    {
+      "name": "Jim Lannigan",
+      "targetId": "Jim Lannigan",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
+      ]
+    },
+    {
+      "name": "George Wettling",
+      "targetId": "George Wettling",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
+      ]
+    },
+    {
+      "name": "Red McKenzie",
+      "targetId": "Red McKenzie",
+      "trackCount": 1,
+      "tracks": [
+        "17317"
       ]
     }
   ]

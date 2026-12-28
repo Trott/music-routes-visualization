@@ -1,6 +1,6 @@
 {
   "source": "Claude Thornhill",
-  "trackCount": 6,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "8707",
@@ -127,6 +127,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17058",
+      "names": [
+        "Easy to Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vocalion 3848"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Maxine Sullivan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17059",
+      "names": [
+        "Dark Eyes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vocalion 4015"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Maxine Sullivan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17085",
+      "names": [
+        "If I Were You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Vocalion 4151"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday and Her Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17159",
+      "names": [
+        "What Is There To Say"
+      ],
+      "releases": [
+        {
+          "names": [
+            "What Is There To Say / Keep Smilin' At Trouble"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Freeman And His Windy City Five"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17292",
+      "names": [
+        "Let Me Day Dream"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 8094"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Toots Mondello and His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -142,12 +242,13 @@
     {
       "name": "Billie Holiday",
       "targetId": "Billie Holiday",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17085"
       ]
     },
     {
@@ -220,12 +321,15 @@
     {
       "name": "Buster Bailey",
       "targetId": "Buster Bailey",
-      "trackCount": 4,
+      "trackCount": 7,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17058",
+        "17059",
+        "17085"
       ]
     },
     {
@@ -259,6 +363,207 @@
         "8710",
         "8711",
         "8712"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 3,
+      "tracks": [
+        "17058",
+        "17059",
+        "17085"
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "targetId": "John Kirby",
+      "trackCount": 3,
+      "tracks": [
+        "17058",
+        "17059",
+        "17085"
+      ]
+    },
+    {
+      "name": "O'Neil Spencer",
+      "targetId": "O'Neil Spencer",
+      "trackCount": 2,
+      "tracks": [
+        "17058",
+        "17059"
+      ]
+    },
+    {
+      "name": "Maxine Sullivan",
+      "targetId": "Maxine Sullivan",
+      "trackCount": 2,
+      "tracks": [
+        "17058",
+        "17059"
+      ]
+    },
+    {
+      "name": "Babe Russin",
+      "targetId": "Babe Russin",
+      "trackCount": 2,
+      "tracks": [
+        "17058",
+        "17085"
+      ]
+    },
+    {
+      "name": "Russell Procope",
+      "targetId": "Russell Procope",
+      "trackCount": 1,
+      "tracks": [
+        "17059"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 2,
+      "tracks": [
+        "17085",
+        "17159"
+      ]
+    },
+    {
+      "name": "Bunny Berigan",
+      "targetId": "Bunny Berigan",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Bud Freeman",
+      "targetId": "Bud Freeman",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Eddie Condon",
+      "targetId": "Eddie Condon",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Grachan Moncur",
+      "targetId": "Grachan Moncur",
+      "trackCount": 1,
+      "tracks": [
+        "17159"
+      ]
+    },
+    {
+      "name": "Russ Case",
+      "targetId": "Russ Case",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Charlie Margulis",
+      "targetId": "Charlie Margulis",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Will Bradley",
+      "targetId": "Will Bradley",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Jack Jenney",
+      "targetId": "Jack Jenney",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Arnold Brilhart",
+      "targetId": "Arnold Brilhart",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Eric White",
+      "targetId": "Eric White",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Toots Mondello",
+      "targetId": "Toots Mondello",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Hank Ross",
+      "targetId": "Hank Ross",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Henry Wade",
+      "targetId": "Henry Wade",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Larry Hall",
+      "disambiguation": "Guitarist with Toots Mondello",
+      "targetId": "Larry Hall (guitarist)",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Delmar Kaplan",
+      "targetId": "Delmar Kaplan",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Sam Weiss",
+      "targetId": "Sam Weiss",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
+      ]
+    },
+    {
+      "name": "Barry McKinley",
+      "targetId": "Barry McKinley",
+      "trackCount": 1,
+      "tracks": [
+        "17292"
       ]
     }
   ]

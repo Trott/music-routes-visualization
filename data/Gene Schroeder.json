@@ -1,6 +1,6 @@
 {
   "source": "Gene Schroeder",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "15445",
@@ -26,6 +26,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17094",
+      "names": [
+        "Time On My Hands"
+      ],
+      "releases": [
+        {
+          "names": [
+            "EmArcy MG-36013"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Freeman's All Star Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17095",
+      "names": [
+        "I've Found A New Baby"
+      ],
+      "releases": [
+        {
+          "names": [
+            "EmArcy MG-36013"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Freeman's All Star Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17208",
+      "names": [
+        "Town Hall Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Complete Keynote Collection"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bud Freeman And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -40,9 +100,12 @@
     {
       "name": "Bud Freeman",
       "targetId": "Bud Freeman",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "15445"
+        "15445",
+        "17094",
+        "17095",
+        "17208"
       ]
     },
     {
@@ -75,6 +138,106 @@
       "trackCount": 1,
       "tracks": [
         "15445"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 2,
+      "tracks": [
+        "17094",
+        "17095"
+      ]
+    },
+    {
+      "name": "Vernon Brown",
+      "targetId": "Vernon Brown",
+      "trackCount": 2,
+      "tracks": [
+        "17094",
+        "17095"
+      ]
+    },
+    {
+      "name": "Edmond Hall",
+      "targetId": "Edmond Hall",
+      "trackCount": 2,
+      "tracks": [
+        "17094",
+        "17095"
+      ]
+    },
+    {
+      "name": "Dave Tough",
+      "targetId": "Dave Tough",
+      "trackCount": 2,
+      "tracks": [
+        "17094",
+        "17095"
+      ]
+    },
+    {
+      "name": "John Simmons",
+      "targetId": "John Simmons",
+      "trackCount": 1,
+      "tracks": [
+        "17094"
+      ]
+    },
+    {
+      "name": "Bob Casey",
+      "targetId": "Bob Casey",
+      "trackCount": 1,
+      "tracks": [
+        "17095"
+      ]
+    },
+    {
+      "name": "Billy Butterfield",
+      "targetId": "Billy Butterfield",
+      "trackCount": 1,
+      "tracks": [
+        "17208"
+      ]
+    },
+    {
+      "name": "Vermon Brown",
+      "targetId": "Vermon Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17208"
+      ]
+    },
+    {
+      "name": "Ernie Caceres",
+      "targetId": "Ernie Caceres",
+      "trackCount": 1,
+      "tracks": [
+        "17208"
+      ]
+    },
+    {
+      "name": "Carl Kress",
+      "targetId": "Carl Kress",
+      "trackCount": 1,
+      "tracks": [
+        "17208"
+      ]
+    },
+    {
+      "name": "Bob Haggart",
+      "targetId": "Bob Haggart",
+      "trackCount": 1,
+      "tracks": [
+        "17208"
+      ]
+    },
+    {
+      "name": "George Wettling",
+      "targetId": "George Wettling",
+      "trackCount": 1,
+      "tracks": [
+        "17208"
       ]
     }
   ]

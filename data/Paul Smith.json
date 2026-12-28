@@ -1,6 +1,7 @@
 {
   "source": "Paul Smith",
-  "trackCount": 5,
+  "sourceDisambiguation": "Pianist with Bing Crosby",
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "7525",
@@ -108,6 +109,26 @@
         {
           "names": [
             "Bing Crosby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17275",
+      "names": [
+        "I Let A Song Go Out Of My Heart"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ella Fitzgerald Sings The Duke Ellington Song Book Volume Two"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ella Fitzgerald"
           ]
         }
       ]
@@ -450,25 +471,28 @@
     {
       "name": "Barney Kessel",
       "targetId": "Barney Kessel",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17275"
       ]
     },
     {
       "name": "Joe Mondragon",
       "targetId": "Joe Mondragon",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17275"
       ]
     },
     {
       "name": "Alvin Stoller",
       "targetId": "Alvin Stoller",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17275"
       ]
     },
     {
@@ -636,6 +660,30 @@
       "trackCount": 1,
       "tracks": [
         "15475"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17275"
+      ]
+    },
+    {
+      "name": "Stuff Smith",
+      "targetId": "Stuff Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17275"
+      ]
+    },
+    {
+      "name": "Ella Fitzgerald",
+      "targetId": "Ella Fitzgerald",
+      "trackCount": 1,
+      "tracks": [
+        "17275"
       ]
     }
   ]

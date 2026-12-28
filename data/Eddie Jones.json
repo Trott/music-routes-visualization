@@ -1,6 +1,6 @@
 {
   "source": "Eddie Jones",
-  "trackCount": 3,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "2253",
@@ -63,6 +63,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17132",
+      "names": [
+        "April In Paris"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Count Basie, Stan Getz, Sarah Vaughan - Echoes Of An Era: Live At Birdland Jazz Corner Of The World N.Y.C., N.Y., U.S.A."
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17135",
+      "names": [
+        "Peace Pipe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Peace Pipe / The Blues Done Come Back"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17220",
+      "names": [
+        "Plymouth Rock"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Count Basie Dance Session"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17270",
+      "names": [
+        "Stormy Weather"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Easy To Remember"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -77,11 +157,15 @@
     {
       "name": "Count Basie",
       "targetId": "Count Basie",
-      "trackCount": 3,
+      "trackCount": 7,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132",
+        "17135",
+        "17220",
+        "17270"
       ]
     },
     {
@@ -97,81 +181,104 @@
     {
       "name": "Wendell Culley",
       "targetId": "Wendell Culley",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Thad Jones",
       "targetId": "Thad Jones",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132"
       ]
     },
     {
       "name": "Reunald Jones",
       "targetId": "Reunald Jones",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Joe Newman",
       "targetId": "Joe Newman",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Henry Coker",
       "targetId": "Henry Coker",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Bill Hughes",
       "targetId": "Bill Hughes",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "2253"
+        "2253",
+        "17132"
       ]
     },
     {
       "name": "Benny Powell",
       "targetId": "Benny Powell",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Frank Foster",
       "targetId": "Frank Foster",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Charlie Fowlkes",
       "targetId": "Charlie Fowlkes",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
@@ -185,21 +292,26 @@
     {
       "name": "Freddie Green",
       "targetId": "Freddie Green",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Frank Wess",
       "targetId": "Frank Wess",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17135",
+        "17220"
       ]
     },
     {
@@ -215,11 +327,14 @@
     {
       "name": "Marshall Royal",
       "targetId": "Marshall Royal",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17132",
+        "17135",
+        "17220"
       ]
     },
     {
@@ -274,6 +389,106 @@
       "tracks": [
         "7585",
         "7586"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17132"
+      ]
+    },
+    {
+      "name": "Ernie Wilkins",
+      "targetId": "Ernie Wilkins",
+      "trackCount": 3,
+      "tracks": [
+        "17132",
+        "17135",
+        "17220"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 3,
+      "tracks": [
+        "17132",
+        "17135",
+        "17220"
+      ]
+    },
+    {
+      "name": "Joe Wilder",
+      "targetId": "Joe Wilder",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Henderson Chambers",
+      "targetId": "Henderson Chambers",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Paul Campbell",
+      "targetId": "Paul Campbell",
+      "trackCount": 1,
+      "tracks": [
+        "17220"
+      ]
+    },
+    {
+      "name": "Johnny Mandel",
+      "targetId": "Johnny Mandel",
+      "trackCount": 1,
+      "tracks": [
+        "17220"
+      ]
+    },
+    {
+      "name": "Buck Clayton",
+      "targetId": "Buck Clayton",
+      "trackCount": 1,
+      "tracks": [
+        "17270"
+      ]
+    },
+    {
+      "name": "Lester Young",
+      "targetId": "Lester Young",
+      "trackCount": 1,
+      "tracks": [
+        "17270"
+      ]
+    },
+    {
+      "name": "Bobby Tucker",
+      "targetId": "Bobby Tucker",
+      "trackCount": 1,
+      "tracks": [
+        "17270"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17270"
+      ]
+    },
+    {
+      "name": "Billie Holiday",
+      "targetId": "Billie Holiday",
+      "trackCount": 1,
+      "tracks": [
+        "17270"
       ]
     }
   ]

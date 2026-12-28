@@ -1,6 +1,6 @@
 {
   "source": "Joe Pass",
-  "trackCount": 23,
+  "trackCount": 25,
   "tracks": [
     {
       "_id": "1635",
@@ -495,6 +495,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17153",
+      "names": [
+        "Flying Home"
+      ],
+      "releases": [
+        {
+          "names": [
+            "\"Return To Happiness\" Jazz At The Philharmonic, Yoyogi National Stadium, Tokyo, 1983"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ella Fitzgerald With The JATP All Stars At JATP"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17234",
+      "names": [
+        "Bee's Bloos"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Decidedly"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Roy Eldridge Septet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -566,7 +606,7 @@
     {
       "name": "Louie Bellson",
       "targetId": "Louie Bellson",
-      "trackCount": 17,
+      "trackCount": 19,
       "tracks": [
         "1635",
         "1636",
@@ -584,13 +624,15 @@
         "7091",
         "7092",
         "7093",
-        "7094"
+        "7094",
+        "17153",
+        "17234"
       ]
     },
     {
       "name": "Oscar Peterson",
       "targetId": "Oscar Peterson",
-      "trackCount": 16,
+      "trackCount": 17,
       "tracks": [
         "7085",
         "7086",
@@ -607,7 +649,8 @@
         "7489",
         "7490",
         "7491",
-        "7492"
+        "7492",
+        "17153"
       ]
     },
     {
@@ -630,14 +673,105 @@
     {
       "name": "Niels-Henning Orsted Pedersen",
       "targetId": "Niels-Henning Orsted Pedersen",
-      "trackCount": 6,
+      "trackCount": 8,
       "tracks": [
         "7487",
         "7488",
         "7489",
         "7490",
         "7491",
-        "7492"
+        "7492",
+        "17153",
+        "17234"
+      ]
+    },
+    {
+      "name": "Harry \"Sweets\" Edison",
+      "targetId": "Harry \"Sweets\" Edison",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Clark Terry",
+      "targetId": "Clark Terry",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Al Grey",
+      "targetId": "Al Grey",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "J.J. Johnson",
+      "disambiguation": "Trombonist with Dizzy Gillespie and Miles Davis",
+      "targetId": "J.J. Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Eddie \"Lockjaw\" Davis",
+      "targetId": "Eddie \"Lockjaw\" Davis",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Zoot Sims",
+      "targetId": "Zoot Sims",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Ella Fitzgerald",
+      "targetId": "Ella Fitzgerald",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 1,
+      "tracks": [
+        "17234"
+      ]
+    },
+    {
+      "name": "Johnny Griffin",
+      "targetId": "Johnny Griffin",
+      "trackCount": 1,
+      "tracks": [
+        "17234"
+      ]
+    },
+    {
+      "name": "Milt Jackson",
+      "targetId": "Milt Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "17234"
+      ]
+    },
+    {
+      "name": "Ray Bryant",
+      "targetId": "Ray Bryant",
+      "trackCount": 1,
+      "tracks": [
+        "17234"
       ]
     }
   ]

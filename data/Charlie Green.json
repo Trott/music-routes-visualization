@@ -1,6 +1,6 @@
 {
   "source": "Charlie Green",
-  "trackCount": 3,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "5925",
@@ -65,17 +65,78 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17288",
+      "names": [
+        "Mean Tight Mama"
+      ],
+      "releases": [
+        {
+          "names": [
+            "QRS R 7043"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Sara Martin With Clarence Williams Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17316",
+      "names": [
+        "The World's Jazz Crazy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The World's Jazz Crazy (And So Am I) / The Railroad Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Trixie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17322",
+      "names": [
+        "Hop Off"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Hop Off / Lousiana Stompers - Rough House Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Fletcher Henderson And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Louis Armstrong",
       "targetId": "Louis Armstrong",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "5925",
         "5926",
-        "5927"
+        "5927",
+        "17316"
       ]
     },
     {
@@ -86,6 +147,144 @@
         "5925",
         "5926",
         "5927"
+      ]
+    },
+    {
+      "name": "King Oliver",
+      "targetId": "King Oliver",
+      "trackCount": 1,
+      "tracks": [
+        "17288"
+      ]
+    },
+    {
+      "name": "Clarence Williams",
+      "targetId": "Clarence Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17288"
+      ]
+    },
+    {
+      "name": "Cyrus St. Clair",
+      "targetId": "Cyrus St. Clair",
+      "trackCount": 1,
+      "tracks": [
+        "17288"
+      ]
+    },
+    {
+      "name": "Sara Martin",
+      "targetId": "Sara Martin",
+      "trackCount": 1,
+      "tracks": [
+        "17288"
+      ]
+    },
+    {
+      "name": "Buster Bailey",
+      "targetId": "Buster Bailey",
+      "trackCount": 2,
+      "tracks": [
+        "17316",
+        "17322"
+      ]
+    },
+    {
+      "name": "Lil Hardin Armstrong",
+      "targetId": "Lil Hardin Armstrong",
+      "trackCount": 1,
+      "tracks": [
+        "17316"
+      ]
+    },
+    {
+      "name": "Charlie Dixon",
+      "targetId": "Charlie Dixon",
+      "trackCount": 2,
+      "tracks": [
+        "17316",
+        "17322"
+      ]
+    },
+    {
+      "name": "Trixie Smith",
+      "targetId": "Trixie Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17316"
+      ]
+    },
+    {
+      "name": "Tommy Ladnier",
+      "targetId": "Tommy Ladnier",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Joe Smith",
+      "targetId": "Joe Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Russell Smith",
+      "targetId": "Russell Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Jimmy Harrison",
+      "targetId": "Jimmy Harrison",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "June Coles",
+      "targetId": "June Coles",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Don Pasquall",
+      "targetId": "Don Pasquall",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Fletcher Henderson",
+      "targetId": "Fletcher Henderson",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
+      ]
+    },
+    {
+      "name": "Kaiser Marshall",
+      "targetId": "Kaiser Marshall",
+      "trackCount": 1,
+      "tracks": [
+        "17322"
       ]
     }
   ]

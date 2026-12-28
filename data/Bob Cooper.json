@@ -1,6 +1,6 @@
 {
   "source": "Bob Cooper",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "9812",
@@ -40,6 +40,26 @@
         {
           "names": [
             "Bing Crosby"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17244",
+      "names": [
+        "Shorty George"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This One's For Basie"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Buddy Rich And His Orchestra"
           ]
         }
       ]
@@ -204,17 +224,19 @@
     {
       "name": "Pete Candoli",
       "targetId": "Pete Candoli",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17244"
       ]
     },
     {
       "name": "Harry \"Sweets\" Edison",
       "targetId": "Harry \"Sweets\" Edison",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17244"
       ]
     },
     {
@@ -253,9 +275,10 @@
     {
       "name": "Joe Mondragon",
       "targetId": "Joe Mondragon",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17244"
       ]
     },
     {
@@ -269,9 +292,10 @@
     {
       "name": "Conrad Gozzo",
       "targetId": "Conrad Gozzo",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17244"
       ]
     },
     {
@@ -300,6 +324,7 @@
     },
     {
       "name": "Paul Smith",
+      "disambiguation": "Pianist with Bing Crosby",
       "targetId": "Paul Smith",
       "trackCount": 1,
       "tracks": [
@@ -312,6 +337,54 @@
       "trackCount": 1,
       "tracks": [
         "15449"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Bob Enevoldsen",
+      "targetId": "Bob Enevoldsen",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Buddy Collette",
+      "targetId": "Buddy Collette",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Jimmy Rowles",
+      "targetId": "Jimmy Rowles",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Bill Pitman",
+      "targetId": "Bill Pitman",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Bud Powell",
-  "trackCount": 4,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "2448",
@@ -101,6 +101,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17188",
+      "names": [
+        "Jay Bird"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mad Be Bop"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "J.J. Johnson's Beboppers"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -140,12 +160,38 @@
     {
       "name": "Max Roach",
       "targetId": "Max Roach",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "2448",
         "2449",
         "2450",
-        "2451"
+        "2451",
+        "17188"
+      ]
+    },
+    {
+      "name": "J.J. Johnson",
+      "disambiguation": "Trombonist with Dizzy Gillespie and Miles Davis",
+      "targetId": "J.J. Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17188"
+      ]
+    },
+    {
+      "name": "Cecil Payne",
+      "targetId": "Cecil Payne",
+      "trackCount": 1,
+      "tracks": [
+        "17188"
+      ]
+    },
+    {
+      "name": "Leonard Gaskin",
+      "targetId": "Leonard Gaskin",
+      "trackCount": 1,
+      "tracks": [
+        "17188"
       ]
     }
   ]

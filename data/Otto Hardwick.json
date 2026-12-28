@@ -1,6 +1,6 @@
 {
   "source": "Otto Hardwick",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "1634",
@@ -23,6 +23,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17221",
+      "names": [
+        "Minor Mirage"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Minor Mirage / Candy Cane"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Harry Carney's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17282",
+      "names": [
+        "Choo-Choo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blu-Disc 1002"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Duke Ellington's Washingtonians"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -37,9 +77,10 @@
     {
       "name": "Duke Ellington",
       "targetId": "Duke Ellington",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17282"
       ]
     },
     {
@@ -69,9 +110,10 @@
     {
       "name": "Lawrence Brown",
       "targetId": "Lawrence Brown",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
@@ -101,33 +143,88 @@
     {
       "name": "Harry Carney",
       "targetId": "Harry Carney",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
       "name": "Fred Guy",
       "targetId": "Fred Guy",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17282"
       ]
     },
     {
       "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
       "targetId": "Billy Taylor",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
       "name": "Sonny Greer",
       "targetId": "Sonny Greer",
+      "trackCount": 2,
+      "tracks": [
+        "1634",
+        "17282"
+      ]
+    },
+    {
+      "name": "Joe Thomas",
+      "disambiguation": "Trumpeter with Fletcher Henderson",
+      "targetId": "Joe Thomas (trumpeter)",
       "trackCount": 1,
       "tracks": [
-        "1634"
+        "17221"
+      ]
+    },
+    {
+      "name": "Ted Nash",
+      "disambiguation": "Saxophonist with Henry Mancini and Bing Crosby",
+      "targetId": "Ted Nash",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Jimmy Jones",
+      "targetId": "Jimmy Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Jimmy Crawford",
+      "targetId": "Jimmy Crawford",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Bubber Miley",
+      "targetId": "Bubber Miley",
+      "trackCount": 1,
+      "tracks": [
+        "17282"
+      ]
+    },
+    {
+      "name": "Charlie Irvis",
+      "targetId": "Charlie Irvis",
+      "trackCount": 1,
+      "tracks": [
+        "17282"
       ]
     }
   ]

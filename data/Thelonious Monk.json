@@ -1,6 +1,6 @@
 {
   "source": "Thelonious Monk",
-  "trackCount": 31,
+  "trackCount": 32,
   "tracks": [
     {
       "_id": "7598",
@@ -657,6 +657,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17199",
+      "names": [
+        "In Walked Bud"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Round Midnight / In Walked Bud"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Thelonious Monk Quintet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -867,17 +887,35 @@
     {
       "name": "Sahib Shihab",
       "targetId": "Sahib Shihab",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13434"
+        "13434",
+        "17199"
       ]
     },
     {
       "name": "Art Blakey",
       "targetId": "Art Blakey",
+      "trackCount": 2,
+      "tracks": [
+        "13434",
+        "17199"
+      ]
+    },
+    {
+      "name": "George Taitt",
+      "targetId": "George Taitt",
       "trackCount": 1,
       "tracks": [
-        "13434"
+        "17199"
+      ]
+    },
+    {
+      "name": "Robert Paige",
+      "targetId": "Robert Paige",
+      "trackCount": 1,
+      "tracks": [
+        "17199"
       ]
     }
   ]

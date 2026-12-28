@@ -1,6 +1,6 @@
 {
   "source": "Lawrence Brown",
-  "trackCount": 1,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "1634",
@@ -23,31 +23,175 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17101",
+      "names": [
+        "Please"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Mercury 89011"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Al Hibbler"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17118",
+      "names": [
+        "Diminuendo In Blue"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jam-A-Ditty / Diminuendo In Blue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Duke Ellington And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17163",
+      "names": [
+        "Br' Rabbit"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Johnny Hodges"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Johnny Hodges And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17168",
+      "names": [
+        "Through For The Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Through For The Night / Latino"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Johnny Hodges And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17221",
+      "names": [
+        "Minor Mirage"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Minor Mirage / Candy Cane"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Harry Carney's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17250",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Cherry / Diga Diga Doo"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rex Stewart's Big Seven"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17309",
+      "names": [
+        "Bula"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In The Uncommon Market"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Duke Ellington And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Barney Bigard",
       "targetId": "Barney Bigard",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17250"
       ]
     },
     {
       "name": "Duke Ellington",
       "targetId": "Duke Ellington",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1634"
+        "1634",
+        "17118",
+        "17309"
       ]
     },
     {
       "name": "Rex Stewart",
       "targetId": "Rex Stewart",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17250"
       ]
     },
     {
@@ -61,9 +205,10 @@
     {
       "name": "Cootie Williams",
       "targetId": "Cootie Williams",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17309"
       ]
     },
     {
@@ -85,49 +230,394 @@
     {
       "name": "Johnny Hodges",
       "targetId": "Johnny Hodges",
-      "trackCount": 1,
+      "trackCount": 6,
       "tracks": [
-        "1634"
+        "1634",
+        "17101",
+        "17118",
+        "17163",
+        "17168",
+        "17309"
       ]
     },
     {
       "name": "Otto Hardwick",
       "targetId": "Otto Hardwick",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
       "name": "Harry Carney",
       "targetId": "Harry Carney",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "1634"
+        "1634",
+        "17118",
+        "17221",
+        "17309"
       ]
     },
     {
       "name": "Fred Guy",
       "targetId": "Fred Guy",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17118"
       ]
     },
     {
       "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
       "targetId": "Billy Taylor",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
       "name": "Sonny Greer",
       "targetId": "Sonny Greer",
+      "trackCount": 2,
+      "tracks": [
+        "1634",
+        "17118"
+      ]
+    },
+    {
+      "name": "Emmett Berry",
+      "targetId": "Emmett Berry",
+      "trackCount": 2,
+      "tracks": [
+        "17101",
+        "17168"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
       "trackCount": 1,
       "tracks": [
-        "1634"
+        "17101"
+      ]
+    },
+    {
+      "name": "Al Sears",
+      "targetId": "Al Sears",
+      "trackCount": 2,
+      "tracks": [
+        "17101",
+        "17118"
+      ]
+    },
+    {
+      "name": "Teddy Brannon",
+      "targetId": "Teddy Brannon",
+      "trackCount": 1,
+      "tracks": [
+        "17101"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 1,
+      "tracks": [
+        "17101"
+      ]
+    },
+    {
+      "name": "J.C. Heard",
+      "targetId": "J.C. Heard",
+      "trackCount": 1,
+      "tracks": [
+        "17101"
+      ]
+    },
+    {
+      "name": "Al Hibbler",
+      "targetId": "Al Hibbler",
+      "trackCount": 1,
+      "tracks": [
+        "17101"
+      ]
+    },
+    {
+      "name": "Shelton Hemphill",
+      "targetId": "Shelton Hemphill",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Taft Jordan",
+      "targetId": "Taft Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Francis Williams",
+      "targetId": "Francis Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Ray Nance",
+      "targetId": "Ray Nance",
+      "trackCount": 3,
+      "tracks": [
+        "17118",
+        "17163",
+        "17309"
+      ]
+    },
+    {
+      "name": "Wilbur de Paris",
+      "targetId": "Wilbur de Paris",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Claude Jones",
+      "targetId": "Claude Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Jimmy Hamilton",
+      "targetId": "Jimmy Hamilton",
+      "trackCount": 3,
+      "tracks": [
+        "17118",
+        "17163",
+        "17309"
+      ]
+    },
+    {
+      "name": "Russell Procope",
+      "targetId": "Russell Procope",
+      "trackCount": 2,
+      "tracks": [
+        "17118",
+        "17309"
+      ]
+    },
+    {
+      "name": "Oscar Pettiford",
+      "targetId": "Oscar Pettiford",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Harold Baker",
+      "targetId": "Harold Baker",
+      "trackCount": 1,
+      "tracks": [
+        "17163"
+      ]
+    },
+    {
+      "name": "Mitchell \"Bootie\" Wood",
+      "targetId": "Mitchell \"Bootie\" Wood",
+      "trackCount": 1,
+      "tracks": [
+        "17163"
+      ]
+    },
+    {
+      "name": "Harold Ashby",
+      "targetId": "Harold Ashby",
+      "trackCount": 1,
+      "tracks": [
+        "17163"
+      ]
+    },
+    {
+      "name": "Jimmy Jones",
+      "targetId": "Jimmy Jones",
+      "trackCount": 2,
+      "tracks": [
+        "17163",
+        "17221"
+      ]
+    },
+    {
+      "name": "Aaron Bell",
+      "targetId": "Aaron Bell",
+      "trackCount": 1,
+      "tracks": [
+        "17163"
+      ]
+    },
+    {
+      "name": "Sam Woodyard",
+      "targetId": "Sam Woodyard",
+      "trackCount": 2,
+      "tracks": [
+        "17163",
+        "17309"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17168"
+      ]
+    },
+    {
+      "name": "Rudy Williams",
+      "targetId": "Rudy Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17168"
+      ]
+    },
+    {
+      "name": "Ted Brannon",
+      "targetId": "Ted Brannon",
+      "trackCount": 1,
+      "tracks": [
+        "17168"
+      ]
+    },
+    {
+      "name": "Barney Richmond",
+      "targetId": "Barney Richmond",
+      "trackCount": 1,
+      "tracks": [
+        "17168"
+      ]
+    },
+    {
+      "name": "Al Walker",
+      "targetId": "Al Walker",
+      "trackCount": 1,
+      "tracks": [
+        "17168"
+      ]
+    },
+    {
+      "name": "Joe Thomas",
+      "disambiguation": "Trumpeter with Fletcher Henderson",
+      "targetId": "Joe Thomas (trumpeter)",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Ted Nash",
+      "disambiguation": "Saxophonist with Henry Mancini and Bing Crosby",
+      "targetId": "Ted Nash",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Jimmy Crawford",
+      "targetId": "Jimmy Crawford",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Billy Kyle",
+      "targetId": "Billy Kyle",
+      "trackCount": 1,
+      "tracks": [
+        "17250"
+      ]
+    },
+    {
+      "name": "Brick Fleagle",
+      "targetId": "Brick Fleagle",
+      "trackCount": 1,
+      "tracks": [
+        "17250"
+      ]
+    },
+    {
+      "name": "Wellman Braud",
+      "targetId": "Wellman Braud",
+      "trackCount": 1,
+      "tracks": [
+        "17250"
+      ]
+    },
+    {
+      "name": "Dave Tough",
+      "targetId": "Dave Tough",
+      "trackCount": 1,
+      "tracks": [
+        "17250"
+      ]
+    },
+    {
+      "name": "Cat Anderson",
+      "targetId": "Cat Anderson",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Roy Burrowes",
+      "targetId": "Roy Burrowes",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Chuck Connors",
+      "targetId": "Chuck Connors",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Buster Cooper",
+      "targetId": "Buster Cooper",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Paul Gonsalves",
+      "targetId": "Paul Gonsalves",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Ernie Shepard",
+      "targetId": "Ernie Shepard",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
       ]
     }
   ]

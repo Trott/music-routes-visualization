@@ -1,6 +1,6 @@
 {
   "source": "Walter Page",
-  "trackCount": 4,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "8709",
@@ -87,29 +87,91 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17152",
+      "names": [
+        "It Don't Mean A Thing"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ruby Braff Octet With Pee Wee Russell & Bobby Henderson At Newport"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ruby Braff Octet With Pee Wee Russell At Newport"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17259",
+      "names": [
+        "Now They Call It Swing"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Golden Years Volume II"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday And Her Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17308",
+      "names": [
+        "Jet Propelled Papa"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jet Propelled Papa / Blue And Sentimental"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Helen Humes With Buck Clayton's Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Billie Holiday",
       "targetId": "Billie Holiday",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17259"
       ]
     },
     {
       "name": "Freddie Green",
       "targetId": "Freddie Green",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17259"
       ]
     },
     {
@@ -126,12 +188,14 @@
     {
       "name": "Buck Clayton",
       "targetId": "Buck Clayton",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17259",
+        "17308"
       ]
     },
     {
@@ -148,23 +212,130 @@
     {
       "name": "Lester Young",
       "targetId": "Lester Young",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17259"
       ]
     },
     {
       "name": "Jo Jones",
       "targetId": "Jo Jones",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "8709",
         "8710",
         "8711",
-        "8712"
+        "8712",
+        "17259",
+        "17308"
+      ]
+    },
+    {
+      "name": "Ruby Braff",
+      "targetId": "Ruby Braff",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Jimmy Welch",
+      "targetId": "Jimmy Welch",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Charles \"Pee Wee\" Russell",
+      "targetId": "Charles \"Pee Wee\" Russell",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Sam Margolis",
+      "targetId": "Sam Margolis",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Nat Pierce",
+      "targetId": "Nat Pierce",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Steve Jordan",
+      "targetId": "Steve Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Buzzy Drootin",
+      "targetId": "Buzzy Drootin",
+      "trackCount": 1,
+      "tracks": [
+        "17152"
+      ]
+    },
+    {
+      "name": "Benny Morton",
+      "targetId": "Benny Morton",
+      "trackCount": 1,
+      "tracks": [
+        "17259"
+      ]
+    },
+    {
+      "name": "Teddy Wilson",
+      "targetId": "Teddy Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "17259"
+      ]
+    },
+    {
+      "name": "George Mathews",
+      "targetId": "George Mathews",
+      "trackCount": 1,
+      "tracks": [
+        "17308"
+      ]
+    },
+    {
+      "name": "John Hardee",
+      "targetId": "John Hardee",
+      "trackCount": 1,
+      "tracks": [
+        "17308"
+      ]
+    },
+    {
+      "name": "Ram Ramirez",
+      "targetId": "Ram Ramirez",
+      "trackCount": 1,
+      "tracks": [
+        "17308"
+      ]
+    },
+    {
+      "name": "Mundell Lowe",
+      "targetId": "Mundell Lowe",
+      "trackCount": 1,
+      "tracks": [
+        "17308"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Al Porcino",
-  "trackCount": 16,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "13989",
@@ -345,6 +345,126 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17018",
+      "names": [
+        "Durango"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Durango / Let's Blow The Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charlie Barnet And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17117",
+      "names": [
+        "Dance One"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz North Of The Border And South Of The Border"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chico O'Farrill And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17126",
+      "names": [
+        "Perpetual Motion"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ralph Burns Among The JATPs"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ralph Burns Among The JATPs"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17249",
+      "names": [
+        "Someone To Watch Over Me"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Swinging With Flip"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Flip Phillips And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17274",
+      "names": [
+        "Trav'lin' Light"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Trav'lin' Light"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Anita O'Day With Johnny Mandel Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17307",
+      "names": [
+        "Heat Wave"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz North Of The Border And South Of The Border"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chico O'Farrill And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -370,7 +490,7 @@
     {
       "name": "Stu Williamson",
       "targetId": "Stu Williamson",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "13989",
         "13990",
@@ -383,13 +503,14 @@
         "13997",
         "13998",
         "13999",
-        "14000"
+        "14000",
+        "17274"
       ]
     },
     {
       "name": "Frank Rosolino",
       "targetId": "Frank Rosolino",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "13989",
         "13990",
@@ -402,7 +523,8 @@
         "13997",
         "13998",
         "13999",
-        "14000"
+        "14000",
+        "17274"
       ]
     },
     {
@@ -542,7 +664,7 @@
     {
       "name": "Mel Lewis",
       "targetId": "Mel Lewis",
-      "trackCount": 12,
+      "trackCount": 13,
       "tracks": [
         "13989",
         "13990",
@@ -555,7 +677,8 @@
         "13997",
         "13998",
         "13999",
-        "14000"
+        "14000",
+        "17274"
       ]
     },
     {
@@ -703,10 +826,11 @@
       "name": "John Anderson",
       "disambiguation": "Trumpeter with the Stan Kenton Orchestra",
       "targetId": "John Anderson (trumpeter)",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "16569",
-        "16570"
+        "16570",
+        "17274"
       ]
     },
     {
@@ -882,9 +1006,10 @@
     {
       "name": "Ray Triscari",
       "targetId": "Ray Triscari",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "16571"
+        "16571",
+        "17274"
       ]
     },
     {
@@ -914,9 +1039,12 @@
     {
       "name": "Charlie Kennedy",
       "targetId": "Charlie Kennedy",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "16571"
+        "16571",
+        "17117",
+        "17249",
+        "17307"
       ]
     },
     {
@@ -1070,6 +1198,501 @@
       "trackCount": 1,
       "tracks": [
         "16571"
+      ]
+    },
+    {
+      "name": "Wayne Nichols",
+      "targetId": "Wayne Nichols",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Doc Severinsen",
+      "targetId": "Doc Severinsen",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Dick Sherman",
+      "targetId": "Dick Sherman",
+      "trackCount": 2,
+      "tracks": [
+        "17018",
+        "17307"
+      ]
+    },
+    {
+      "name": "Dick Kenney",
+      "targetId": "Dick Kenney",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Obie Massingill",
+      "targetId": "Obie Massingill",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "John Soltaine",
+      "targetId": "John Soltaine",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Dick Paladino",
+      "targetId": "Dick Paladino",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Stan Seckler",
+      "targetId": "Stan Seckler",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Kurt Bloom",
+      "targetId": "Kurt Bloom",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Ray Norman",
+      "targetId": "Ray Norman",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Charlie Barnet",
+      "targetId": "Charlie Barnet",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Don Davidson",
+      "targetId": "Don Davidson",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Mundell Lowe",
+      "targetId": "Mundell Lowe",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Bob Peterson",
+      "targetId": "Bob Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "17018"
+      ]
+    },
+    {
+      "name": "Don Lamond",
+      "targetId": "Don Lamond",
+      "trackCount": 2,
+      "tracks": [
+        "17018",
+        "17307"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 2,
+      "tracks": [
+        "17117",
+        "17126"
+      ]
+    },
+    {
+      "name": "Eddie Bert",
+      "targetId": "Eddie Bert",
+      "trackCount": 2,
+      "tracks": [
+        "17117",
+        "17307"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 3,
+      "tracks": [
+        "17117",
+        "17126",
+        "17249"
+      ]
+    },
+    {
+      "name": "Ollie Wilson",
+      "targetId": "Ollie Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Bart Varsalona",
+      "targetId": "Bart Varsalona",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Lenny Hambro",
+      "targetId": "Lenny Hambro",
+      "trackCount": 2,
+      "tracks": [
+        "17117",
+        "17307"
+      ]
+    },
+    {
+      "name": "Flip Phillips",
+      "targetId": "Flip Phillips",
+      "trackCount": 4,
+      "tracks": [
+        "17117",
+        "17126",
+        "17249",
+        "17307"
+      ]
+    },
+    {
+      "name": "Pete Mondello",
+      "targetId": "Pete Mondello",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Ralph Burns",
+      "targetId": "Ralph Burns",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Billy Bauer",
+      "targetId": "Billy Bauer",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 2,
+      "tracks": [
+        "17117",
+        "17126"
+      ]
+    },
+    {
+      "name": "Jo Jones",
+      "targetId": "Jo Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Al DeRisi",
+      "targetId": "Al DeRisi",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Bernie Glow",
+      "targetId": "Bernie Glow",
+      "trackCount": 2,
+      "tracks": [
+        "17126",
+        "17307"
+      ]
+    },
+    {
+      "name": "Lou Oles",
+      "targetId": "Lou Oles",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Jimmy Hamilton",
+      "targetId": "Jimmy Hamilton",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Sam Marowitz",
+      "targetId": "Sam Marowitz",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Hal McKusick",
+      "targetId": "Hal McKusick",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Al Cohn",
+      "targetId": "Al Cohn",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Danny Bank",
+      "targetId": "Danny Bank",
+      "trackCount": 2,
+      "tracks": [
+        "17126",
+        "17307"
+      ]
+    },
+    {
+      "name": "Oscar Peterson",
+      "targetId": "Oscar Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Louie Bellson",
+      "targetId": "Louie Bellson",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Cecil Payne",
+      "targetId": "Cecil Payne",
+      "trackCount": 1,
+      "tracks": [
+        "17249"
+      ]
+    },
+    {
+      "name": "Mickey Crane",
+      "targetId": "Mickey Crane",
+      "trackCount": 1,
+      "tracks": [
+        "17249"
+      ]
+    },
+    {
+      "name": "Freddie Green",
+      "targetId": "Freddie Green",
+      "trackCount": 1,
+      "tracks": [
+        "17249"
+      ]
+    },
+    {
+      "name": "Clyde Lombardi",
+      "targetId": "Clyde Lombardi",
+      "trackCount": 2,
+      "tracks": [
+        "17249",
+        "17307"
+      ]
+    },
+    {
+      "name": "Max Roach",
+      "targetId": "Max Roach",
+      "trackCount": 1,
+      "tracks": [
+        "17249"
+      ]
+    },
+    {
+      "name": "Jack Sheldon",
+      "targetId": "Jack Sheldon",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Louis McCreary",
+      "targetId": "Louis McCreary",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Dick Nash",
+      "targetId": "Dick Nash",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Joe Maini",
+      "targetId": "Joe Maini",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Chuck Gentry",
+      "targetId": "Chuck Gentry",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Larry Bunker",
+      "targetId": "Larry Bunker",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Russ Freeman",
+      "targetId": "Russ Freeman",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Al Viola",
+      "targetId": "Al Viola",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Buddy Clark",
+      "targetId": "Buddy Clark",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Anita O'Day",
+      "targetId": "Anita O'Day",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Al Stewart",
+      "targetId": "Al Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17307"
+      ]
+    },
+    {
+      "name": "Nick Travis",
+      "targetId": "Nick Travis",
+      "trackCount": 1,
+      "tracks": [
+        "17307"
+      ]
+    },
+    {
+      "name": "Carl Elmer",
+      "targetId": "Carl Elmer",
+      "trackCount": 1,
+      "tracks": [
+        "17307"
+      ]
+    },
+    {
+      "name": "Fred Zito",
+      "targetId": "Fred Zito",
+      "trackCount": 1,
+      "tracks": [
+        "17307"
+      ]
+    },
+    {
+      "name": "Eddie Wasserman",
+      "targetId": "Eddie Wasserman",
+      "trackCount": 1,
+      "tracks": [
+        "17307"
+      ]
+    },
+    {
+      "name": "Gene DiNovi",
+      "targetId": "Gene DiNovi",
+      "trackCount": 1,
+      "tracks": [
+        "17307"
       ]
     }
   ]

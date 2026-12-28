@@ -1,0 +1,112 @@
+{
+  "source": "Tom Schmidt",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "16944",
+      "names": [
+        "Shine"
+      ],
+      "url": "https://www.youtube.com/watch?v=4OyQ4eCFbtI",
+      "embedUrl": "https://www.youtube.com/embed/4OyQ4eCFbtI",
+      "releases": [
+        {
+          "names": [
+            "Live at the No Name Bar, August 19, 2012"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mal Sharpe and Big Money in Jazz"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16947",
+      "names": [
+        "Royal Garden Blues"
+      ],
+      "url": "https://www.youtube.com/watch?v=g6KI-xY_slg",
+      "embedUrl": "https://www.youtube.com/embed/g6KI-xY_slg",
+      "releases": [
+        {
+          "names": [
+            "Live at the No Name Bar, July 15, 2012"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mal Sharpe and Big Money in Jazz"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Mal Sharpe",
+      "targetId": "Mal Sharpe",
+      "trackCount": 2,
+      "tracks": [
+        "16944",
+        "16947"
+      ]
+    },
+    {
+      "name": "Paul Smith",
+      "disambiguation": "Bassist with Mal Sharpe and Big Money in Jazz",
+      "targetId": "Paul Smith (bassist)",
+      "trackCount": 2,
+      "tracks": [
+        "16944",
+        "16947"
+      ]
+    },
+    {
+      "name": "Carmen Cansino",
+      "targetId": "Carmen Cansino",
+      "trackCount": 2,
+      "tracks": [
+        "16944",
+        "16947"
+      ]
+    },
+    {
+      "name": "Bill De Kuiper",
+      "targetId": "Bill De Kuiper",
+      "trackCount": 1,
+      "tracks": [
+        "16944"
+      ]
+    },
+    {
+      "name": "John Dodgshon",
+      "targetId": "John Dodgshon",
+      "trackCount": 1,
+      "tracks": [
+        "16944"
+      ]
+    },
+    {
+      "name": "Si Perkoff",
+      "targetId": "Si Perkoff",
+      "trackCount": 1,
+      "tracks": [
+        "16947"
+      ]
+    },
+    {
+      "name": "Andrew Storar",
+      "targetId": "Andrew Storar",
+      "trackCount": 1,
+      "tracks": [
+        "16947"
+      ]
+    }
+  ]
+}

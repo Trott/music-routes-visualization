@@ -1,6 +1,6 @@
 {
   "source": "Frank Wess",
-  "trackCount": 19,
+  "trackCount": 24,
   "tracks": [
     {
       "_id": "2253",
@@ -393,6 +393,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16999",
+      "names": [
+        "Christopher Columbus"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Dinah Washington Sings Fats Waller"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dinah Washington With Ernie Wilkins Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17135",
+      "names": [
+        "Peace Pipe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Peace Pipe / The Blues Done Come Back"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17162",
+      "names": [
+        "Smoke Gets In Your Eyes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "No Count Sarah"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Sarah Vaughan With \"No Count\" Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17210",
+      "names": [
+        "Sunday"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sing And Swing With Buddy Rich"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Buddy Rich Ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17220",
+      "names": [
+        "Plymouth Rock"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Count Basie Dance Session"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -482,11 +582,13 @@
     {
       "name": "Count Basie",
       "targetId": "Count Basie",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17135",
+        "17220"
       ]
     },
     {
@@ -502,49 +604,64 @@
     {
       "name": "Wendell Culley",
       "targetId": "Wendell Culley",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "17135",
+        "17162",
+        "17220"
       ]
     },
     {
       "name": "Thad Jones",
       "targetId": "Thad Jones",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17162",
+        "17210"
       ]
     },
     {
       "name": "Reunald Jones",
       "targetId": "Reunald Jones",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "16999",
+        "17135",
+        "17220"
       ]
     },
     {
       "name": "Joe Newman",
       "targetId": "Joe Newman",
-      "trackCount": 5,
+      "trackCount": 9,
       "tracks": [
         "2253",
         "14114",
         "14116",
         "15508",
-        "15509"
+        "15509",
+        "17135",
+        "17162",
+        "17210",
+        "17220"
       ]
     },
     {
       "name": "Henry Coker",
       "targetId": "Henry Coker",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17135",
+        "17162",
+        "17220"
       ]
     },
     {
@@ -558,7 +675,7 @@
     {
       "name": "Benny Powell",
       "targetId": "Benny Powell",
-      "trackCount": 7,
+      "trackCount": 10,
       "tracks": [
         "2253",
         "7585",
@@ -566,26 +683,35 @@
         "14114",
         "14116",
         "15508",
-        "15509"
+        "15509",
+        "17135",
+        "17162",
+        "17220"
       ]
     },
     {
       "name": "Frank Foster",
       "targetId": "Frank Foster",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "2253"
+        "2253",
+        "17135",
+        "17162",
+        "17220"
       ]
     },
     {
       "name": "Charlie Fowlkes",
       "targetId": "Charlie Fowlkes",
-      "trackCount": 4,
+      "trackCount": 7,
       "tracks": [
         "2253",
         "7585",
         "7586",
-        "15837"
+        "15837",
+        "17135",
+        "17162",
+        "17220"
       ]
     },
     {
@@ -599,41 +725,51 @@
     {
       "name": "Freddie Green",
       "targetId": "Freddie Green",
-      "trackCount": 3,
+      "trackCount": 7,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17135",
+        "17162",
+        "17210",
+        "17220"
       ]
     },
     {
       "name": "Sonny Payne",
       "targetId": "Sonny Payne",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17162"
       ]
     },
     {
       "name": "Marshall Royal",
       "targetId": "Marshall Royal",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17135",
+        "17162",
+        "17220"
       ]
     },
     {
       "name": "Eddie Jones",
       "targetId": "Eddie Jones",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "2253",
         "7585",
-        "7586"
+        "7586",
+        "17135",
+        "17220"
       ]
     },
     {
@@ -721,7 +857,7 @@
     {
       "name": "Clark Terry",
       "targetId": "Clark Terry",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -730,7 +866,8 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "16999"
       ]
     },
     {
@@ -797,7 +934,7 @@
     {
       "name": "Jerome Richardson",
       "targetId": "Jerome Richardson",
-      "trackCount": 8,
+      "trackCount": 9,
       "tracks": [
         "6550",
         "6551",
@@ -806,7 +943,8 @@
         "6554",
         "6555",
         "6556",
-        "6557"
+        "6557",
+        "16999"
       ]
     },
     {
@@ -858,10 +996,11 @@
     {
       "name": "Sarah Vaughan",
       "targetId": "Sarah Vaughan",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "7585",
-        "7586"
+        "7586",
+        "17162"
       ]
     },
     {
@@ -973,22 +1112,24 @@
     {
       "name": "Ernie Royal",
       "targetId": "Ernie Royal",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "14114",
         "14116",
         "15508",
-        "15837"
+        "15837",
+        "16999"
       ]
     },
     {
       "name": "Jimmy Cleveland",
       "targetId": "Jimmy Cleveland",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "14114",
         "14116",
-        "15508"
+        "15508",
+        "16999"
       ]
     },
     {
@@ -1309,9 +1450,238 @@
     {
       "name": "Joe Wilder",
       "targetId": "Joe Wilder",
+      "trackCount": 2,
+      "tracks": [
+        "15837",
+        "17135"
+      ]
+    },
+    {
+      "name": "Ray Copeland",
+      "targetId": "Ray Copeland",
       "trackCount": 1,
       "tracks": [
-        "15837"
+        "16999"
+      ]
+    },
+    {
+      "name": "Doc Severinsen",
+      "targetId": "Doc Severinsen",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Rod Levitt",
+      "targetId": "Rod Levitt",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Julian Priester",
+      "targetId": "Julian Priester",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Sonny Russo",
+      "targetId": "Sonny Russo",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Sahib Shihab",
+      "targetId": "Sahib Shihab",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Eddie Chamblee",
+      "targetId": "Eddie Chamblee",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Benny Golson",
+      "targetId": "Benny Golson",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Charles Davis",
+      "disambiguation": "American jazz saxophonist",
+      "targetId": "Charles Davis (American jazz saxophonist)",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Jack Wilson",
+      "targetId": "Jack Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Richard Evans",
+      "targetId": "Richard Evans",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Charlie Persip",
+      "targetId": "Charlie Persip",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Dinah Washington",
+      "targetId": "Dinah Washington",
+      "trackCount": 1,
+      "tracks": [
+        "16999"
+      ]
+    },
+    {
+      "name": "Henderson Chambers",
+      "targetId": "Henderson Chambers",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Ernie Wilkins",
+      "targetId": "Ernie Wilkins",
+      "trackCount": 2,
+      "tracks": [
+        "17135",
+        "17220"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "17135",
+        "17220"
+      ]
+    },
+    {
+      "name": "Eugene \"Snooky\" Young",
+      "targetId": "Eugene \"Snooky\" Young",
+      "trackCount": 1,
+      "tracks": [
+        "17162"
+      ]
+    },
+    {
+      "name": "Al Grey",
+      "targetId": "Al Grey",
+      "trackCount": 1,
+      "tracks": [
+        "17162"
+      ]
+    },
+    {
+      "name": "Billy Mitchell",
+      "targetId": "Billy Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "17162"
+      ]
+    },
+    {
+      "name": "Ronnell Bright",
+      "targetId": "Ronnell Bright",
+      "trackCount": 1,
+      "tracks": [
+        "17162"
+      ]
+    },
+    {
+      "name": "Richard Davis",
+      "targetId": "Richard Davis",
+      "trackCount": 1,
+      "tracks": [
+        "17162"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17210"
+      ]
+    },
+    {
+      "name": "Oscar Peterson",
+      "targetId": "Oscar Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "17210"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 1,
+      "tracks": [
+        "17210"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17210"
+      ]
+    },
+    {
+      "name": "Paul Campbell",
+      "targetId": "Paul Campbell",
+      "trackCount": 1,
+      "tracks": [
+        "17220"
+      ]
+    },
+    {
+      "name": "Johnny Mandel",
+      "targetId": "Johnny Mandel",
+      "trackCount": 1,
+      "tracks": [
+        "17220"
       ]
     }
   ]

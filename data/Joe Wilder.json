@@ -1,6 +1,6 @@
 {
   "source": "Joe Wilder",
-  "trackCount": 3,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "15511",
@@ -63,6 +63,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16998",
+      "names": [
+        "I'll Drown In My Tears"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Complete Dinah Washington On Mercury Vol. 5 - 1956-1958"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dinah Washington With Quincy Jones And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17135",
+      "names": [
+        "Peace Pipe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Peace Pipe / The Blues Done Come Back"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Count Basie And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17219",
+      "names": [
+        "Moonlight In Vermont"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The World Is Waiting For The Sunrise / Moonlight In Vermont"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Pete Brown Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17276",
+      "names": [
+        "Jack The Bear"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jack The Bear / Tamalpais"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Oscar Pettiford Nonet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -94,9 +174,10 @@
     {
       "name": "Benny Powell",
       "targetId": "Benny Powell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15511"
+        "15511",
+        "17135"
       ]
     },
     {
@@ -167,26 +248,30 @@
     {
       "name": "Joe Newman",
       "targetId": "Joe Newman",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15630"
+        "15630",
+        "17135"
       ]
     },
     {
       "name": "Ernie Royal",
       "targetId": "Ernie Royal",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "15630",
-        "15837"
+        "15837",
+        "16998"
       ]
     },
     {
       "name": "Clark Terry",
       "targetId": "Clark Terry",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15630"
+        "15630",
+        "16998",
+        "17276"
       ]
     },
     {
@@ -208,9 +293,11 @@
     {
       "name": "Jimmy Cleveland",
       "targetId": "Jimmy Cleveland",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15630"
+        "15630",
+        "16998",
+        "17276"
       ]
     },
     {
@@ -233,9 +320,11 @@
     {
       "name": "Danny Bank",
       "targetId": "Danny Bank",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15630"
+        "15630",
+        "16998",
+        "17276"
       ]
     },
     {
@@ -249,9 +338,10 @@
     {
       "name": "Jerome Richardson",
       "targetId": "Jerome Richardson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15630"
+        "15630",
+        "16998"
       ]
     },
     {
@@ -369,9 +459,10 @@
     {
       "name": "Frank Wess",
       "targetId": "Frank Wess",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15837"
+        "15837",
+        "17135"
       ]
     },
     {
@@ -385,9 +476,282 @@
     {
       "name": "Charlie Fowlkes",
       "targetId": "Charlie Fowlkes",
+      "trackCount": 2,
+      "tracks": [
+        "15837",
+        "17135"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
       "trackCount": 1,
       "tracks": [
-        "15837"
+        "16998"
+      ]
+    },
+    {
+      "name": "Don Elliott",
+      "targetId": "Don Elliott",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Urbie Green",
+      "targetId": "Urbie Green",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Quentin Jackson",
+      "targetId": "Quentin Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Tom Mitchell",
+      "targetId": "Tom Mitchell",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Hal McKusick",
+      "targetId": "Hal McKusick",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Anthony Ortega",
+      "targetId": "Anthony Ortega",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Lucky Thompson",
+      "targetId": "Lucky Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Sleepy Anderson",
+      "targetId": "Sleepy Anderson",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Barry Galbraith",
+      "targetId": "Barry Galbraith",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Milt Hinton",
+      "targetId": "Milt Hinton",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Jimmy Crawford",
+      "targetId": "Jimmy Crawford",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Dinah Washington",
+      "targetId": "Dinah Washington",
+      "trackCount": 1,
+      "tracks": [
+        "16998"
+      ]
+    },
+    {
+      "name": "Wendell Culley",
+      "targetId": "Wendell Culley",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Reunald Jones",
+      "targetId": "Reunald Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Henderson Chambers",
+      "targetId": "Henderson Chambers",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Henry Coker",
+      "targetId": "Henry Coker",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Marshall Royal",
+      "targetId": "Marshall Royal",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Ernie Wilkins",
+      "targetId": "Ernie Wilkins",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Frank Foster",
+      "targetId": "Frank Foster",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Count Basie",
+      "targetId": "Count Basie",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Freddie Green",
+      "targetId": "Freddie Green",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Eddie Jones",
+      "targetId": "Eddie Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Gus Johnson",
+      "targetId": "Gus Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17135"
+      ]
+    },
+    {
+      "name": "Pete Brown",
+      "targetId": "Pete Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17219"
+      ]
+    },
+    {
+      "name": "Wade Legge",
+      "targetId": "Wade Legge",
+      "trackCount": 1,
+      "tracks": [
+        "17219"
+      ]
+    },
+    {
+      "name": "Wally Richardson",
+      "targetId": "Wally Richardson",
+      "trackCount": 1,
+      "tracks": [
+        "17219"
+      ]
+    },
+    {
+      "name": "Gene Ramey",
+      "targetId": "Gene Ramey",
+      "trackCount": 1,
+      "tracks": [
+        "17219"
+      ]
+    },
+    {
+      "name": "Rudy Collins",
+      "targetId": "Rudy Collins",
+      "trackCount": 1,
+      "tracks": [
+        "17219"
+      ]
+    },
+    {
+      "name": "Jimmy Hamilton",
+      "targetId": "Jimmy Hamilton",
+      "trackCount": 1,
+      "tracks": [
+        "17276"
+      ]
+    },
+    {
+      "name": "Dave Schildkraut",
+      "targetId": "Dave Schildkraut",
+      "trackCount": 1,
+      "tracks": [
+        "17276"
+      ]
+    },
+    {
+      "name": "Earl Knight",
+      "targetId": "Earl Knight",
+      "trackCount": 1,
+      "tracks": [
+        "17276"
+      ]
+    },
+    {
+      "name": "Oscar Pettiford",
+      "targetId": "Oscar Pettiford",
+      "trackCount": 1,
+      "tracks": [
+        "17276"
+      ]
+    },
+    {
+      "name": "Osie Johnson",
+      "targetId": "Osie Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17276"
       ]
     }
   ]

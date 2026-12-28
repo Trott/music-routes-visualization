@@ -1,6 +1,6 @@
 {
   "source": "Fred Guy",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "1634",
@@ -43,6 +43,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17118",
+      "names": [
+        "Diminuendo In Blue"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jam-A-Ditty / Diminuendo In Blue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Duke Ellington And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17282",
+      "names": [
+        "Choo-Choo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blu-Disc 1002"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Duke Ellington's Washingtonians"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -58,10 +98,12 @@
     {
       "name": "Duke Ellington",
       "targetId": "Duke Ellington",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17118",
+        "17282"
       ]
     },
     {
@@ -93,9 +135,10 @@
     {
       "name": "Lawrence Brown",
       "targetId": "Lawrence Brown",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17118"
       ]
     },
     {
@@ -119,31 +162,35 @@
     {
       "name": "Johnny Hodges",
       "targetId": "Johnny Hodges",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17118"
       ]
     },
     {
       "name": "Otto Hardwick",
       "targetId": "Otto Hardwick",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17282"
       ]
     },
     {
       "name": "Harry Carney",
       "targetId": "Harry Carney",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17118"
       ]
     },
     {
       "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
       "targetId": "Billy Taylor",
       "trackCount": 1,
       "tracks": [
@@ -153,10 +200,12 @@
     {
       "name": "Sonny Greer",
       "targetId": "Sonny Greer",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17118",
+        "17282"
       ]
     },
     {
@@ -181,6 +230,102 @@
       "trackCount": 1,
       "tracks": [
         "15444"
+      ]
+    },
+    {
+      "name": "Shelton Hemphill",
+      "targetId": "Shelton Hemphill",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Taft Jordan",
+      "targetId": "Taft Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Francis Williams",
+      "targetId": "Francis Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Ray Nance",
+      "targetId": "Ray Nance",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Wilbur de Paris",
+      "targetId": "Wilbur de Paris",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Claude Jones",
+      "targetId": "Claude Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Jimmy Hamilton",
+      "targetId": "Jimmy Hamilton",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Russell Procope",
+      "targetId": "Russell Procope",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Al Sears",
+      "targetId": "Al Sears",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Oscar Pettiford",
+      "targetId": "Oscar Pettiford",
+      "trackCount": 1,
+      "tracks": [
+        "17118"
+      ]
+    },
+    {
+      "name": "Bubber Miley",
+      "targetId": "Bubber Miley",
+      "trackCount": 1,
+      "tracks": [
+        "17282"
+      ]
+    },
+    {
+      "name": "Charlie Irvis",
+      "targetId": "Charlie Irvis",
+      "trackCount": 1,
+      "tracks": [
+        "17282"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Rex Stewart",
-  "trackCount": 2,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "1634",
@@ -48,15 +48,97 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17007",
+      "names": [
+        "You Rascal You (as I'll Be Glad When You're Dead)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Golden Era Of Jazz Vol. 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Connie's Inn Orchestra / Fletcher Henderson And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17150",
+      "names": [
+        "Big Chief Pawnee (as Pawnee)"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Rex Stewart And Wingy Manone - Trumpet Jive!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rex Stewart And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17176",
+      "names": [
+        "St. James Infirmary"
+      ],
+      "releases": [
+        {
+          "names": [
+            "St. James Infirmary / Shine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Teagarden's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17250",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Cherry / Diga Diga Doo"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rex Stewart's Big Seven"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Barney Bigard",
       "targetId": "Barney Bigard",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1634"
+        "1634",
+        "17176",
+        "17250"
       ]
     },
     {
@@ -86,9 +168,10 @@
     {
       "name": "Lawrence Brown",
       "targetId": "Lawrence Brown",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17250"
       ]
     },
     {
@@ -141,10 +224,12 @@
     },
     {
       "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
       "targetId": "Billy Taylor",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17176"
       ]
     },
     {
@@ -225,6 +310,194 @@
       "trackCount": 1,
       "tracks": [
         "15708"
+      ]
+    },
+    {
+      "name": "Russell Smith",
+      "targetId": "Russell Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Bobby Stark",
+      "targetId": "Bobby Stark",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Benny Morton",
+      "targetId": "Benny Morton",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Claude Jones",
+      "targetId": "Claude Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Edgar Sampson",
+      "targetId": "Edgar Sampson",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Russell Procope",
+      "targetId": "Russell Procope",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Fletcher Henderson",
+      "targetId": "Fletcher Henderson",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Clarence Holiday",
+      "targetId": "Clarence Holiday",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "targetId": "John Kirby",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Walter Johnson",
+      "targetId": "Walter Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17007"
+      ]
+    },
+    {
+      "name": "Tyree Glenn",
+      "targetId": "Tyree Glenn",
+      "trackCount": 1,
+      "tracks": [
+        "17150"
+      ]
+    },
+    {
+      "name": "Earl Bostic",
+      "targetId": "Earl Bostic",
+      "trackCount": 1,
+      "tracks": [
+        "17150"
+      ]
+    },
+    {
+      "name": "Cecil Scott",
+      "targetId": "Cecil Scott",
+      "trackCount": 1,
+      "tracks": [
+        "17150"
+      ]
+    },
+    {
+      "name": "Dave Rivera",
+      "targetId": "Dave Rivera",
+      "trackCount": 1,
+      "tracks": [
+        "17150"
+      ]
+    },
+    {
+      "name": "Brick Fleagle",
+      "targetId": "Brick Fleagle",
+      "trackCount": 3,
+      "tracks": [
+        "17150",
+        "17176",
+        "17250"
+      ]
+    },
+    {
+      "name": "Alvin Raglin",
+      "targetId": "Alvin Raglin",
+      "trackCount": 1,
+      "tracks": [
+        "17150"
+      ]
+    },
+    {
+      "name": "J.C. Heard",
+      "targetId": "J.C. Heard",
+      "trackCount": 1,
+      "tracks": [
+        "17150"
+      ]
+    },
+    {
+      "name": "Jack Teagarden",
+      "targetId": "Jack Teagarden",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Billy Kyle",
+      "targetId": "Billy Kyle",
+      "trackCount": 2,
+      "tracks": [
+        "17176",
+        "17250"
+      ]
+    },
+    {
+      "name": "Dave Tough",
+      "targetId": "Dave Tough",
+      "trackCount": 2,
+      "tracks": [
+        "17176",
+        "17250"
+      ]
+    },
+    {
+      "name": "Wellman Braud",
+      "targetId": "Wellman Braud",
+      "trackCount": 1,
+      "tracks": [
+        "17250"
       ]
     }
   ]

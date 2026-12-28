@@ -1,6 +1,6 @@
 {
   "source": "Phil Woods",
-  "trackCount": 29,
+  "trackCount": 32,
   "tracks": [
     {
       "_id": "7598",
@@ -601,6 +601,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17114",
+      "names": [
+        "Bird House"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Gene Krupa Plays Gerry Mulligan Arrangements"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gene Krupa And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17123",
+      "names": [
+        "How To Succeed In Business Without Really Trying"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Jazz Version \"How To Succeed In Business Without Really Trying\""
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Gary McFarland Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17211",
+      "names": [
+        "A Sleeping Bee"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This Is How I Feel About Jazz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Quincy Jones And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -739,7 +799,7 @@
     {
       "name": "Eddie Bert",
       "targetId": "Eddie Bert",
-      "trackCount": 7,
+      "trackCount": 8,
       "tracks": [
         "7598",
         "7599",
@@ -747,7 +807,8 @@
         "7601",
         "7602",
         "7603",
-        "7604"
+        "7604",
+        "17114"
       ]
     },
     {
@@ -786,26 +847,29 @@
     {
       "name": "Kenny Burrell",
       "targetId": "Kenny Burrell",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "8435",
         "8436",
         "8437",
         "8438",
         "8439",
-        "8440"
+        "8440",
+        "17123"
       ]
     },
     {
       "name": "Jimmy Cleveland",
       "targetId": "Jimmy Cleveland",
-      "trackCount": 5,
+      "trackCount": 7,
       "tracks": [
         "8435",
         "8436",
         "8437",
         "8438",
-        "15630"
+        "15630",
+        "17114",
+        "17211"
       ]
     },
     {
@@ -824,7 +888,7 @@
     {
       "name": "Danny Bank",
       "targetId": "Danny Bank",
-      "trackCount": 7,
+      "trackCount": 8,
       "tracks": [
         "8435",
         "8436",
@@ -832,7 +896,8 @@
         "8438",
         "8439",
         "8440",
-        "15630"
+        "15630",
+        "17114"
       ]
     },
     {
@@ -877,12 +942,14 @@
     {
       "name": "Billy Byers",
       "targetId": "Billy Byers",
-      "trackCount": 4,
+      "trackCount": 6,
       "tracks": [
         "8445",
         "8446",
         "8447",
-        "8448"
+        "8448",
+        "17114",
+        "17123"
       ]
     },
     {
@@ -1048,25 +1115,28 @@
     {
       "name": "Joe Newman",
       "targetId": "Joe Newman",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15630"
+        "15630",
+        "17123"
       ]
     },
     {
       "name": "Ernie Royal",
       "targetId": "Ernie Royal",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15630"
+        "15630",
+        "17114"
       ]
     },
     {
       "name": "Clark Terry",
       "targetId": "Clark Terry",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15630"
+        "15630",
+        "17123"
       ]
     },
     {
@@ -1088,9 +1158,10 @@
     {
       "name": "Bob Brookmeyer",
       "targetId": "Bob Brookmeyer",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15630"
+        "15630",
+        "17123"
       ]
     },
     {
@@ -1168,9 +1239,214 @@
     {
       "name": "Oliver Nelson",
       "targetId": "Oliver Nelson",
+      "trackCount": 2,
+      "tracks": [
+        "15630",
+        "17123"
+      ]
+    },
+    {
+      "name": "Al DeRisi",
+      "targetId": "Al DeRisi",
       "trackCount": 1,
       "tracks": [
-        "15630"
+        "17114"
+      ]
+    },
+    {
+      "name": "Doc Severinsen",
+      "targetId": "Doc Severinsen",
+      "trackCount": 2,
+      "tracks": [
+        "17114",
+        "17123"
+      ]
+    },
+    {
+      "name": "Al Stewart",
+      "targetId": "Al Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Kai Winding",
+      "targetId": "Kai Winding",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Sam Marowitz",
+      "targetId": "Sam Marowitz",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Frank Socolow",
+      "targetId": "Frank Socolow",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Eddie Wasserman",
+      "targetId": "Eddie Wasserman",
+      "trackCount": 2,
+      "tracks": [
+        "17114",
+        "17123"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 2,
+      "tracks": [
+        "17114",
+        "17123"
+      ]
+    },
+    {
+      "name": "Barry Galbraith",
+      "targetId": "Barry Galbraith",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Jimmy Gannon",
+      "targetId": "Jimmy Gannon",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Gene Krupa",
+      "targetId": "Gene Krupa",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Herb Pomeroy",
+      "targetId": "Herb Pomeroy",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Willie Dennis",
+      "targetId": "Willie Dennis",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Al Cohn",
+      "targetId": "Al Cohn",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Sol Schlinger",
+      "targetId": "Sol Schlinger",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Gary McFarland",
+      "targetId": "Gary McFarland",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Joe Benjamin",
+      "targetId": "Joe Benjamin",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Osie Johnson",
+      "targetId": "Osie Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17123"
+      ]
+    },
+    {
+      "name": "Art Farmer",
+      "targetId": "Art Farmer",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Herbie Mann",
+      "targetId": "Herbie Mann",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Lucky Thompson",
+      "targetId": "Lucky Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Jack Nimitz",
+      "targetId": "Jack Nimitz",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Billy Taylor",
+      "disambiguation": "Jazz pianist with Charlie Shavers",
+      "targetId": "Billy Taylor (pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Charles Mingus",
+      "targetId": "Charles Mingus",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Charlie Persip",
+      "targetId": "Charlie Persip",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
       ]
     }
   ]

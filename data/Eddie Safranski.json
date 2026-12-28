@@ -1,6 +1,6 @@
 {
   "source": "Eddie Safranski",
-  "trackCount": 3,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "6103",
@@ -65,27 +65,69 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17138",
+      "names": [
+        "Leap Here"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Leap Here / Metronome Riff"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Metronome All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17225",
+      "names": [
+        "Early Spring"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Early Spring / Local 802 Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Metronome All Stars"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Miles Davis",
       "targetId": "Miles Davis",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17225"
       ]
     },
     {
       "name": "Dizzy Gillespie",
       "targetId": "Dizzy Gillespie",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17138"
       ]
     },
     {
@@ -101,11 +143,12 @@
     {
       "name": "Buddy DeFranco",
       "targetId": "Buddy DeFranco",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17138"
       ]
     },
     {
@@ -121,11 +164,13 @@
     {
       "name": "Billy Bauer",
       "targetId": "Billy Bauer",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17138",
+        "17225"
       ]
     },
     {
@@ -172,11 +217,12 @@
     {
       "name": "Kai Winding",
       "targetId": "Kai Winding",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17225"
       ]
     },
     {
@@ -187,6 +233,94 @@
         "6103",
         "6104",
         "6105"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 1,
+      "tracks": [
+        "17138"
+      ]
+    },
+    {
+      "name": "Flip Phillips",
+      "targetId": "Flip Phillips",
+      "trackCount": 1,
+      "tracks": [
+        "17138"
+      ]
+    },
+    {
+      "name": "Nat King Cole",
+      "targetId": "Nat King Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17138"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17138"
+      ]
+    },
+    {
+      "name": "John LaPorta",
+      "targetId": "John LaPorta",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Lee Konitz",
+      "targetId": "Lee Konitz",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Serge Chaloff",
+      "targetId": "Serge Chaloff",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Terry Gibbs",
+      "targetId": "Terry Gibbs",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "George Shearing",
+      "targetId": "George Shearing",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Max Roach",
+      "targetId": "Max Roach",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
       ]
     }
   ]

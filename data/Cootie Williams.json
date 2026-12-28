@@ -1,6 +1,6 @@
 {
   "source": "Cootie Williams",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "1634",
@@ -43,6 +43,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17091",
+      "names": [
+        "Carelessly"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 7867"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Teddy Wilson And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17309",
+      "names": [
+        "Bula"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In The Uncommon Market"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Duke Ellington And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -58,10 +98,11 @@
     {
       "name": "Duke Ellington",
       "targetId": "Duke Ellington",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17309"
       ]
     },
     {
@@ -84,9 +125,10 @@
     {
       "name": "Lawrence Brown",
       "targetId": "Lawrence Brown",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17309"
       ]
     },
     {
@@ -110,10 +152,12 @@
     {
       "name": "Johnny Hodges",
       "targetId": "Johnny Hodges",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17091",
+        "17309"
       ]
     },
     {
@@ -127,10 +171,12 @@
     {
       "name": "Harry Carney",
       "targetId": "Harry Carney",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "1634",
-        "15444"
+        "15444",
+        "17091",
+        "17309"
       ]
     },
     {
@@ -144,6 +190,7 @@
     },
     {
       "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
       "targetId": "Billy Taylor",
       "trackCount": 1,
       "tracks": [
@@ -181,6 +228,126 @@
       "trackCount": 1,
       "tracks": [
         "15444"
+      ]
+    },
+    {
+      "name": "Teddy Wilson",
+      "targetId": "Teddy Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "17091"
+      ]
+    },
+    {
+      "name": "Allen Reuss",
+      "targetId": "Allen Reuss",
+      "trackCount": 1,
+      "tracks": [
+        "17091"
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "targetId": "John Kirby",
+      "trackCount": 1,
+      "tracks": [
+        "17091"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17091"
+      ]
+    },
+    {
+      "name": "Billie Holiday",
+      "targetId": "Billie Holiday",
+      "trackCount": 1,
+      "tracks": [
+        "17091"
+      ]
+    },
+    {
+      "name": "Cat Anderson",
+      "targetId": "Cat Anderson",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Roy Burrowes",
+      "targetId": "Roy Burrowes",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Ray Nance",
+      "targetId": "Ray Nance",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Chuck Connors",
+      "targetId": "Chuck Connors",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Buster Cooper",
+      "targetId": "Buster Cooper",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Jimmy Hamilton",
+      "targetId": "Jimmy Hamilton",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Russell Procope",
+      "targetId": "Russell Procope",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Paul Gonsalves",
+      "targetId": "Paul Gonsalves",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Ernie Shepard",
+      "targetId": "Ernie Shepard",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
+      ]
+    },
+    {
+      "name": "Sam Woodyard",
+      "targetId": "Sam Woodyard",
+      "trackCount": 1,
+      "tracks": [
+        "17309"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Art Farmer",
-  "trackCount": 6,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "13456",
@@ -123,6 +123,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17211",
+      "names": [
+        "A Sleeping Bee"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This Is How I Feel About Jazz"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Quincy Jones And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17267",
+      "names": [
+        "Just In Time"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Art Farmer-Benny Golson Jazztet - Here And Now"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Art Farmer - Benny Golson Jazztet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -173,12 +213,13 @@
     {
       "name": "Jimmy Cleveland",
       "targetId": "Jimmy Cleveland",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "13456",
         "13457",
         "13458",
-        "13459"
+        "13459",
+        "17211"
       ]
     },
     {
@@ -319,6 +360,103 @@
       "trackCount": 1,
       "tracks": [
         "15483"
+      ]
+    },
+    {
+      "name": "Herbie Mann",
+      "targetId": "Herbie Mann",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Phil Woods",
+      "targetId": "Phil Woods",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Lucky Thompson",
+      "targetId": "Lucky Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Jack Nimitz",
+      "targetId": "Jack Nimitz",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Billy Taylor",
+      "disambiguation": "Jazz pianist with Charlie Shavers",
+      "targetId": "Billy Taylor (pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Charles Mingus",
+      "targetId": "Charles Mingus",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Charlie Persip",
+      "targetId": "Charlie Persip",
+      "trackCount": 1,
+      "tracks": [
+        "17211"
+      ]
+    },
+    {
+      "name": "Grachan Moncur III",
+      "targetId": "Grachan Moncur III",
+      "trackCount": 1,
+      "tracks": [
+        "17267"
+      ]
+    },
+    {
+      "name": "Benny Golson",
+      "targetId": "Benny Golson",
+      "trackCount": 1,
+      "tracks": [
+        "17267"
+      ]
+    },
+    {
+      "name": "Harold Mabern",
+      "targetId": "Harold Mabern",
+      "trackCount": 1,
+      "tracks": [
+        "17267"
+      ]
+    },
+    {
+      "name": "Herbie Lewis",
+      "targetId": "Herbie Lewis",
+      "trackCount": 1,
+      "tracks": [
+        "17267"
+      ]
+    },
+    {
+      "name": "Roy McCurdy",
+      "targetId": "Roy McCurdy",
+      "trackCount": 1,
+      "tracks": [
+        "17267"
       ]
     }
   ]

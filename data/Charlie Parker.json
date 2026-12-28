@@ -1,6 +1,6 @@
 {
   "source": "Charlie Parker",
-  "trackCount": 66,
+  "trackCount": 70,
   "tracks": [
     {
       "_id": "1644",
@@ -1399,6 +1399,86 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16988",
+      "names": [
+        "Jam Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Norman Granz' Jam Session #1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Norman Granz' Jam Session"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17154",
+      "names": [
+        "Flyin' Home"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Ella Fitzgerald Set - Jazz At The Philharmonic"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ella Fitzgerald At JATP"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17213",
+      "names": [
+        "Takin' Off"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Takin' Off / If I Had You"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Sir Charles And His All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17261",
+      "names": [
+        "The Bluest Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bird Meets Birks"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dizzy Gillespie - Charlie Parker Sextet With Miles Davis"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1415,7 +1495,7 @@
     {
       "name": "Miles Davis",
       "targetId": "Miles Davis",
-      "trackCount": 51,
+      "trackCount": 52,
       "tracks": [
         "2442",
         "2443",
@@ -1467,22 +1547,24 @@
         "12203",
         "12204",
         "12205",
-        "12206"
+        "12206",
+        "17261"
       ]
     },
     {
       "name": "Barney Kessel",
       "targetId": "Barney Kessel",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "12182",
-        "12183"
+        "12183",
+        "16988"
       ]
     },
     {
       "name": "Dizzy Gillespie",
       "targetId": "Dizzy Gillespie",
-      "trackCount": 11,
+      "trackCount": 12,
       "tracks": [
         "1644",
         "2442",
@@ -1494,7 +1576,8 @@
         "6104",
         "6105",
         "12185",
-        "12186"
+        "12186",
+        "17261"
       ]
     },
     {
@@ -1519,9 +1602,11 @@
     {
       "name": "Flip Phillips",
       "targetId": "Flip Phillips",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1644"
+        "1644",
+        "16988",
+        "17154"
       ]
     },
     {
@@ -1543,9 +1628,11 @@
     {
       "name": "J.C. Heard",
       "targetId": "J.C. Heard",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1644"
+        "1644",
+        "16988",
+        "17213"
       ]
     },
     {
@@ -1630,12 +1717,13 @@
     {
       "name": "Jimmy Butts",
       "targetId": "Jimmy Butts",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "2438",
         "2439",
         "2440",
-        "2441"
+        "2441",
+        "17213"
       ]
     },
     {
@@ -2020,6 +2108,176 @@
       "trackCount": 1,
       "tracks": [
         "15696"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "16988"
+      ]
+    },
+    {
+      "name": "Benny Carter",
+      "targetId": "Benny Carter",
+      "trackCount": 1,
+      "tracks": [
+        "16988"
+      ]
+    },
+    {
+      "name": "Johnny Hodges",
+      "targetId": "Johnny Hodges",
+      "trackCount": 1,
+      "tracks": [
+        "16988"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "16988"
+      ]
+    },
+    {
+      "name": "Oscar Peterson",
+      "targetId": "Oscar Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "16988"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 2,
+      "tracks": [
+        "16988",
+        "17154"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 1,
+      "tracks": [
+        "17154"
+      ]
+    },
+    {
+      "name": "Tommy Turk",
+      "targetId": "Tommy Turk",
+      "trackCount": 1,
+      "tracks": [
+        "17154"
+      ]
+    },
+    {
+      "name": "Lester Young",
+      "targetId": "Lester Young",
+      "trackCount": 1,
+      "tracks": [
+        "17154"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17154"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17154"
+      ]
+    },
+    {
+      "name": "Ella Fitzgerald",
+      "targetId": "Ella Fitzgerald",
+      "trackCount": 1,
+      "tracks": [
+        "17154"
+      ]
+    },
+    {
+      "name": "Buck Clayton",
+      "targetId": "Buck Clayton",
+      "trackCount": 1,
+      "tracks": [
+        "17213"
+      ]
+    },
+    {
+      "name": "Dexter Gordon",
+      "targetId": "Dexter Gordon",
+      "trackCount": 1,
+      "tracks": [
+        "17213"
+      ]
+    },
+    {
+      "name": "Sir Charles Thompson",
+      "targetId": "Sir Charles Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "17213"
+      ]
+    },
+    {
+      "name": "Danny Barker",
+      "targetId": "Danny Barker",
+      "trackCount": 1,
+      "tracks": [
+        "17213"
+      ]
+    },
+    {
+      "name": "Sahib Shihab",
+      "targetId": "Sahib Shihab",
+      "trackCount": 1,
+      "tracks": [
+        "17261"
+      ]
+    },
+    {
+      "name": "Wade Legge",
+      "targetId": "Wade Legge",
+      "trackCount": 1,
+      "tracks": [
+        "17261"
+      ]
+    },
+    {
+      "name": "Lou Hackney",
+      "targetId": "Lou Hackney",
+      "trackCount": 1,
+      "tracks": [
+        "17261"
+      ]
+    },
+    {
+      "name": "Al Jones",
+      "targetId": "Al Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17261"
+      ]
+    },
+    {
+      "name": "Joe Carroll",
+      "targetId": "Joe Carroll",
+      "trackCount": 1,
+      "tracks": [
+        "17261"
       ]
     }
   ]

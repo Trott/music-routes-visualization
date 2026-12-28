@@ -1,6 +1,6 @@
 {
   "source": "Dave Wade",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "8454",
@@ -23,47 +23,144 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17033",
+      "names": [
+        "The Penguin"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 8058"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raymond Scott Quintette"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17034",
+      "names": [
+        "The Happy Farmer"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 8144"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raymond Scott Quintette"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17036",
+      "names": [
+        "Sweet Lorraine"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sweet Lorraine / Wanted"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Red McKenzie"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Lou Shoobe",
       "targetId": "Lou Shoobe",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "8454"
+        "8454",
+        "17036"
       ]
     },
     {
       "name": "Raymond Scott",
       "targetId": "Raymond Scott",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17036"
       ]
     },
     {
       "name": "Pete Pumiglio",
       "targetId": "Pete Pumiglio",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17036"
       ]
     },
     {
       "name": "Johnny Williams",
       "targetId": "Johnny Williams",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "8454"
+        "8454",
+        "17033",
+        "17034",
+        "17036"
       ]
     },
     {
       "name": "Dave Harris",
       "targetId": "Dave Harris",
+      "trackCount": 4,
+      "tracks": [
+        "8454",
+        "17033",
+        "17034",
+        "17036"
+      ]
+    },
+    {
+      "name": "Ted Harkins",
+      "targetId": "Ted Harkins",
       "trackCount": 1,
       "tracks": [
-        "8454"
+        "17033"
+      ]
+    },
+    {
+      "name": "Fred Whiting",
+      "targetId": "Fred Whiting",
+      "trackCount": 1,
+      "tracks": [
+        "17034"
+      ]
+    },
+    {
+      "name": "Red McKenzie",
+      "targetId": "Red McKenzie",
+      "trackCount": 1,
+      "tracks": [
+        "17036"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Jack Teagarden",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "6101",
@@ -45,15 +45,56 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17084",
+      "names": [
+        "Jeepers Creepers"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Savory Collection"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Teagarden"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17176",
+      "names": [
+        "St. James Infirmary"
+      ],
+      "releases": [
+        {
+          "names": [
+            "St. James Infirmary / Shine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Teagarden's Big Eight"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Barney Bigard",
       "targetId": "Barney Bigard",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "6101"
+        "6101",
+        "17176"
       ]
     },
     {
@@ -248,6 +289,104 @@
       "trackCount": 1,
       "tracks": [
         "15464"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "17084"
+      ]
+    },
+    {
+      "name": "Kenneth Hollon",
+      "targetId": "Kenneth Hollon",
+      "trackCount": 1,
+      "tracks": [
+        "17084"
+      ]
+    },
+    {
+      "name": "Teddy Bunn",
+      "targetId": "Teddy Bunn",
+      "trackCount": 1,
+      "tracks": [
+        "17084"
+      ]
+    },
+    {
+      "name": "John Williams",
+      "disambiguation": "Bassist with Billie Holiday in the 1930s",
+      "targetId": "John Williams (swing bassist)",
+      "trackCount": 1,
+      "tracks": [
+        "17084"
+      ]
+    },
+    {
+      "name": "Leo Watson",
+      "targetId": "Leo Watson",
+      "trackCount": 1,
+      "tracks": [
+        "17084"
+      ]
+    },
+    {
+      "name": "Johnny Mercer",
+      "targetId": "Johnny Mercer",
+      "trackCount": 1,
+      "tracks": [
+        "17084"
+      ]
+    },
+    {
+      "name": "Rex Stewart",
+      "targetId": "Rex Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Billy Kyle",
+      "targetId": "Billy Kyle",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Brick Fleagle",
+      "targetId": "Brick Fleagle",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
+      "targetId": "Billy Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Dave Tough",
+      "targetId": "Dave Tough",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Chuck Gentry",
-  "trackCount": 3,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "13985",
@@ -72,6 +72,66 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17115",
+      "names": [
+        "There'll Be Some Changes Made"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Dinah!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dinah Washington"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17127",
+      "names": [
+        "You're Blase"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Woody Herman-Frank DeVol And His Orchestra - Love Is The Sweetest Thing-Sometimes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Woody Herman With Frank DeVol And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17274",
+      "names": [
+        "Trav'lin' Light"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Trav'lin' Light"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Anita O'Day With Johnny Mandel Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -86,10 +146,11 @@
     {
       "name": "George Roberts",
       "targetId": "George Roberts",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13985",
-        "15449"
+        "15449",
+        "17127"
       ]
     },
     {
@@ -111,9 +172,10 @@
     {
       "name": "Al Viola",
       "targetId": "Al Viola",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13985"
+        "13985",
+        "17274"
       ]
     },
     {
@@ -143,10 +205,11 @@
     {
       "name": "Pete Candoli",
       "targetId": "Pete Candoli",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13985",
-        "15449"
+        "15449",
+        "17127"
       ]
     },
     {
@@ -168,9 +231,10 @@
     {
       "name": "Ray Triscari",
       "targetId": "Ray Triscari",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "13985"
+        "13985",
+        "17274"
       ]
     },
     {
@@ -184,10 +248,11 @@
     {
       "name": "Tommy Pederson",
       "targetId": "Tommy Pederson",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "13985",
-        "15450"
+        "15450",
+        "17115"
       ]
     },
     {
@@ -363,9 +428,10 @@
     {
       "name": "Maynard Ferguson",
       "targetId": "Maynard Ferguson",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17115"
       ]
     },
     {
@@ -396,9 +462,10 @@
       "name": "Ted Nash",
       "disambiguation": "Saxophonist with Henry Mancini and Bing Crosby",
       "targetId": "Ted Nash",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17127"
       ]
     },
     {
@@ -412,17 +479,19 @@
     {
       "name": "Joe Mondragon",
       "targetId": "Joe Mondragon",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17127"
       ]
     },
     {
       "name": "Alvin Stoller",
       "targetId": "Alvin Stoller",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17127"
       ]
     },
     {
@@ -452,17 +521,20 @@
     {
       "name": "Conrad Gozzo",
       "targetId": "Conrad Gozzo",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15449"
+        "15449",
+        "17115",
+        "17127"
       ]
     },
     {
       "name": "Joe Howard",
       "targetId": "Joe Howard",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "15449"
+        "15449",
+        "17127"
       ]
     },
     {
@@ -483,6 +555,7 @@
     },
     {
       "name": "Paul Smith",
+      "disambiguation": "Pianist with Bing Crosby",
       "targetId": "Paul Smith",
       "trackCount": 1,
       "tracks": [
@@ -567,6 +640,252 @@
       "trackCount": 1,
       "tracks": [
         "15450"
+      ]
+    },
+    {
+      "name": "Mannie Klein",
+      "targetId": "Mannie Klein",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Ray Linn",
+      "targetId": "Ray Linn",
+      "trackCount": 2,
+      "tracks": [
+        "17115",
+        "17127"
+      ]
+    },
+    {
+      "name": "Frank Rosolino",
+      "targetId": "Frank Rosolino",
+      "trackCount": 2,
+      "tracks": [
+        "17115",
+        "17274"
+      ]
+    },
+    {
+      "name": "Si Zentner",
+      "targetId": "Si Zentner",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Herb Geller",
+      "targetId": "Herb Geller",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Skeets Herfurt",
+      "targetId": "Skeets Herfurt",
+      "trackCount": 2,
+      "tracks": [
+        "17115",
+        "17127"
+      ]
+    },
+    {
+      "name": "Georgie Auld",
+      "targetId": "Georgie Auld",
+      "trackCount": 2,
+      "tracks": [
+        "17115",
+        "17127"
+      ]
+    },
+    {
+      "name": "Babe Russin",
+      "targetId": "Babe Russin",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Wynton Kelly",
+      "targetId": "Wynton Kelly",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Al Hendrickson",
+      "targetId": "Al Hendrickson",
+      "trackCount": 2,
+      "tracks": [
+        "17115",
+        "17127"
+      ]
+    },
+    {
+      "name": "Keter Betts",
+      "targetId": "Keter Betts",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Jimmy Cobb",
+      "targetId": "Jimmy Cobb",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Dinah Washington",
+      "targetId": "Dinah Washington",
+      "trackCount": 1,
+      "tracks": [
+        "17115"
+      ]
+    },
+    {
+      "name": "Frank Beach",
+      "targetId": "Frank Beach",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Ted Romersa",
+      "targetId": "Ted Romersa",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Jimmy Rowles",
+      "targetId": "Jimmy Rowles",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Woody Herman",
+      "targetId": "Woody Herman",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "John Anderson",
+      "disambiguation": "Trumpeter with the Stan Kenton Orchestra",
+      "targetId": "John Anderson (trumpeter)",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Al Porcino",
+      "targetId": "Al Porcino",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Jack Sheldon",
+      "targetId": "Jack Sheldon",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Stu Williamson",
+      "targetId": "Stu Williamson",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Louis McCreary",
+      "targetId": "Louis McCreary",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Dick Nash",
+      "targetId": "Dick Nash",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Joe Maini",
+      "targetId": "Joe Maini",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Larry Bunker",
+      "targetId": "Larry Bunker",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Russ Freeman",
+      "targetId": "Russ Freeman",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Buddy Clark",
+      "targetId": "Buddy Clark",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Mel Lewis",
+      "targetId": "Mel Lewis",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
+      ]
+    },
+    {
+      "name": "Anita O'Day",
+      "targetId": "Anita O'Day",
+      "trackCount": 1,
+      "tracks": [
+        "17274"
       ]
     }
   ]

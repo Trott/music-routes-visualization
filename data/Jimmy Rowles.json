@@ -1,6 +1,6 @@
 {
   "source": "Jimmy Rowles",
-  "trackCount": 12,
+  "trackCount": 18,
   "tracks": [
     {
       "_id": "7493",
@@ -270,6 +270,126 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17011",
+      "names": [
+        "Blue Rhythm Swing"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blue Rhythm Swing / Blue Rhythm Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mills Blue Rhythm Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17119",
+      "names": [
+        "Caxton Hall Swing"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Caxton Hall Swing / Phalanges"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Louis Bellson And His Big Band"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17127",
+      "names": [
+        "You're Blase"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Woody Herman-Frank DeVol And His Orchestra - Love Is The Sweetest Thing-Sometimes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Woody Herman With Frank DeVol And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17173",
+      "names": [
+        "Little Toe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Bass Hit!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ray Brown With Marty Paich Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17233",
+      "names": [
+        "You Ain't Gonna Bother Me No More"
+      ],
+      "releases": [
+        {
+          "names": [
+            "1948 To 1959"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17244",
+      "names": [
+        "Shorty George"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This One's For Basie"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Buddy Rich And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -284,12 +404,13 @@
     {
       "name": "Barney Kessel",
       "targetId": "Barney Kessel",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "7493",
         "7494",
         "7495",
-        "7496"
+        "7496",
+        "17119"
       ]
     },
     {
@@ -303,22 +424,25 @@
     {
       "name": "Billie Holiday",
       "targetId": "Billie Holiday",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "7493",
         "7494",
         "7495",
-        "7496"
+        "7496",
+        "17233"
       ]
     },
     {
       "name": "Alvin Stoller",
       "targetId": "Alvin Stoller",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "7493",
         "7495",
-        "7496"
+        "7496",
+        "17127",
+        "17173"
       ]
     },
     {
@@ -346,12 +470,15 @@
     {
       "name": "Harry \"Sweets\" Edison",
       "targetId": "Harry \"Sweets\" Edison",
-      "trackCount": 4,
+      "trackCount": 7,
       "tracks": [
         "7493",
         "7494",
         "7495",
-        "7496"
+        "7496",
+        "17119",
+        "17173",
+        "17244"
       ]
     },
     {
@@ -377,17 +504,19 @@
     {
       "name": "Benny Carter",
       "targetId": "Benny Carter",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "7494"
+        "7494",
+        "17119"
       ]
     },
     {
       "name": "John Simmons",
       "targetId": "John Simmons",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "7494"
+        "7494",
+        "17119"
       ]
     },
     {
@@ -476,14 +605,15 @@
     {
       "name": "Frank Rosolino",
       "targetId": "Frank Rosolino",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "14001",
         "14002",
         "14003",
         "14004",
         "14005",
-        "14006"
+        "14006",
+        "17244"
       ]
     },
     {
@@ -541,27 +671,30 @@
     {
       "name": "Al Hendrickson",
       "targetId": "Al Hendrickson",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "14001",
         "14002",
         "14003",
         "14004",
         "14005",
-        "14006"
+        "14006",
+        "17127"
       ]
     },
     {
       "name": "Joe Mondragon",
       "targetId": "Joe Mondragon",
-      "trackCount": 6,
+      "trackCount": 8,
       "tracks": [
         "14001",
         "14002",
         "14003",
         "14004",
         "14005",
-        "14006"
+        "14006",
+        "17127",
+        "17244"
       ]
     },
     {
@@ -812,6 +945,425 @@
       "trackCount": 1,
       "tracks": [
         "16571"
+      ]
+    },
+    {
+      "name": "Frank Beach",
+      "targetId": "Frank Beach",
+      "trackCount": 2,
+      "tracks": [
+        "17011",
+        "17127"
+      ]
+    },
+    {
+      "name": "Chuck Peterson",
+      "targetId": "Chuck Peterson",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Sid Harris",
+      "targetId": "Sid Harris",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Chuck Maxon",
+      "targetId": "Chuck Maxon",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Si Zentner",
+      "targetId": "Si Zentner",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Clint Neagley",
+      "targetId": "Clint Neagley",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Eddie Rosa",
+      "targetId": "Eddie Rosa",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Lucky Thompson",
+      "targetId": "Lucky Thompson",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Butch Stone",
+      "targetId": "Butch Stone",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Tony Rizzi",
+      "targetId": "Tony Rizzi",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Arnold Fishkind",
+      "targetId": "Arnold Fishkind",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Don Lamond",
+      "targetId": "Don Lamond",
+      "trackCount": 1,
+      "tracks": [
+        "17011"
+      ]
+    },
+    {
+      "name": "Maynard Ferguson",
+      "targetId": "Maynard Ferguson",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Conrad Gozzo",
+      "targetId": "Conrad Gozzo",
+      "trackCount": 3,
+      "tracks": [
+        "17119",
+        "17127",
+        "17244"
+      ]
+    },
+    {
+      "name": "Ray Linn",
+      "targetId": "Ray Linn",
+      "trackCount": 3,
+      "tracks": [
+        "17119",
+        "17127",
+        "17173"
+      ]
+    },
+    {
+      "name": "Hoyt Bohannon",
+      "targetId": "Hoyt Bohannon",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Herb Harper",
+      "targetId": "Herb Harper",
+      "trackCount": 3,
+      "tracks": [
+        "17119",
+        "17173",
+        "17233"
+      ]
+    },
+    {
+      "name": "Tommy Pederson",
+      "targetId": "Tommy Pederson",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Willie Smith",
+      "targetId": "Willie Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Wardell Gray",
+      "targetId": "Wardell Gray",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Bumps Myers",
+      "targetId": "Bumps Myers",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Bob Lawson",
+      "targetId": "Bob Lawson",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Louie Bellson",
+      "targetId": "Louie Bellson",
+      "trackCount": 1,
+      "tracks": [
+        "17119"
+      ]
+    },
+    {
+      "name": "Pete Candoli",
+      "targetId": "Pete Candoli",
+      "trackCount": 3,
+      "tracks": [
+        "17127",
+        "17173",
+        "17244"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Joe Howard",
+      "targetId": "Joe Howard",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "George Roberts",
+      "targetId": "George Roberts",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Skeets Herfurt",
+      "targetId": "Skeets Herfurt",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Ted Nash",
+      "disambiguation": "Saxophonist with Henry Mancini and Bing Crosby",
+      "targetId": "Ted Nash",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Georgie Auld",
+      "targetId": "Georgie Auld",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Ted Romersa",
+      "targetId": "Ted Romersa",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Chuck Gentry",
+      "targetId": "Chuck Gentry",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Woody Herman",
+      "targetId": "Woody Herman",
+      "trackCount": 1,
+      "tracks": [
+        "17127"
+      ]
+    },
+    {
+      "name": "Jimmy Giuffre",
+      "targetId": "Jimmy Giuffre",
+      "trackCount": 1,
+      "tracks": [
+        "17173"
+      ]
+    },
+    {
+      "name": "Jack Dulong",
+      "targetId": "Jack Dulong",
+      "trackCount": 1,
+      "tracks": [
+        "17173"
+      ]
+    },
+    {
+      "name": "Herb Geller",
+      "targetId": "Herb Geller",
+      "trackCount": 1,
+      "tracks": [
+        "17173"
+      ]
+    },
+    {
+      "name": "Bill Holman",
+      "targetId": "Bill Holman",
+      "trackCount": 1,
+      "tracks": [
+        "17173"
+      ]
+    },
+    {
+      "name": "Herb Ellis",
+      "targetId": "Herb Ellis",
+      "trackCount": 1,
+      "tracks": [
+        "17173"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 1,
+      "tracks": [
+        "17173"
+      ]
+    },
+    {
+      "name": "Neal Hefti",
+      "targetId": "Neal Hefti",
+      "trackCount": 1,
+      "tracks": [
+        "17233"
+      ]
+    },
+    {
+      "name": "Herbie Stewart",
+      "targetId": "Herbie Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17233"
+      ]
+    },
+    {
+      "name": "Red Norvo",
+      "targetId": "Red Norvo",
+      "trackCount": 1,
+      "tracks": [
+        "17233"
+      ]
+    },
+    {
+      "name": "Iggy Shevak",
+      "targetId": "Iggy Shevak",
+      "trackCount": 1,
+      "tracks": [
+        "17233"
+      ]
+    },
+    {
+      "name": "\"Blacky\" Gardner",
+      "targetId": "\"Blacky\" Gardner",
+      "trackCount": 1,
+      "tracks": [
+        "17233"
+      ]
+    },
+    {
+      "name": "Bob Enevoldsen",
+      "targetId": "Bob Enevoldsen",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Buddy Collette",
+      "targetId": "Buddy Collette",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Bob Cooper",
+      "targetId": "Bob Cooper",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Bill Pitman",
+      "targetId": "Bill Pitman",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17244"
       ]
     }
   ]

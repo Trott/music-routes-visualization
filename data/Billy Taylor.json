@@ -1,6 +1,7 @@
 {
   "source": "Billy Taylor",
-  "trackCount": 1,
+  "sourceDisambiguation": "Bassist with Duke Ellington",
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "1634",
@@ -23,15 +24,237 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16996",
+      "names": [
+        "My Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Complete Keynote Collection"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charlie Shavers' All American Five"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17048",
+      "names": [
+        "Each Day"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Victor 23351"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jelly Roll Morton's Red Hot Peppers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17050",
+      "names": [
+        "Oil Well"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Victor 23321"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jelly Roll Morton's Red Hot Peppers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17052",
+      "names": [
+        "Gambling Jack"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Victor 23307"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jelly Roll Morton's Red Hot Peppers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17134",
+      "names": [
+        "Dutch Treat"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Dutch Treat / A Penny For Your Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "J.C. Higginbotham's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17158",
+      "names": [
+        "Blue Moon"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Blue Moon / Just One More Chance"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Cozy Cole All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17176",
+      "names": [
+        "St. James Infirmary"
+      ],
+      "releases": [
+        {
+          "names": [
+            "St. James Infirmary / Shine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Teagarden's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17215",
+      "names": [
+        "He May Be Your Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Viola Wells - He May Be Your Man / I Feel For You"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Miss Rhapsody"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17221",
+      "names": [
+        "Minor Mirage"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Minor Mirage / Candy Cane"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Harry Carney's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17236",
+      "names": [
+        "Rose Room"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Rose Room / Coquette"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Barney Bigard Quintet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17314",
+      "names": [
+        "Fish Market"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Fish Market / Twilight Time"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Roy Eldridge And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Barney Bigard",
       "targetId": "Barney Bigard",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1634"
+        "1634",
+        "17176",
+        "17236"
       ]
     },
     {
@@ -45,9 +268,10 @@
     {
       "name": "Rex Stewart",
       "targetId": "Rex Stewart",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17176"
       ]
     },
     {
@@ -69,9 +293,10 @@
     {
       "name": "Lawrence Brown",
       "targetId": "Lawrence Brown",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
@@ -101,17 +326,19 @@
     {
       "name": "Otto Hardwick",
       "targetId": "Otto Hardwick",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
       "name": "Harry Carney",
       "targetId": "Harry Carney",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17221"
       ]
     },
     {
@@ -128,6 +355,459 @@
       "trackCount": 1,
       "tracks": [
         "1634"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "16996"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 2,
+      "tracks": [
+        "16996",
+        "17158"
+      ]
+    },
+    {
+      "name": "Teddy Wilson",
+      "targetId": "Teddy Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "16996"
+      ]
+    },
+    {
+      "name": "Denzil Best",
+      "targetId": "Denzil Best",
+      "trackCount": 1,
+      "tracks": [
+        "16996"
+      ]
+    },
+    {
+      "name": "Jelly Roll Morton",
+      "targetId": "Jelly Roll Morton",
+      "trackCount": 3,
+      "tracks": [
+        "17048",
+        "17050",
+        "17052"
+      ]
+    },
+    {
+      "name": "Ward Pinkett",
+      "targetId": "Ward Pinkett",
+      "trackCount": 3,
+      "tracks": [
+        "17048",
+        "17050",
+        "17052"
+      ]
+    },
+    {
+      "name": "Bubber Miley",
+      "targetId": "Bubber Miley",
+      "trackCount": 1,
+      "tracks": [
+        "17048"
+      ]
+    },
+    {
+      "name": "Wilbur de Paris",
+      "targetId": "Wilbur de Paris",
+      "trackCount": 2,
+      "tracks": [
+        "17048",
+        "17314"
+      ]
+    },
+    {
+      "name": "Bernard Addison",
+      "targetId": "Bernard Addison",
+      "trackCount": 2,
+      "tracks": [
+        "17048",
+        "17052"
+      ]
+    },
+    {
+      "name": "Zutty Singleton",
+      "targetId": "Zutty Singleton",
+      "trackCount": 1,
+      "tracks": [
+        "17048"
+      ]
+    },
+    {
+      "name": "Shelton Hemphill",
+      "targetId": "Shelton Hemphill",
+      "trackCount": 1,
+      "tracks": [
+        "17050"
+      ]
+    },
+    {
+      "name": "Geechie Fields",
+      "targetId": "Geechie Fields",
+      "trackCount": 1,
+      "tracks": [
+        "17050"
+      ]
+    },
+    {
+      "name": "Walter \"Foots\" Thomas",
+      "targetId": "Walter \"Foots\" Thomas",
+      "trackCount": 2,
+      "tracks": [
+        "17050",
+        "17215"
+      ]
+    },
+    {
+      "name": "Happy Caldwell",
+      "targetId": "Happy Caldwell",
+      "trackCount": 1,
+      "tracks": [
+        "17050"
+      ]
+    },
+    {
+      "name": "Joe Thomas",
+      "disambiguation": "Tenor saxophonist with Jelly Roll Morton",
+      "targetId": "Joe Thomas (saxophonist)",
+      "trackCount": 1,
+      "tracks": [
+        "17050"
+      ]
+    },
+    {
+      "name": "Lee Blair",
+      "targetId": "Lee Blair",
+      "trackCount": 1,
+      "tracks": [
+        "17050"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 5,
+      "tracks": [
+        "17050",
+        "17158",
+        "17215",
+        "17236",
+        "17314"
+      ]
+    },
+    {
+      "name": "Bill Beason",
+      "targetId": "Bill Beason",
+      "trackCount": 1,
+      "tracks": [
+        "17052"
+      ]
+    },
+    {
+      "name": "Sidney de Paris",
+      "targetId": "Sidney de Paris",
+      "trackCount": 2,
+      "tracks": [
+        "17134",
+        "17314"
+      ]
+    },
+    {
+      "name": "J.C. Higginbotham",
+      "targetId": "J.C. Higginbotham",
+      "trackCount": 1,
+      "tracks": [
+        "17134"
+      ]
+    },
+    {
+      "name": "Tab Smith",
+      "targetId": "Tab Smith",
+      "trackCount": 1,
+      "tracks": [
+        "17134"
+      ]
+    },
+    {
+      "name": "Cecil Scott",
+      "targetId": "Cecil Scott",
+      "trackCount": 1,
+      "tracks": [
+        "17134"
+      ]
+    },
+    {
+      "name": "Jimmy Jones",
+      "targetId": "Jimmy Jones",
+      "trackCount": 2,
+      "tracks": [
+        "17134",
+        "17221"
+      ]
+    },
+    {
+      "name": "Brick Fleagle",
+      "targetId": "Brick Fleagle",
+      "trackCount": 2,
+      "tracks": [
+        "17134",
+        "17176"
+      ]
+    },
+    {
+      "name": "Dave Tough",
+      "targetId": "Dave Tough",
+      "trackCount": 2,
+      "tracks": [
+        "17134",
+        "17176"
+      ]
+    },
+    {
+      "name": "Joe Thomas",
+      "disambiguation": "Trumpeter with Fletcher Henderson",
+      "targetId": "Joe Thomas (trumpeter)",
+      "trackCount": 3,
+      "tracks": [
+        "17158",
+        "17221",
+        "17236"
+      ]
+    },
+    {
+      "name": "Trummy Young",
+      "targetId": "Trummy Young",
+      "trackCount": 1,
+      "tracks": [
+        "17158"
+      ]
+    },
+    {
+      "name": "Earl Hines",
+      "targetId": "Earl Hines",
+      "trackCount": 1,
+      "tracks": [
+        "17158"
+      ]
+    },
+    {
+      "name": "Teddy Waters",
+      "targetId": "Teddy Waters",
+      "trackCount": 1,
+      "tracks": [
+        "17158"
+      ]
+    },
+    {
+      "name": "Jack Teagarden",
+      "targetId": "Jack Teagarden",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Billy Kyle",
+      "targetId": "Billy Kyle",
+      "trackCount": 1,
+      "tracks": [
+        "17176"
+      ]
+    },
+    {
+      "name": "Freddie Webster",
+      "targetId": "Freddie Webster",
+      "trackCount": 1,
+      "tracks": [
+        "17215"
+      ]
+    },
+    {
+      "name": "Eddie \"Lockjaw\" Davis",
+      "targetId": "Eddie \"Lockjaw\" Davis",
+      "trackCount": 1,
+      "tracks": [
+        "17215"
+      ]
+    },
+    {
+      "name": "Reuben \"June\" Cole",
+      "targetId": "Reuben \"June\" Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17215"
+      ]
+    },
+    {
+      "name": "Harold Underhill",
+      "targetId": "Harold Underhill",
+      "trackCount": 1,
+      "tracks": [
+        "17215"
+      ]
+    },
+    {
+      "name": "Miss Rhapsody",
+      "targetId": "Miss Rhapsody",
+      "trackCount": 1,
+      "tracks": [
+        "17215"
+      ]
+    },
+    {
+      "name": "Ted Nash",
+      "disambiguation": "Saxophonist with Henry Mancini and Bing Crosby",
+      "targetId": "Ted Nash",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Jimmy Crawford",
+      "targetId": "Jimmy Crawford",
+      "trackCount": 1,
+      "tracks": [
+        "17221"
+      ]
+    },
+    {
+      "name": "Johnny Guarnieri",
+      "targetId": "Johnny Guarnieri",
+      "trackCount": 1,
+      "tracks": [
+        "17236"
+      ]
+    },
+    {
+      "name": "Paul Cohen",
+      "targetId": "Paul Cohen",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Robert Mason",
+      "targetId": "Robert Mason",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Pinky Savitt",
+      "targetId": "Pinky Savitt",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Vic Dickenson",
+      "targetId": "Vic Dickenson",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "George Stevenson",
+      "targetId": "George Stevenson",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Sandy Williams",
+      "targetId": "Sandy Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Curby Alexander",
+      "targetId": "Curby Alexander",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Joe Eldridge",
+      "targetId": "Joe Eldridge",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Franz Jackson",
+      "targetId": "Franz Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Hal Singer",
+      "targetId": "Hal Singer",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Dave McRae",
+      "targetId": "Dave McRae",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Ted Brannon",
+      "targetId": "Ted Brannon",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
+      ]
+    },
+    {
+      "name": "Snags Allen",
+      "targetId": "Snags Allen",
+      "trackCount": 1,
+      "tracks": [
+        "17314"
       ]
     }
   ]

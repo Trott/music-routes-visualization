@@ -1,6 +1,6 @@
 {
   "source": "Billy Bauer",
-  "trackCount": 3,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "6103",
@@ -65,27 +65,149 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16985",
+      "names": [
+        "Say It Isn't So"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Stay With Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday And Her Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17103",
+      "names": [
+        "I Guess I'll Have To Change My Plans"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Verve MGV-2069"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Woody Herman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17117",
+      "names": [
+        "Dance One"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Jazz North Of The Border And South Of The Border"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chico O'Farrill And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17138",
+      "names": [
+        "Leap Here"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Leap Here / Metronome Riff"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Metronome All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17164",
+      "names": [
+        "Heads Up"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Woody Herman's Woodchoppers & The First Herd Live At Carnegie Hall"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Woody Herman's Woodchoppers"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17225",
+      "names": [
+        "Early Spring"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Early Spring / Local 802 Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Metronome All Stars"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Miles Davis",
       "targetId": "Miles Davis",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17225"
       ]
     },
     {
       "name": "Dizzy Gillespie",
       "targetId": "Dizzy Gillespie",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17138"
       ]
     },
     {
@@ -101,21 +223,24 @@
     {
       "name": "Eddie Safranski",
       "targetId": "Eddie Safranski",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17138",
+        "17225"
       ]
     },
     {
       "name": "Buddy DeFranco",
       "targetId": "Buddy DeFranco",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17138"
       ]
     },
     {
@@ -172,11 +297,12 @@
     {
       "name": "Kai Winding",
       "targetId": "Kai Winding",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17225"
       ]
     },
     {
@@ -187,6 +313,344 @@
         "6103",
         "6104",
         "6105"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 2,
+      "tracks": [
+        "16985",
+        "17103"
+      ]
+    },
+    {
+      "name": "Tony Scott",
+      "targetId": "Tony Scott",
+      "trackCount": 1,
+      "tracks": [
+        "16985"
+      ]
+    },
+    {
+      "name": "Budd Johnson",
+      "targetId": "Budd Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "16985"
+      ]
+    },
+    {
+      "name": "Billy Taylor",
+      "disambiguation": "Jazz pianist with Charlie Shavers",
+      "targetId": "Billy Taylor (pianist)",
+      "trackCount": 1,
+      "tracks": [
+        "16985"
+      ]
+    },
+    {
+      "name": "Leonard Gaskin",
+      "targetId": "Leonard Gaskin",
+      "trackCount": 1,
+      "tracks": [
+        "16985"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "16985"
+      ]
+    },
+    {
+      "name": "Billie Holiday",
+      "targetId": "Billie Holiday",
+      "trackCount": 1,
+      "tracks": [
+        "16985"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 4,
+      "tracks": [
+        "17103",
+        "17117",
+        "17138",
+        "17164"
+      ]
+    },
+    {
+      "name": "Hal McKusick",
+      "targetId": "Hal McKusick",
+      "trackCount": 1,
+      "tracks": [
+        "17103"
+      ]
+    },
+    {
+      "name": "Jerry Cook",
+      "targetId": "Jerry Cook",
+      "trackCount": 1,
+      "tracks": [
+        "17103"
+      ]
+    },
+    {
+      "name": "Bob Newman",
+      "targetId": "Bob Newman",
+      "trackCount": 1,
+      "tracks": [
+        "17103"
+      ]
+    },
+    {
+      "name": "Lou Stein",
+      "targetId": "Lou Stein",
+      "trackCount": 1,
+      "tracks": [
+        "17103"
+      ]
+    },
+    {
+      "name": "Milt Hinton",
+      "targetId": "Milt Hinton",
+      "trackCount": 1,
+      "tracks": [
+        "17103"
+      ]
+    },
+    {
+      "name": "Jo Jones",
+      "targetId": "Jo Jones",
+      "trackCount": 2,
+      "tracks": [
+        "17103",
+        "17117"
+      ]
+    },
+    {
+      "name": "Woody Herman",
+      "targetId": "Woody Herman",
+      "trackCount": 2,
+      "tracks": [
+        "17103",
+        "17164"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Al Porcino",
+      "targetId": "Al Porcino",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Eddie Bert",
+      "targetId": "Eddie Bert",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Ollie Wilson",
+      "targetId": "Ollie Wilson",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Bart Varsalona",
+      "targetId": "Bart Varsalona",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Lenny Hambro",
+      "targetId": "Lenny Hambro",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Charlie Kennedy",
+      "targetId": "Charlie Kennedy",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Flip Phillips",
+      "targetId": "Flip Phillips",
+      "trackCount": 3,
+      "tracks": [
+        "17117",
+        "17138",
+        "17164"
+      ]
+    },
+    {
+      "name": "Pete Mondello",
+      "targetId": "Pete Mondello",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Ralph Burns",
+      "targetId": "Ralph Burns",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Ray Brown",
+      "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
+      "targetId": "Ray Brown (jazz bassist)",
+      "trackCount": 1,
+      "tracks": [
+        "17117"
+      ]
+    },
+    {
+      "name": "Nat King Cole",
+      "targetId": "Nat King Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17138"
+      ]
+    },
+    {
+      "name": "Buddy Rich",
+      "targetId": "Buddy Rich",
+      "trackCount": 1,
+      "tracks": [
+        "17138"
+      ]
+    },
+    {
+      "name": "Sonny Berman",
+      "targetId": "Sonny Berman",
+      "trackCount": 1,
+      "tracks": [
+        "17164"
+      ]
+    },
+    {
+      "name": "Shorty Rogers",
+      "targetId": "Shorty Rogers",
+      "trackCount": 1,
+      "tracks": [
+        "17164"
+      ]
+    },
+    {
+      "name": "Red Norvo",
+      "targetId": "Red Norvo",
+      "trackCount": 1,
+      "tracks": [
+        "17164"
+      ]
+    },
+    {
+      "name": "Tony Aless",
+      "targetId": "Tony Aless",
+      "trackCount": 1,
+      "tracks": [
+        "17164"
+      ]
+    },
+    {
+      "name": "Chubby Jackson",
+      "targetId": "Chubby Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "17164"
+      ]
+    },
+    {
+      "name": "Don Lamond",
+      "targetId": "Don Lamond",
+      "trackCount": 1,
+      "tracks": [
+        "17164"
+      ]
+    },
+    {
+      "name": "John LaPorta",
+      "targetId": "John LaPorta",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Lee Konitz",
+      "targetId": "Lee Konitz",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Serge Chaloff",
+      "targetId": "Serge Chaloff",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Terry Gibbs",
+      "targetId": "Terry Gibbs",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "George Shearing",
+      "targetId": "George Shearing",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Max Roach",
+      "targetId": "Max Roach",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Benny Goodman",
-  "trackCount": 4,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "5440",
@@ -83,6 +83,106 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17086",
+      "names": [
+        "I Wished On The Moon"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 7501"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Teddy Wilson And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17089",
+      "names": [
+        "Pennies From Heaven"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Brunswick 7789"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Teddy Wilson And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17186",
+      "names": [
+        "AC-DC Current"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 3"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17303",
+      "names": [
+        "Chloe"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 3"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17306",
+      "names": [
+        "If Dreams Come True"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Performance Recordings 1937-1938 Vol. 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Goodman And His Orchestra"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -105,9 +205,10 @@
     {
       "name": "Roy Eldridge",
       "targetId": "Roy Eldridge",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "5440"
+        "5440",
+        "17086"
       ]
     },
     {
@@ -153,9 +254,11 @@
     {
       "name": "Gene Krupa",
       "targetId": "Gene Krupa",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "5923"
+        "5923",
+        "17303",
+        "17306"
       ]
     },
     {
@@ -258,6 +361,230 @@
       "tracks": [
         "16561",
         "16562"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 2,
+      "tracks": [
+        "17086",
+        "17089"
+      ]
+    },
+    {
+      "name": "Teddy Wilson",
+      "targetId": "Teddy Wilson",
+      "trackCount": 2,
+      "tracks": [
+        "17086",
+        "17089"
+      ]
+    },
+    {
+      "name": "John Trueheart",
+      "targetId": "John Trueheart",
+      "trackCount": 1,
+      "tracks": [
+        "17086"
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "targetId": "John Kirby",
+      "trackCount": 2,
+      "tracks": [
+        "17086",
+        "17089"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 2,
+      "tracks": [
+        "17086",
+        "17089"
+      ]
+    },
+    {
+      "name": "Billie Holiday",
+      "targetId": "Billie Holiday",
+      "trackCount": 2,
+      "tracks": [
+        "17086",
+        "17089"
+      ]
+    },
+    {
+      "name": "Jonah Jones",
+      "targetId": "Jonah Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17089"
+      ]
+    },
+    {
+      "name": "Allen Reuss",
+      "targetId": "Allen Reuss",
+      "trackCount": 3,
+      "tracks": [
+        "17089",
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Lionel Hampton",
+      "targetId": "Lionel Hampton",
+      "trackCount": 1,
+      "tracks": [
+        "17186"
+      ]
+    },
+    {
+      "name": "Fletcher Henderson",
+      "targetId": "Fletcher Henderson",
+      "trackCount": 1,
+      "tracks": [
+        "17186"
+      ]
+    },
+    {
+      "name": "Charlie Christian",
+      "targetId": "Charlie Christian",
+      "trackCount": 1,
+      "tracks": [
+        "17186"
+      ]
+    },
+    {
+      "name": "Artie Bernstein",
+      "targetId": "Artie Bernstein",
+      "trackCount": 1,
+      "tracks": [
+        "17186"
+      ]
+    },
+    {
+      "name": "Nick Fatool",
+      "targetId": "Nick Fatool",
+      "trackCount": 1,
+      "tracks": [
+        "17186"
+      ]
+    },
+    {
+      "name": "Ziggy Elman",
+      "targetId": "Ziggy Elman",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Chris Griffin",
+      "targetId": "Chris Griffin",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Harry James",
+      "targetId": "Harry James",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Red Ballard",
+      "targetId": "Red Ballard",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Murray McEachern",
+      "targetId": "Murray McEachern",
+      "trackCount": 1,
+      "tracks": [
+        "17303"
+      ]
+    },
+    {
+      "name": "George Koenig",
+      "targetId": "George Koenig",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Hymie Shertzer",
+      "targetId": "Hymie Shertzer",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Vido Musso",
+      "targetId": "Vido Musso",
+      "trackCount": 1,
+      "tracks": [
+        "17303"
+      ]
+    },
+    {
+      "name": "Art Rollini",
+      "targetId": "Art Rollini",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Jess Stacy",
+      "targetId": "Jess Stacy",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Harry Goodman",
+      "targetId": "Harry Goodman",
+      "trackCount": 2,
+      "tracks": [
+        "17303",
+        "17306"
+      ]
+    },
+    {
+      "name": "Vernon Brown",
+      "targetId": "Vernon Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17306"
+      ]
+    },
+    {
+      "name": "Babe Russin",
+      "targetId": "Babe Russin",
+      "trackCount": 1,
+      "tracks": [
+        "17306"
       ]
     }
   ]

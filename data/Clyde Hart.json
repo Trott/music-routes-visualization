@@ -1,6 +1,6 @@
 {
   "source": "Clyde Hart",
-  "trackCount": 4,
+  "trackCount": 11,
   "tracks": [
     {
       "_id": "2438",
@@ -101,6 +101,146 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17009",
+      "names": [
+        "Riffin' And Jivin'"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Riffin' And Jivin' / Worried And Blue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Don Byas' Swing Shifters"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17010",
+      "names": [
+        "Savoy Jam Party Part 2"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Savoy Jam Party: The Savoy Sessions"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Don Byas' Swing Shifters"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17066",
+      "names": [
+        "Duke's Idea"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Associated Transcriptions, November 19, 1943"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "John Kirby and His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17125",
+      "names": [
+        "In The Hush Of The Night"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In The Hush Of The Night / Out To Lunch"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Walter Thomas And His All Stars"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17174",
+      "names": [
+        "Woody'n You"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Woody'n You / Rainbow Mist"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Coleman Hawkins And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17246",
+      "names": [
+        "Smack That Mess"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Joe Gregory - Smack That Mess / Shoot The Arrow To Me Cupid"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Clyde Hart's Hot Seven"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17310",
+      "names": [
+        "I Got What It Takes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Lips Blues / I Got What It Takes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Hot Lips Page Band"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -118,12 +258,13 @@
     {
       "name": "Tiny Grimes",
       "targetId": "Tiny Grimes",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "2438",
         "2439",
         "2440",
-        "2441"
+        "2441",
+        "17310"
       ]
     },
     {
@@ -146,6 +287,322 @@
         "2439",
         "2440",
         "2441"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 3,
+      "tracks": [
+        "17009",
+        "17010",
+        "17066"
+      ]
+    },
+    {
+      "name": "Don Byas",
+      "targetId": "Don Byas",
+      "trackCount": 4,
+      "tracks": [
+        "17009",
+        "17010",
+        "17174",
+        "17310"
+      ]
+    },
+    {
+      "name": "Slam Stewart",
+      "targetId": "Slam Stewart",
+      "trackCount": 2,
+      "tracks": [
+        "17009",
+        "17010"
+      ]
+    },
+    {
+      "name": "Jack Parker",
+      "targetId": "Jack Parker",
+      "trackCount": 3,
+      "tracks": [
+        "17009",
+        "17010",
+        "17310"
+      ]
+    },
+    {
+      "name": "Rudy Williams",
+      "targetId": "Rudy Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17010"
+      ]
+    },
+    {
+      "name": "Buster Bailey",
+      "targetId": "Buster Bailey",
+      "trackCount": 1,
+      "tracks": [
+        "17066"
+      ]
+    },
+    {
+      "name": "George Johnson",
+      "disambiguation": "Alto saxophonist with John Kirby",
+      "targetId": "George Johnson (saxophonist)",
+      "trackCount": 1,
+      "tracks": [
+        "17066"
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "targetId": "John Kirby",
+      "trackCount": 1,
+      "tracks": [
+        "17066"
+      ]
+    },
+    {
+      "name": "Bill Beason",
+      "targetId": "Bill Beason",
+      "trackCount": 1,
+      "tracks": [
+        "17066"
+      ]
+    },
+    {
+      "name": "Jonah Jones",
+      "targetId": "Jonah Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17125"
+      ]
+    },
+    {
+      "name": "Eddie Barefield",
+      "targetId": "Eddie Barefield",
+      "trackCount": 1,
+      "tracks": [
+        "17125"
+      ]
+    },
+    {
+      "name": "Hilton Jefferson",
+      "targetId": "Hilton Jefferson",
+      "trackCount": 1,
+      "tracks": [
+        "17125"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 2,
+      "tracks": [
+        "17125",
+        "17174"
+      ]
+    },
+    {
+      "name": "Walter \"Foots\" Thomas",
+      "targetId": "Walter \"Foots\" Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "17125"
+      ]
+    },
+    {
+      "name": "Milt Hinton",
+      "targetId": "Milt Hinton",
+      "trackCount": 1,
+      "tracks": [
+        "17125"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17125"
+      ]
+    },
+    {
+      "name": "Vic Coulsen",
+      "targetId": "Vic Coulsen",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "Dizzy Gillespie",
+      "targetId": "Dizzy Gillespie",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "Eddie Vanderveer",
+      "targetId": "Eddie Vanderveer",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "Leonard Lowry",
+      "targetId": "Leonard Lowry",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "Leo Parker",
+      "targetId": "Leo Parker",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "Ray Abrams",
+      "targetId": "Ray Abrams",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "Budd Johnson",
+      "targetId": "Budd Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "17174",
+        "17246"
+      ]
+    },
+    {
+      "name": "Oscar Pettiford",
+      "targetId": "Oscar Pettiford",
+      "trackCount": 2,
+      "tracks": [
+        "17174",
+        "17246"
+      ]
+    },
+    {
+      "name": "Max Roach",
+      "targetId": "Max Roach",
+      "trackCount": 1,
+      "tracks": [
+        "17174"
+      ]
+    },
+    {
+      "name": "\"Little\" Benny Harris",
+      "targetId": "\"Little\" Benny Harris",
+      "trackCount": 1,
+      "tracks": [
+        "17246"
+      ]
+    },
+    {
+      "name": "Herbie Fields",
+      "targetId": "Herbie Fields",
+      "trackCount": 1,
+      "tracks": [
+        "17246"
+      ]
+    },
+    {
+      "name": "Chuck Wayne",
+      "targetId": "Chuck Wayne",
+      "trackCount": 1,
+      "tracks": [
+        "17246"
+      ]
+    },
+    {
+      "name": "Denzil Best",
+      "targetId": "Denzil Best",
+      "trackCount": 1,
+      "tracks": [
+        "17246"
+      ]
+    },
+    {
+      "name": "Joe Gregory",
+      "targetId": "Joe Gregory",
+      "trackCount": 1,
+      "tracks": [
+        "17246"
+      ]
+    },
+    {
+      "name": "Jesse Brown",
+      "targetId": "Jesse Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Joe Keyes",
+      "targetId": "Joe Keyes",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Hot Lips Page",
+      "targetId": "Hot Lips Page",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Vic Dickenson",
+      "targetId": "Vic Dickenson",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Earl Bostic",
+      "targetId": "Earl Bostic",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Floyd \"Horsecollar\" Williams",
+      "targetId": "Floyd \"Horsecollar\" Williams",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Ike Quebec",
+      "targetId": "Ike Quebec",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
+      ]
+    },
+    {
+      "name": "Al Lucas",
+      "targetId": "Al Lucas",
+      "trackCount": 1,
+      "tracks": [
+        "17310"
       ]
     }
   ]

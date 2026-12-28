@@ -1,6 +1,6 @@
 {
   "source": "Barney Bigard",
-  "trackCount": 7,
+  "trackCount": 12,
   "tracks": [
     {
       "_id": "1631",
@@ -142,6 +142,106 @@
         {
           "names": [
             "Duke Ellington and His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17047",
+      "names": [
+        "Smilin' the Blues Away"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Victor V-38108"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jelly Roll Morton Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17129",
+      "names": [
+        "My Old Flame"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Limehouse Blues / My Old Flame"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Benny Morton's All Stars Featuring Webster & Bigard"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17176",
+      "names": [
+        "St. James Infirmary"
+      ],
+      "releases": [
+        {
+          "names": [
+            "St. James Infirmary / Shine"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jack Teagarden's Big Eight"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17236",
+      "names": [
+        "Rose Room"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Rose Room / Coquette"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Barney Bigard Quintet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17250",
+      "names": [
+        "Cherry"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Cherry / Diga Diga Doo"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rex Stewart's Big Seven"
           ]
         }
       ]
@@ -319,9 +419,11 @@
     {
       "name": "Rex Stewart",
       "targetId": "Rex Stewart",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1634"
+        "1634",
+        "17176",
+        "17250"
       ]
     },
     {
@@ -345,9 +447,10 @@
     {
       "name": "Lawrence Brown",
       "targetId": "Lawrence Brown",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "1634"
+        "1634",
+        "17250"
       ]
     },
     {
@@ -405,10 +508,13 @@
     },
     {
       "name": "Billy Taylor",
+      "disambiguation": "Bassist with Duke Ellington",
       "targetId": "Billy Taylor",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "1634"
+        "1634",
+        "17176",
+        "17236"
       ]
     },
     {
@@ -476,9 +582,10 @@
     {
       "name": "Jack Teagarden",
       "targetId": "Jack Teagarden",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "6101"
+        "6101",
+        "17176"
       ]
     },
     {
@@ -518,9 +625,119 @@
     {
       "name": "Wellman Braud",
       "targetId": "Wellman Braud",
+      "trackCount": 2,
+      "tracks": [
+        "15444",
+        "17250"
+      ]
+    },
+    {
+      "name": "Jelly Roll Morton",
+      "targetId": "Jelly Roll Morton",
       "trackCount": 1,
       "tracks": [
-        "15444"
+        "17047"
+      ]
+    },
+    {
+      "name": "Zutty Singleton",
+      "targetId": "Zutty Singleton",
+      "trackCount": 1,
+      "tracks": [
+        "17047"
+      ]
+    },
+    {
+      "name": "Benny Morton",
+      "targetId": "Benny Morton",
+      "trackCount": 1,
+      "tracks": [
+        "17129"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 2,
+      "tracks": [
+        "17129",
+        "17176"
+      ]
+    },
+    {
+      "name": "Sammy Benskin",
+      "targetId": "Sammy Benskin",
+      "trackCount": 1,
+      "tracks": [
+        "17129"
+      ]
+    },
+    {
+      "name": "Israel Crosby",
+      "targetId": "Israel Crosby",
+      "trackCount": 1,
+      "tracks": [
+        "17129"
+      ]
+    },
+    {
+      "name": "Eddie Dougherty",
+      "targetId": "Eddie Dougherty",
+      "trackCount": 1,
+      "tracks": [
+        "17129"
+      ]
+    },
+    {
+      "name": "Billy Kyle",
+      "targetId": "Billy Kyle",
+      "trackCount": 2,
+      "tracks": [
+        "17176",
+        "17250"
+      ]
+    },
+    {
+      "name": "Brick Fleagle",
+      "targetId": "Brick Fleagle",
+      "trackCount": 2,
+      "tracks": [
+        "17176",
+        "17250"
+      ]
+    },
+    {
+      "name": "Dave Tough",
+      "targetId": "Dave Tough",
+      "trackCount": 2,
+      "tracks": [
+        "17176",
+        "17250"
+      ]
+    },
+    {
+      "name": "Joe Thomas",
+      "disambiguation": "Trumpeter with Fletcher Henderson",
+      "targetId": "Joe Thomas (trumpeter)",
+      "trackCount": 1,
+      "tracks": [
+        "17236"
+      ]
+    },
+    {
+      "name": "Johnny Guarnieri",
+      "targetId": "Johnny Guarnieri",
+      "trackCount": 1,
+      "tracks": [
+        "17236"
+      ]
+    },
+    {
+      "name": "Cozy Cole",
+      "targetId": "Cozy Cole",
+      "trackCount": 1,
+      "tracks": [
+        "17236"
       ]
     }
   ]

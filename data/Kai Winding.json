@@ -1,6 +1,6 @@
 {
   "source": "Kai Winding",
-  "trackCount": 11,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "6103",
@@ -237,13 +237,133 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17022",
+      "names": [
+        "Swingin' On A Star"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Another Evening With Charlie Ventura And Mary Ann McCall"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Charlie Ventura And His Orchestra With Mary Ann McCall"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17114",
+      "names": [
+        "Bird House"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Gene Krupa Plays Gerry Mulligan Arrangements"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gene Krupa And His Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17140",
+      "names": [
+        "Sancho Panza"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sancho Panza / If I Could Be With You One Hour Tonight"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Sonny Stitt With Johnny Richards' Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17146",
+      "names": [
+        "Focus"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Tadd Dameron Big Ten & Royal Roost Jam"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tadd Dameron's Big Ten"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17172",
+      "names": [
+        "Sometimes I'm Happy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sarah Vaughan in the Land of Hi-Fi"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Sarah Vaughan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17225",
+      "names": [
+        "Early Spring"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Early Spring / Local 802 Blues"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Metronome All Stars"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Miles Davis",
       "targetId": "Miles Davis",
-      "trackCount": 7,
+      "trackCount": 9,
       "tracks": [
         "6103",
         "6104",
@@ -251,7 +371,9 @@
         "13130",
         "13131",
         "13132",
-        "13133"
+        "13133",
+        "17146",
+        "17225"
       ]
     },
     {
@@ -288,22 +410,24 @@
     {
       "name": "Max Roach",
       "targetId": "Max Roach",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "13130",
         "13131",
         "13132",
-        "13133"
+        "13133",
+        "17225"
       ]
     },
     {
       "name": "Eddie Safranski",
       "targetId": "Eddie Safranski",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17225"
       ]
     },
     {
@@ -329,11 +453,12 @@
     {
       "name": "Billy Bauer",
       "targetId": "Billy Bauer",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17225"
       ]
     },
     {
@@ -359,24 +484,26 @@
     {
       "name": "Charlie Ventura",
       "targetId": "Charlie Ventura",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "6103",
         "6104",
-        "6105"
+        "6105",
+        "17022"
       ]
     },
     {
       "name": "J.J. Johnson",
       "disambiguation": "Trombonist with Dizzy Gillespie and Miles Davis",
       "targetId": "J.J. Johnson",
-      "trackCount": 5,
+      "trackCount": 6,
       "tracks": [
         "6103",
         "6104",
         "6105",
         "15557",
-        "15559"
+        "15559",
+        "17172"
       ]
     },
     {
@@ -392,12 +519,13 @@
     {
       "name": "Lee Konitz",
       "targetId": "Lee Konitz",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "13130",
         "13131",
         "13132",
-        "13133"
+        "13133",
+        "17225"
       ]
     },
     {
@@ -745,6 +873,418 @@
       "trackCount": 1,
       "tracks": [
         "15576"
+      ]
+    },
+    {
+      "name": "Charlie Shavers",
+      "targetId": "Charlie Shavers",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Lenny Hambro",
+      "targetId": "Lenny Hambro",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Danny Bank",
+      "targetId": "Danny Bank",
+      "trackCount": 2,
+      "tracks": [
+        "17022",
+        "17114"
+      ]
+    },
+    {
+      "name": "Dave McKenna",
+      "targetId": "Dave McKenna",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Perry Lopez",
+      "targetId": "Perry Lopez",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Bob Carter",
+      "targetId": "Bob Carter",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Sonny Igoe",
+      "targetId": "Sonny Igoe",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Mary Ann McCall",
+      "targetId": "Mary Ann McCall",
+      "trackCount": 1,
+      "tracks": [
+        "17022"
+      ]
+    },
+    {
+      "name": "Al DeRisi",
+      "targetId": "Al DeRisi",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Ernie Royal",
+      "targetId": "Ernie Royal",
+      "trackCount": 2,
+      "tracks": [
+        "17114",
+        "17172"
+      ]
+    },
+    {
+      "name": "Doc Severinsen",
+      "targetId": "Doc Severinsen",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Al Stewart",
+      "targetId": "Al Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Eddie Bert",
+      "targetId": "Eddie Bert",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Billy Byers",
+      "targetId": "Billy Byers",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Jimmy Cleveland",
+      "targetId": "Jimmy Cleveland",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Sam Marowitz",
+      "targetId": "Sam Marowitz",
+      "trackCount": 2,
+      "tracks": [
+        "17114",
+        "17172"
+      ]
+    },
+    {
+      "name": "Phil Woods",
+      "targetId": "Phil Woods",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Frank Socolow",
+      "targetId": "Frank Socolow",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Eddie Wasserman",
+      "targetId": "Eddie Wasserman",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Hank Jones",
+      "targetId": "Hank Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Barry Galbraith",
+      "targetId": "Barry Galbraith",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Jimmy Gannon",
+      "targetId": "Jimmy Gannon",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Gene Krupa",
+      "targetId": "Gene Krupa",
+      "trackCount": 1,
+      "tracks": [
+        "17114"
+      ]
+    },
+    {
+      "name": "Don Elliott",
+      "targetId": "Don Elliott",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "Sonny Stitt",
+      "targetId": "Sonny Stitt",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "Sid Cooper",
+      "targetId": "Sid Cooper",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "George Berg",
+      "targetId": "George Berg",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "Horace Silver",
+      "targetId": "Horace Silver",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "Charles Mingus",
+      "targetId": "Charles Mingus",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "Don Lamond",
+      "targetId": "Don Lamond",
+      "trackCount": 1,
+      "tracks": [
+        "17140"
+      ]
+    },
+    {
+      "name": "Sahib Shihab",
+      "targetId": "Sahib Shihab",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Benjamin Lundy",
+      "targetId": "Benjamin Lundy",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Cecil Payne",
+      "targetId": "Cecil Payne",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Tadd Dameron",
+      "targetId": "Tadd Dameron",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "John Collins",
+      "disambiguation": "Guitarist with Nat King Cole",
+      "targetId": "John Collins (jazz guitarist)",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Curly Russell",
+      "targetId": "Curly Russell",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Kenny Clarke",
+      "targetId": "Kenny Clarke",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Carlos Vidal",
+      "targetId": "Carlos Vidal",
+      "trackCount": 1,
+      "tracks": [
+        "17146"
+      ]
+    },
+    {
+      "name": "Bernie Glow",
+      "targetId": "Bernie Glow",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Julian \"Cannonball\" Adderly",
+      "targetId": "Julian \"Cannonball\" Adderly",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Jerome Richardson",
+      "targetId": "Jerome Richardson",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Jimmy Jones",
+      "targetId": "Jimmy Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Turk Van Lake",
+      "targetId": "Turk Van Lake",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Joe Benjamin",
+      "targetId": "Joe Benjamin",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Roy Haynes",
+      "targetId": "Roy Haynes",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "Sarah Vaughan",
+      "targetId": "Sarah Vaughan",
+      "trackCount": 1,
+      "tracks": [
+        "17172"
+      ]
+    },
+    {
+      "name": "John LaPorta",
+      "targetId": "John LaPorta",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Stan Getz",
+      "targetId": "Stan Getz",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Serge Chaloff",
+      "targetId": "Serge Chaloff",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "Terry Gibbs",
+      "targetId": "Terry Gibbs",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
+      ]
+    },
+    {
+      "name": "George Shearing",
+      "targetId": "George Shearing",
+      "trackCount": 1,
+      "tracks": [
+        "17225"
       ]
     }
   ]

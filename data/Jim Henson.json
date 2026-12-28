@@ -1,6 +1,6 @@
 {
-  "source": "Kermit The Frog",
-  "trackCount": 2,
+  "source": "Jim Henson",
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "877",
@@ -45,6 +45,48 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17039",
+      "names": [
+        "Limbo: The Organized Mind"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Manhattan Research, Inc."
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raymond Scott"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17301",
+      "names": [
+        "Movin' Right Along"
+      ],
+      "url": "https://www.youtube.com/watch?v=MqP1lsPVnXE",
+      "embedUrl": "https://www.youtube.com/embed/MqP1lsPVnXE",
+      "releases": [
+        {
+          "names": [
+            "The Muppet Movie"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Kermit the Frog and Fozzie Bear"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -64,6 +106,22 @@
       "tracks": [
         "877",
         "878"
+      ]
+    },
+    {
+      "name": "Raymond Scott",
+      "targetId": "Raymond Scott",
+      "trackCount": 1,
+      "tracks": [
+        "17039"
+      ]
+    },
+    {
+      "name": "Frank Oz",
+      "targetId": "Frank Oz",
+      "trackCount": 1,
+      "tracks": [
+        "17301"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Oscar Peterson",
-  "trackCount": 28,
+  "trackCount": 39,
   "tracks": [
     {
       "_id": "2086",
@@ -637,6 +637,226 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "16984",
+      "names": [
+        "East Of The Sun"
+      ],
+      "releases": [
+        {
+          "names": [
+            "East Of The Sun / Solitude"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Billie Holiday And Her Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16988",
+      "names": [
+        "Jam Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Norman Granz' Jam Session #1"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Norman Granz' Jam Session"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16989",
+      "names": [
+        "Jam Session Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Norman Granz' Jazz At The Philharmonic Vol. 15"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jazz At The Philharmonic"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16990",
+      "names": [
+        "Nice Work If You Can Get It"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Astaire Story #2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Fred Astaire"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16991",
+      "names": [
+        "Cotton Tail"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Norman Granz' Jazz At The Philharmonic Hartford, 1953"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jam Session At Jazz At The Philharmonic"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "16992",
+      "names": [
+        "Cool Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Clef MG VOL.16"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jazz At The Philharmonic"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17126",
+      "names": [
+        "Perpetual Motion"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ralph Burns Among The JATPs"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ralph Burns Among The JATPs"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17143",
+      "names": [
+        "Stompin' At The Savoy"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Ella Fitzgerald at the Opera House"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ella Fitzgerald At JATP"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17153",
+      "names": [
+        "Flying Home"
+      ],
+      "releases": [
+        {
+          "names": [
+            "\"Return To Happiness\" Jazz At The Philharmonic, Yoyogi National Stadium, Tokyo, 1983"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ella Fitzgerald With The JATP All Stars At JATP"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17210",
+      "names": [
+        "Sunday"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sing And Swing With Buddy Rich"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Buddy Rich Ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17268",
+      "names": [
+        "Bric A Brac"
+      ],
+      "releases": [
+        {
+          "names": [
+            "This Is Ray Brown"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ray Brown Quintet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -709,9 +929,13 @@
     {
       "name": "Barney Kessel",
       "targetId": "Barney Kessel",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "2236"
+        "2236",
+        "16984",
+        "16988",
+        "16989",
+        "16990"
       ]
     },
     {
@@ -733,16 +957,18 @@
     {
       "name": "Ella Fitzgerald",
       "targetId": "Ella Fitzgerald",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9250"
+        "9250",
+        "17143",
+        "17153"
       ]
     },
     {
       "name": "Ray Brown",
       "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie",
       "targetId": "Ray Brown (jazz bassist)",
-      "trackCount": 21,
+      "trackCount": 31,
       "tracks": [
         "2236",
         "7085",
@@ -764,13 +990,23 @@
         "9246",
         "9247",
         "9248",
-        "9250"
+        "9250",
+        "16984",
+        "16988",
+        "16989",
+        "16990",
+        "16991",
+        "16992",
+        "17126",
+        "17143",
+        "17210",
+        "17268"
       ]
     },
     {
       "name": "Joe Pass",
       "targetId": "Joe Pass",
-      "trackCount": 16,
+      "trackCount": 17,
       "tracks": [
         "7085",
         "7086",
@@ -787,13 +1023,14 @@
         "7489",
         "7490",
         "7491",
-        "7492"
+        "7492",
+        "17153"
       ]
     },
     {
       "name": "Louie Bellson",
       "targetId": "Louie Bellson",
-      "trackCount": 10,
+      "trackCount": 12,
       "tracks": [
         "7085",
         "7086",
@@ -804,7 +1041,9 @@
         "7091",
         "7092",
         "7093",
-        "7094"
+        "7094",
+        "17126",
+        "17153"
       ]
     },
     {
@@ -1227,50 +1466,61 @@
     {
       "name": "Billie Holiday",
       "targetId": "Billie Holiday",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "2236",
         "7486",
-        "7497"
+        "7497",
+        "16984"
       ]
     },
     {
       "name": "Charlie Shavers",
       "targetId": "Charlie Shavers",
-      "trackCount": 2,
+      "trackCount": 8,
       "tracks": [
         "2236",
-        "7486"
+        "7486",
+        "16984",
+        "16988",
+        "16989",
+        "16990",
+        "16991",
+        "16992"
       ]
     },
     {
       "name": "Alvin Stoller",
       "targetId": "Alvin Stoller",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "2236"
+        "2236",
+        "16984",
+        "16990"
       ]
     },
     {
       "name": "Joe Newman",
       "targetId": "Joe Newman",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "7497"
+        "7497",
+        "17210"
       ]
     },
     {
       "name": "Freddie Green",
       "targetId": "Freddie Green",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "7497"
+        "7497",
+        "17210"
       ]
     },
     {
       "name": "Stan Getz",
       "targetId": "Stan Getz",
-      "trackCount": 7,
+      "trackCount": 8,
       "tracks": [
         "9242",
         "9243",
@@ -1278,7 +1528,8 @@
         "9245",
         "9246",
         "9247",
-        "9248"
+        "9248",
+        "17143"
       ]
     },
     {
@@ -1309,7 +1560,7 @@
     {
       "name": "Herb Ellis",
       "targetId": "Herb Ellis",
-      "trackCount": 9,
+      "trackCount": 13,
       "tracks": [
         "7486",
         "9242",
@@ -1319,20 +1570,25 @@
         "9246",
         "9247",
         "9248",
-        "9250"
+        "9250",
+        "16991",
+        "16992",
+        "17143",
+        "17268"
       ]
     },
     {
       "name": "Niels-Henning Orsted Pedersen",
       "targetId": "Niels-Henning Orsted Pedersen",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "7487",
         "7488",
         "7489",
         "7490",
         "7491",
-        "7492"
+        "7492",
+        "17153"
       ]
     },
     {
@@ -1354,9 +1610,316 @@
     {
       "name": "Buddy Rich",
       "targetId": "Buddy Rich",
+      "trackCount": 3,
+      "tracks": [
+        "9250",
+        "16989",
+        "17210"
+      ]
+    },
+    {
+      "name": "Flip Phillips",
+      "targetId": "Flip Phillips",
+      "trackCount": 8,
+      "tracks": [
+        "16984",
+        "16988",
+        "16989",
+        "16990",
+        "16991",
+        "16992",
+        "17126",
+        "17143"
+      ]
+    },
+    {
+      "name": "Benny Carter",
+      "targetId": "Benny Carter",
+      "trackCount": 4,
+      "tracks": [
+        "16988",
+        "16989",
+        "16991",
+        "16992"
+      ]
+    },
+    {
+      "name": "Johnny Hodges",
+      "targetId": "Johnny Hodges",
       "trackCount": 1,
       "tracks": [
-        "9250"
+        "16988"
+      ]
+    },
+    {
+      "name": "Charlie Parker",
+      "targetId": "Charlie Parker",
+      "trackCount": 1,
+      "tracks": [
+        "16988"
+      ]
+    },
+    {
+      "name": "Ben Webster",
+      "targetId": "Ben Webster",
+      "trackCount": 4,
+      "tracks": [
+        "16988",
+        "16991",
+        "16992",
+        "17210"
+      ]
+    },
+    {
+      "name": "J.C. Heard",
+      "targetId": "J.C. Heard",
+      "trackCount": 2,
+      "tracks": [
+        "16988",
+        "16992"
+      ]
+    },
+    {
+      "name": "Roy Eldridge",
+      "targetId": "Roy Eldridge",
+      "trackCount": 5,
+      "tracks": [
+        "16989",
+        "16991",
+        "16992",
+        "17126",
+        "17143"
+      ]
+    },
+    {
+      "name": "Lester Young",
+      "targetId": "Lester Young",
+      "trackCount": 3,
+      "tracks": [
+        "16989",
+        "16992",
+        "17143"
+      ]
+    },
+    {
+      "name": "Fred Astaire",
+      "targetId": "Fred Astaire",
+      "trackCount": 1,
+      "tracks": [
+        "16990"
+      ]
+    },
+    {
+      "name": "Bill Harris",
+      "targetId": "Bill Harris",
+      "trackCount": 3,
+      "tracks": [
+        "16991",
+        "16992",
+        "17126"
+      ]
+    },
+    {
+      "name": "Willie Smith",
+      "targetId": "Willie Smith",
+      "trackCount": 2,
+      "tracks": [
+        "16991",
+        "16992"
+      ]
+    },
+    {
+      "name": "Gene Krupa",
+      "targetId": "Gene Krupa",
+      "trackCount": 1,
+      "tracks": [
+        "16991"
+      ]
+    },
+    {
+      "name": "Al DeRisi",
+      "targetId": "Al DeRisi",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Bernie Glow",
+      "targetId": "Bernie Glow",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Lou Oles",
+      "targetId": "Lou Oles",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Al Porcino",
+      "targetId": "Al Porcino",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Jimmy Hamilton",
+      "targetId": "Jimmy Hamilton",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Sam Marowitz",
+      "targetId": "Sam Marowitz",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Hal McKusick",
+      "targetId": "Hal McKusick",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Al Cohn",
+      "targetId": "Al Cohn",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "Danny Bank",
+      "targetId": "Danny Bank",
+      "trackCount": 1,
+      "tracks": [
+        "17126"
+      ]
+    },
+    {
+      "name": "J.J. Johnson",
+      "disambiguation": "Trombonist with Dizzy Gillespie and Miles Davis",
+      "targetId": "J.J. Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "17143",
+        "17153"
+      ]
+    },
+    {
+      "name": "Sonny Stitt",
+      "targetId": "Sonny Stitt",
+      "trackCount": 1,
+      "tracks": [
+        "17143"
+      ]
+    },
+    {
+      "name": "Coleman Hawkins",
+      "targetId": "Coleman Hawkins",
+      "trackCount": 1,
+      "tracks": [
+        "17143"
+      ]
+    },
+    {
+      "name": "Illinois Jacquet",
+      "targetId": "Illinois Jacquet",
+      "trackCount": 1,
+      "tracks": [
+        "17143"
+      ]
+    },
+    {
+      "name": "Connie Kay",
+      "targetId": "Connie Kay",
+      "trackCount": 1,
+      "tracks": [
+        "17143"
+      ]
+    },
+    {
+      "name": "Harry \"Sweets\" Edison",
+      "targetId": "Harry \"Sweets\" Edison",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Clark Terry",
+      "targetId": "Clark Terry",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Al Grey",
+      "targetId": "Al Grey",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Eddie \"Lockjaw\" Davis",
+      "targetId": "Eddie \"Lockjaw\" Davis",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Zoot Sims",
+      "targetId": "Zoot Sims",
+      "trackCount": 1,
+      "tracks": [
+        "17153"
+      ]
+    },
+    {
+      "name": "Thad Jones",
+      "targetId": "Thad Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17210"
+      ]
+    },
+    {
+      "name": "Frank Wess",
+      "targetId": "Frank Wess",
+      "trackCount": 1,
+      "tracks": [
+        "17210"
+      ]
+    },
+    {
+      "name": "Jerome Richardson",
+      "targetId": "Jerome Richardson",
+      "trackCount": 1,
+      "tracks": [
+        "17268"
+      ]
+    },
+    {
+      "name": "Osie Johnson",
+      "targetId": "Osie Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17268"
       ]
     }
   ]
