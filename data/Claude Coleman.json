@@ -1,6 +1,6 @@
 {
   "source": "Claude Coleman",
-  "trackCount": 4,
+  "trackCount": 5,
   "tracks": [
     {
       "_id": "7656",
@@ -81,6 +81,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17381",
+      "names": [
+        "Prestidigitation"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live at Tonic"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Marco Benevento"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -103,9 +123,10 @@
     {
       "name": "Dave Dreiwitz",
       "targetId": "Dave Dreiwitz",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "7656"
+        "7656",
+        "17381"
       ]
     },
     {
@@ -141,6 +162,22 @@
       "trackCount": 1,
       "tracks": [
         "7666"
+      ]
+    },
+    {
+      "name": "Marco Benevento",
+      "targetId": "Marco Benevento",
+      "trackCount": 1,
+      "tracks": [
+        "17381"
+      ]
+    },
+    {
+      "name": "Steven Bernstein",
+      "targetId": "Steven Bernstein",
+      "trackCount": 1,
+      "tracks": [
+        "17381"
       ]
     }
   ]

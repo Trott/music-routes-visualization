@@ -1,6 +1,6 @@
 {
   "source": "Glen Velez",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "17376",
@@ -23,6 +23,28 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17384",
+      "names": [
+        "Bright Angel"
+      ],
+      "url": "https://paulwinter.bandcamp.com/track/bright-angel-4",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2036342045/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Morning Sun: Adventures with Oboe"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Paul McCandless with the Paul Winter Consort"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -38,17 +60,19 @@
       "name": "Paul Winter",
       "disambiguation": "Soprano saxophonist with the Paul Winter Consort",
       "targetId": "Paul Winter (saxophonist)",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "17376"
+        "17376",
+        "17384"
       ]
     },
     {
       "name": "Eugene Friesen",
       "targetId": "Eugene Friesen",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "17376"
+        "17376",
+        "17384"
       ]
     },
     {
@@ -57,6 +81,38 @@
       "trackCount": 1,
       "tracks": [
         "17376"
+      ]
+    },
+    {
+      "name": "Paul McCandless",
+      "targetId": "Paul McCandless",
+      "trackCount": 1,
+      "tracks": [
+        "17384"
+      ]
+    },
+    {
+      "name": "John Clark",
+      "targetId": "John Clark",
+      "trackCount": 1,
+      "tracks": [
+        "17384"
+      ]
+    },
+    {
+      "name": "Paul Halley",
+      "targetId": "Paul Halley",
+      "trackCount": 1,
+      "tracks": [
+        "17384"
+      ]
+    },
+    {
+      "name": "Oscar Castro-Neves",
+      "targetId": "Oscar Castro-Neves",
+      "trackCount": 1,
+      "tracks": [
+        "17384"
       ]
     }
   ]

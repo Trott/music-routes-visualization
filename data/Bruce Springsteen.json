@@ -1,6 +1,6 @@
 {
   "source": "Bruce Springsteen",
-  "trackCount": 42,
+  "trackCount": 44,
   "tracks": [
     {
       "_id": "18",
@@ -984,6 +984,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17379",
+      "names": [
+        "This Land Is Your Land"
+      ],
+      "url": "https://www.youtube.com/watch?v=pJ7nEg1s6qU",
+      "embedUrl": "https://www.youtube.com/embed/pJ7nEg1s6qU",
+      "releases": [
+        {
+          "names": [
+            "We Are One: The Obama Inaugural Celebration at the Lincoln Memorial"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Springsteen, Pete Seeger and Tao Rodríguez-Seeger"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17380",
+      "names": [
+        "Linda Paloma"
+      ],
+      "url": "https://www.youtube.com/watch?v=1kSCXcjw7ek",
+      "embedUrl": "https://www.youtube.com/embed/1kSCXcjw7ek",
+      "releases": [
+        {
+          "names": [
+            "Looking Into You: A Tribute to Jackson Browne"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bruce Springsteen and Patti Scialfa"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1779,10 +1823,11 @@
     {
       "name": "Patti Scialfa",
       "targetId": "Patti Scialfa",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "5588",
-        "5589"
+        "5589",
+        "17380"
       ]
     },
     {
@@ -1796,19 +1841,21 @@
     {
       "name": "Soozie Tyrell",
       "targetId": "Soozie Tyrell",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "5589"
+        "5589",
+        "17380"
       ]
     },
     {
       "name": "Nils Lofgren",
       "targetId": "Nils Lofgren",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "12686",
         "12687",
-        "12688"
+        "12688",
+        "17380"
       ]
     },
     {
@@ -1861,6 +1908,62 @@
       "tracks": [
         "13501",
         "13502"
+      ]
+    },
+    {
+      "name": "Pete Seeger",
+      "targetId": "Pete Seeger",
+      "trackCount": 1,
+      "tracks": [
+        "17379"
+      ]
+    },
+    {
+      "name": "Tao Rodríguez-Seeger",
+      "targetId": "Tao Rodríguez-Seeger",
+      "trackCount": 1,
+      "tracks": [
+        "17379"
+      ]
+    },
+    {
+      "name": "Steve Jordan",
+      "targetId": "Steve Jordan",
+      "trackCount": 1,
+      "tracks": [
+        "17380"
+      ]
+    },
+    {
+      "name": "Pedrito Martinez",
+      "targetId": "Pedrito Martinez",
+      "trackCount": 1,
+      "tracks": [
+        "17380"
+      ]
+    },
+    {
+      "name": "Ron Aniello",
+      "targetId": "Ron Aniello",
+      "trackCount": 1,
+      "tracks": [
+        "17380"
+      ]
+    },
+    {
+      "name": "Marc Ribot",
+      "targetId": "Marc Ribot",
+      "trackCount": 1,
+      "tracks": [
+        "17380"
+      ]
+    },
+    {
+      "name": "Curt Ramm",
+      "targetId": "Curt Ramm",
+      "trackCount": 1,
+      "tracks": [
+        "17380"
       ]
     }
   ]
