@@ -1,0 +1,82 @@
+{
+  "source": "Pat Bok",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "17351",
+      "names": [
+        "Slow Dance from Machu Picchu"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Turning Toward the Morning"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gordon Bok, Ann Mayo Muir, Ed Trickett"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17352",
+      "names": [
+        "Before They Close the Minstrel Show"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Telling Takes Me Home"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ed Trickett"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Gordon Bok",
+      "targetId": "Gordon Bok",
+      "trackCount": 2,
+      "tracks": [
+        "17351",
+        "17352"
+      ]
+    },
+    {
+      "name": "Ed Trickett",
+      "targetId": "Ed Trickett",
+      "trackCount": 2,
+      "tracks": [
+        "17351",
+        "17352"
+      ]
+    },
+    {
+      "name": "Ann Mayo Muir",
+      "targetId": "Ann Mayo Muir",
+      "trackCount": 1,
+      "tracks": [
+        "17351"
+      ]
+    },
+    {
+      "name": "Bob Coltman",
+      "targetId": "Bob Coltman",
+      "trackCount": 1,
+      "tracks": [
+        "17352"
+      ]
+    }
+  ]
+}
