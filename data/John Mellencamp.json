@@ -1,6 +1,6 @@
 {
   "source": "John Mellencamp",
-  "trackCount": 5,
+  "trackCount": 6,
   "tracks": [
     {
       "_id": "6879",
@@ -102,6 +102,28 @@
         {
           "names": [
             "Billy Joel"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17388",
+      "names": [
+        "This Land Is Your Land (Live)"
+      ],
+      "url": "https://www.youtube.com/watch?v=mt9jWoXmrLw",
+      "embedUrl": "https://www.youtube.com/embed/mt9jWoXmrLw",
+      "releases": [
+        {
+          "names": [
+            "Farm Aid 2013"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Pete Seeger"
           ]
         }
       ]
@@ -216,6 +238,39 @@
       "tracks": [
         "8772",
         "8773"
+      ]
+    },
+    {
+      "name": "Pete Seeger",
+      "targetId": "Pete Seeger",
+      "trackCount": 1,
+      "tracks": [
+        "17388"
+      ]
+    },
+    {
+      "name": "Willie Nelson",
+      "targetId": "Willie Nelson",
+      "trackCount": 1,
+      "tracks": [
+        "17388"
+      ]
+    },
+    {
+      "name": "Dave Matthews",
+      "disambiguation": "Recorded with Mike Doughty",
+      "targetId": "Dave Matthews",
+      "trackCount": 1,
+      "tracks": [
+        "17388"
+      ]
+    },
+    {
+      "name": "Neil Young",
+      "targetId": "Neil Young",
+      "trackCount": 1,
+      "tracks": [
+        "17388"
       ]
     }
   ]
