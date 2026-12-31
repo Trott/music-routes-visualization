@@ -1,6 +1,6 @@
 {
   "source": "Bill Stewart",
-  "trackCount": 17,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "13718",
@@ -375,6 +375,116 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17395",
+      "names": [
+        "JuJu"
+      ],
+      "url": "https://www.youtube.com/watch?v=0WYiVUZubC0",
+      "embedUrl": "https://www.youtube.com/embed/0WYiVUZubC0",
+      "releases": [
+        {
+          "names": [
+            "Nine Stories Wide"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jonathan Kreisberg"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17420",
+      "names": [
+        "A World Away"
+      ],
+      "url": "https://www.youtube.com/watch?v=D1fMlEz1wpk",
+      "embedUrl": "https://www.youtube.com/embed/D1fMlEz1wpk",
+      "releases": [
+        {
+          "names": [
+            "A World Away"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Walt Weiskopf Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17430",
+      "names": [
+        "Dig This!!"
+      ],
+      "url": "https://www.youtube.com/watch?v=cmPjXijd3DE",
+      "embedUrl": "https://www.youtube.com/embed/cmPjXijd3DE",
+      "releases": [
+        {
+          "names": [
+            "Dig This!!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Wycliffe Gordon"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17432",
+      "names": [
+        "Blues Nouveau"
+      ],
+      "url": "https://www.youtube.com/watch?v=Sr-DBZIMteI",
+      "embedUrl": "https://www.youtube.com/embed/Sr-DBZIMteI",
+      "releases": [
+        {
+          "names": [
+            "New Vistas"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jim Rotondi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17438",
+      "names": [
+        "Let Loose"
+      ],
+      "url": "https://peterbernstein.bandcamp.com/track/let-loose",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1978236106/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Let Loose"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -473,7 +583,7 @@
     {
       "name": "Larry Goldings",
       "targetId": "Larry Goldings",
-      "trackCount": 9,
+      "trackCount": 10,
       "tracks": [
         "13718",
         "13719",
@@ -483,7 +593,8 @@
         "13724",
         "13725",
         "13726",
-        "13727"
+        "13727",
+        "17420"
       ]
     },
     {
@@ -527,17 +638,95 @@
     {
       "name": "Peter Bernstein",
       "targetId": "Peter Bernstein",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "14742"
+        "14742",
+        "17420",
+        "17430",
+        "17432",
+        "17438"
       ]
     },
     {
       "name": "Larry Grenadier",
       "targetId": "Larry Grenadier",
+      "trackCount": 2,
+      "tracks": [
+        "14742",
+        "17395"
+      ]
+    },
+    {
+      "name": "Jonathan Kreisberg",
+      "targetId": "Jonathan Kreisberg",
       "trackCount": 1,
       "tracks": [
-        "14742"
+        "17395"
+      ]
+    },
+    {
+      "name": "Walt Weiskopf",
+      "targetId": "Walt Weiskopf",
+      "trackCount": 1,
+      "tracks": [
+        "17420"
+      ]
+    },
+    {
+      "name": "Wycliffe Gordon",
+      "targetId": "Wycliffe Gordon",
+      "trackCount": 1,
+      "tracks": [
+        "17430"
+      ]
+    },
+    {
+      "name": "Seamus Blake",
+      "targetId": "Seamus Blake",
+      "trackCount": 1,
+      "tracks": [
+        "17430"
+      ]
+    },
+    {
+      "name": "Sam Yahel",
+      "targetId": "Sam Yahel",
+      "trackCount": 2,
+      "tracks": [
+        "17430",
+        "17432"
+      ]
+    },
+    {
+      "name": "Jim Rotondi",
+      "targetId": "Jim Rotondi",
+      "trackCount": 1,
+      "tracks": [
+        "17432"
+      ]
+    },
+    {
+      "name": "Chris Potter",
+      "targetId": "Chris Potter",
+      "trackCount": 1,
+      "tracks": [
+        "17432"
+      ]
+    },
+    {
+      "name": "Gerald Clayton",
+      "targetId": "Gerald Clayton",
+      "trackCount": 1,
+      "tracks": [
+        "17438"
+      ]
+    },
+    {
+      "name": "Doug Weiss",
+      "targetId": "Doug Weiss",
+      "trackCount": 1,
+      "tracks": [
+        "17438"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Sam Yahel",
-  "trackCount": 4,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "12650",
@@ -89,6 +89,116 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17429",
+      "names": [
+        "Invitation"
+      ],
+      "url": "https://www.youtube.com/watch?v=dGohf1Z9gfs",
+      "embedUrl": "https://www.youtube.com/embed/dGohf1Z9gfs",
+      "releases": [
+        {
+          "names": [
+            "Soul Proprietor"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ralph Bowen"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17430",
+      "names": [
+        "Dig This!!"
+      ],
+      "url": "https://www.youtube.com/watch?v=cmPjXijd3DE",
+      "embedUrl": "https://www.youtube.com/embed/cmPjXijd3DE",
+      "releases": [
+        {
+          "names": [
+            "Dig This!!"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Wycliffe Gordon"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17431",
+      "names": [
+        "Awakening Part 1 & 2"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZxoxzutBcFM",
+      "embedUrl": "https://www.youtube.com/embed/ZxoxzutBcFM",
+      "releases": [
+        {
+          "names": [
+            "Awakening"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ryan Kisor"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17432",
+      "names": [
+        "Blues Nouveau"
+      ],
+      "url": "https://www.youtube.com/watch?v=Sr-DBZIMteI",
+      "embedUrl": "https://www.youtube.com/embed/Sr-DBZIMteI",
+      "releases": [
+        {
+          "names": [
+            "New Vistas"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jim Rotondi"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17435",
+      "names": [
+        "Step Lightly"
+      ],
+      "url": "https://www.youtube.com/watch?v=QzDKnOMOWXU",
+      "embedUrl": "https://www.youtube.com/embed/QzDKnOMOWXU",
+      "releases": [
+        {
+          "names": [
+            "Five"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ralph Bowen"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -105,10 +215,11 @@
     {
       "name": "Brian Blade",
       "targetId": "Brian Blade",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "12650",
-        "14357"
+        "14357",
+        "17429"
       ]
     },
     {
@@ -186,6 +297,109 @@
       "trackCount": 1,
       "tracks": [
         "14357"
+      ]
+    },
+    {
+      "name": "Peter Bernstein",
+      "targetId": "Peter Bernstein",
+      "trackCount": 5,
+      "tracks": [
+        "17429",
+        "17430",
+        "17431",
+        "17432",
+        "17435"
+      ]
+    },
+    {
+      "name": "Ralph Bowen",
+      "targetId": "Ralph Bowen",
+      "trackCount": 2,
+      "tracks": [
+        "17429",
+        "17435"
+      ]
+    },
+    {
+      "name": "John Swana",
+      "targetId": "John Swana",
+      "trackCount": 2,
+      "tracks": [
+        "17429",
+        "17435"
+      ]
+    },
+    {
+      "name": "Wycliffe Gordon",
+      "targetId": "Wycliffe Gordon",
+      "trackCount": 1,
+      "tracks": [
+        "17430"
+      ]
+    },
+    {
+      "name": "Seamus Blake",
+      "targetId": "Seamus Blake",
+      "trackCount": 1,
+      "tracks": [
+        "17430"
+      ]
+    },
+    {
+      "name": "Bill Stewart",
+      "targetId": "Bill Stewart",
+      "trackCount": 2,
+      "tracks": [
+        "17430",
+        "17432"
+      ]
+    },
+    {
+      "name": "Ryan Kisor",
+      "targetId": "Ryan Kisor",
+      "trackCount": 1,
+      "tracks": [
+        "17431"
+      ]
+    },
+    {
+      "name": "Grant Stewart",
+      "targetId": "Grant Stewart",
+      "trackCount": 1,
+      "tracks": [
+        "17431"
+      ]
+    },
+    {
+      "name": "Willie Jones III",
+      "targetId": "Willie Jones III",
+      "trackCount": 1,
+      "tracks": [
+        "17431"
+      ]
+    },
+    {
+      "name": "Jim Rotondi",
+      "targetId": "Jim Rotondi",
+      "trackCount": 1,
+      "tracks": [
+        "17432"
+      ]
+    },
+    {
+      "name": "Chris Potter",
+      "targetId": "Chris Potter",
+      "trackCount": 1,
+      "tracks": [
+        "17432"
+      ]
+    },
+    {
+      "name": "Dana Hall",
+      "targetId": "Dana Hall",
+      "trackCount": 1,
+      "tracks": [
+        "17435"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Brian Blade",
-  "trackCount": 20,
+  "trackCount": 22,
   "tracks": [
     {
       "_id": "5346",
@@ -446,6 +446,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17429",
+      "names": [
+        "Invitation"
+      ],
+      "url": "https://www.youtube.com/watch?v=dGohf1Z9gfs",
+      "embedUrl": "https://www.youtube.com/embed/dGohf1Z9gfs",
+      "releases": [
+        {
+          "names": [
+            "Soul Proprietor"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ralph Bowen"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17446",
+      "names": [
+        "Home Fries"
+      ],
+      "url": "https://www.youtube.com/watch?v=Gh4VAYC_zT4",
+      "embedUrl": "https://www.youtube.com/embed/Gh4VAYC_zT4",
+      "releases": [
+        {
+          "names": [
+            "Freedom in the Groove"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Joshua Redman"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -652,10 +696,11 @@
     {
       "name": "Sam Yahel",
       "targetId": "Sam Yahel",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "12650",
-        "14357"
+        "14357",
+        "17429"
       ]
     },
     {
@@ -685,11 +730,12 @@
     {
       "name": "Joshua Redman",
       "targetId": "Joshua Redman",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "14357",
         "14723",
-        "14724"
+        "14724",
+        "17446"
       ]
     },
     {
@@ -960,6 +1006,47 @@
       "trackCount": 1,
       "tracks": [
         "14729"
+      ]
+    },
+    {
+      "name": "Peter Bernstein",
+      "targetId": "Peter Bernstein",
+      "trackCount": 2,
+      "tracks": [
+        "17429",
+        "17446"
+      ]
+    },
+    {
+      "name": "Ralph Bowen",
+      "targetId": "Ralph Bowen",
+      "trackCount": 1,
+      "tracks": [
+        "17429"
+      ]
+    },
+    {
+      "name": "John Swana",
+      "targetId": "John Swana",
+      "trackCount": 1,
+      "tracks": [
+        "17429"
+      ]
+    },
+    {
+      "name": "Peter Martin",
+      "targetId": "Peter Martin",
+      "trackCount": 1,
+      "tracks": [
+        "17446"
+      ]
+    },
+    {
+      "name": "Christopher Thomas",
+      "targetId": "Christopher Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "17446"
       ]
     }
   ]

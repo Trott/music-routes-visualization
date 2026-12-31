@@ -1,6 +1,6 @@
 {
   "source": "Larry Goldings",
-  "trackCount": 23,
+  "trackCount": 25,
   "tracks": [
     {
       "_id": "13580",
@@ -512,6 +512,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17420",
+      "names": [
+        "A World Away"
+      ],
+      "url": "https://www.youtube.com/watch?v=D1fMlEz1wpk",
+      "embedUrl": "https://www.youtube.com/embed/D1fMlEz1wpk",
+      "releases": [
+        {
+          "names": [
+            "A World Away"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Walt Weiskopf Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17423",
+      "names": [
+        "Brain Dance"
+      ],
+      "url": "https://www.youtube.com/watch?v=RtzH3L0_e24",
+      "embedUrl": "https://www.youtube.com/embed/RtzH3L0_e24",
+      "releases": [
+        {
+          "names": [
+            "Brain Dance"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -675,7 +719,7 @@
     {
       "name": "Bill Stewart",
       "targetId": "Bill Stewart",
-      "trackCount": 9,
+      "trackCount": 10,
       "tracks": [
         "13718",
         "13719",
@@ -685,7 +729,8 @@
         "13724",
         "13725",
         "13726",
-        "13727"
+        "13727",
+        "17420"
       ]
     },
     {
@@ -948,6 +993,47 @@
       "trackCount": 1,
       "tracks": [
         "15869"
+      ]
+    },
+    {
+      "name": "Peter Bernstein",
+      "targetId": "Peter Bernstein",
+      "trackCount": 2,
+      "tracks": [
+        "17420",
+        "17423"
+      ]
+    },
+    {
+      "name": "Walt Weiskopf",
+      "targetId": "Walt Weiskopf",
+      "trackCount": 1,
+      "tracks": [
+        "17420"
+      ]
+    },
+    {
+      "name": "Eric Alexander",
+      "targetId": "Eric Alexander",
+      "trackCount": 1,
+      "tracks": [
+        "17423"
+      ]
+    },
+    {
+      "name": "Steve Davis",
+      "targetId": "Steve Davis",
+      "trackCount": 1,
+      "tracks": [
+        "17423"
+      ]
+    },
+    {
+      "name": "Billy Drummond",
+      "targetId": "Billy Drummond",
+      "trackCount": 1,
+      "tracks": [
+        "17423"
       ]
     }
   ]

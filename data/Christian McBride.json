@@ -1,6 +1,6 @@
 {
   "source": "Christian McBride",
-  "trackCount": 17,
+  "trackCount": 19,
   "tracks": [
     {
       "_id": "13383",
@@ -376,6 +376,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17418",
+      "names": [
+        "Blues For Bulgaria"
+      ],
+      "url": "https://www.youtube.com/watch?v=hWUS7sRjh70",
+      "embedUrl": "https://www.youtube.com/embed/hWUS7sRjh70",
+      "releases": [
+        {
+          "names": [
+            "Signs Of Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17449",
+      "names": [
+        "Snowbound"
+      ],
+      "url": "https://www.youtube.com/watch?v=qNiKYV8SMoE",
+      "embedUrl": "https://www.youtube.com/embed/qNiKYV8SMoE",
+      "releases": [
+        {
+          "names": [
+            "Christmas in New York"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Renée Fleming"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -727,11 +771,12 @@
     {
       "name": "Brad Mehldau",
       "targetId": "Brad Mehldau",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "14715",
         "14723",
-        "14725"
+        "14725",
+        "17418"
       ]
     },
     {
@@ -951,6 +996,55 @@
       "trackCount": 1,
       "tracks": [
         "16369"
+      ]
+    },
+    {
+      "name": "Peter Bernstein",
+      "targetId": "Peter Bernstein",
+      "trackCount": 2,
+      "tracks": [
+        "17418",
+        "17449"
+      ]
+    },
+    {
+      "name": "Gregory Hutchinson",
+      "targetId": "Gregory Hutchinson",
+      "trackCount": 1,
+      "tracks": [
+        "17418"
+      ]
+    },
+    {
+      "name": "Renée Fleming",
+      "targetId": "Renée Fleming",
+      "trackCount": 1,
+      "tracks": [
+        "17449"
+      ]
+    },
+    {
+      "name": "Kurt Elling",
+      "targetId": "Kurt Elling",
+      "trackCount": 1,
+      "tracks": [
+        "17449"
+      ]
+    },
+    {
+      "name": "Renee Rosnes",
+      "targetId": "Renee Rosnes",
+      "trackCount": 1,
+      "tracks": [
+        "17449"
+      ]
+    },
+    {
+      "name": "Carl Allen",
+      "targetId": "Carl Allen",
+      "trackCount": 1,
+      "tracks": [
+        "17449"
       ]
     }
   ]

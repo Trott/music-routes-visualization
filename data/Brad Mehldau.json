@@ -1,6 +1,6 @@
 {
   "source": "Brad Mehldau",
-  "trackCount": 39,
+  "trackCount": 42,
   "tracks": [
     {
       "_id": "9193",
@@ -891,6 +891,72 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17418",
+      "names": [
+        "Blues For Bulgaria"
+      ],
+      "url": "https://www.youtube.com/watch?v=hWUS7sRjh70",
+      "embedUrl": "https://www.youtube.com/embed/hWUS7sRjh70",
+      "releases": [
+        {
+          "names": [
+            "Signs Of Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein Quartet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17425",
+      "names": [
+        "Belief"
+      ],
+      "url": "https://www.youtube.com/watch?v=I3d4Y3IQnB0",
+      "embedUrl": "https://www.youtube.com/embed/I3d4Y3IQnB0",
+      "releases": [
+        {
+          "names": [
+            "Consenting Adults"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "M.T.B."
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17437",
+      "names": [
+        "Perpetual Pendulum"
+      ],
+      "url": "https://peterbernstein.bandcamp.com/track/perpetual-pendulum",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3918362570/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Better Angels"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -920,7 +986,7 @@
     {
       "name": "Larry Grenadier",
       "targetId": "Larry Grenadier",
-      "trackCount": 10,
+      "trackCount": 11,
       "tracks": [
         "9193",
         "14712",
@@ -931,7 +997,8 @@
         "14729",
         "14742",
         "14743",
-        "14745"
+        "14745",
+        "17425"
       ]
     },
     {
@@ -1517,11 +1584,12 @@
     {
       "name": "Christian McBride",
       "targetId": "Christian McBride",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "14715",
         "14723",
-        "14725"
+        "14725",
+        "17418"
       ]
     },
     {
@@ -1693,10 +1761,13 @@
     {
       "name": "Peter Bernstein",
       "targetId": "Peter Bernstein",
-      "trackCount": 2,
+      "trackCount": 5,
       "tracks": [
         "14722",
-        "14742"
+        "14742",
+        "17418",
+        "17425",
+        "17437"
       ]
     },
     {
@@ -1839,9 +1910,10 @@
     {
       "name": "Al Foster",
       "targetId": "Al Foster",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14726"
+        "14726",
+        "17437"
       ]
     },
     {
@@ -2115,6 +2187,38 @@
       "trackCount": 1,
       "tracks": [
         "14749"
+      ]
+    },
+    {
+      "name": "Gregory Hutchinson",
+      "targetId": "Gregory Hutchinson",
+      "trackCount": 1,
+      "tracks": [
+        "17418"
+      ]
+    },
+    {
+      "name": "Mark Turner",
+      "targetId": "Mark Turner",
+      "trackCount": 1,
+      "tracks": [
+        "17425"
+      ]
+    },
+    {
+      "name": "Leon Parker",
+      "targetId": "Leon Parker",
+      "trackCount": 1,
+      "tracks": [
+        "17425"
+      ]
+    },
+    {
+      "name": "Vicente Archer",
+      "targetId": "Vicente Archer",
+      "trackCount": 1,
+      "tracks": [
+        "17437"
       ]
     }
   ]

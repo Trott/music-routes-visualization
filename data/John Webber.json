@@ -1,6 +1,6 @@
 {
   "source": "John Webber",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "14722",
@@ -23,6 +23,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17443",
+      "names": [
+        "Do It Again"
+      ],
+      "url": "https://haroldmabern.bandcamp.com/track/do-it-again-feat-peter-bernstein",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3615330597/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Afro Blue"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Harold Mabern"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17457",
+      "names": [
+        "Vida Blue"
+      ],
+      "url": "https://www.youtube.com/watch?v=Fz66YLazDkA",
+      "embedUrl": "https://www.youtube.com/embed/Fz66YLazDkA",
+      "releases": [
+        {
+          "names": [
+            "Live at Smalls"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein Quartet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -37,17 +81,44 @@
     {
       "name": "Jimmy Cobb",
       "targetId": "Jimmy Cobb",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14722"
+        "14722",
+        "17457"
       ]
     },
     {
       "name": "Peter Bernstein",
       "targetId": "Peter Bernstein",
+      "trackCount": 3,
+      "tracks": [
+        "14722",
+        "17443",
+        "17457"
+      ]
+    },
+    {
+      "name": "Harold Mabern",
+      "targetId": "Harold Mabern",
       "trackCount": 1,
       "tracks": [
-        "14722"
+        "17443"
+      ]
+    },
+    {
+      "name": "Joe Farnsworth",
+      "targetId": "Joe Farnsworth",
+      "trackCount": 1,
+      "tracks": [
+        "17443"
+      ]
+    },
+    {
+      "name": "Richard Wyands",
+      "targetId": "Richard Wyands",
+      "trackCount": 1,
+      "tracks": [
+        "17457"
       ]
     }
   ]

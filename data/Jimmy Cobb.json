@@ -1,6 +1,6 @@
 {
   "source": "Jimmy Cobb",
-  "trackCount": 15,
+  "trackCount": 16,
   "tracks": [
     {
       "_id": "633",
@@ -325,6 +325,28 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17457",
+      "names": [
+        "Vida Blue"
+      ],
+      "url": "https://www.youtube.com/watch?v=Fz66YLazDkA",
+      "embedUrl": "https://www.youtube.com/embed/Fz66YLazDkA",
+      "releases": [
+        {
+          "names": [
+            "Live at Smalls"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Peter Bernstein Quartet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -568,17 +590,19 @@
     {
       "name": "Peter Bernstein",
       "targetId": "Peter Bernstein",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14722"
+        "14722",
+        "17457"
       ]
     },
     {
       "name": "John Webber",
       "targetId": "John Webber",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14722"
+        "14722",
+        "17457"
       ]
     },
     {
@@ -757,6 +781,14 @@
       "trackCount": 1,
       "tracks": [
         "17160"
+      ]
+    },
+    {
+      "name": "Richard Wyands",
+      "targetId": "Richard Wyands",
+      "trackCount": 1,
+      "tracks": [
+        "17457"
       ]
     }
   ]
