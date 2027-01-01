@@ -1,6 +1,6 @@
 {
   "source": "Matt Brewer",
-  "trackCount": 2,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "13979",
@@ -55,6 +55,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17484",
+      "names": [
+        "Enchantment"
+      ],
+      "url": "https://tyshawn-sorey.bandcamp.com/track/enchantment",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=75030763/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Mesmerism"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Tyshawn Sorey"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17499",
+      "names": [
+        "Like a Flower Seeking the Sun"
+      ],
+      "url": "https://thefurybrooklyn.bandcamp.com/track/like-a-flower-seeking-the-sun-myron-walden",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1334566277/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Live In Brooklyn"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Fury"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -88,6 +132,39 @@
       "trackCount": 1,
       "tracks": [
         "14721"
+      ]
+    },
+    {
+      "name": "Tyshawn Sorey",
+      "targetId": "Tyshawn Sorey",
+      "trackCount": 2,
+      "tracks": [
+        "17484",
+        "17499"
+      ]
+    },
+    {
+      "name": "Aaron Diehl",
+      "targetId": "Aaron Diehl",
+      "trackCount": 1,
+      "tracks": [
+        "17484"
+      ]
+    },
+    {
+      "name": "Mark Turner",
+      "targetId": "Mark Turner",
+      "trackCount": 1,
+      "tracks": [
+        "17499"
+      ]
+    },
+    {
+      "name": "Lage Lund",
+      "targetId": "Lage Lund",
+      "trackCount": 1,
+      "tracks": [
+        "17499"
       ]
     }
   ]
