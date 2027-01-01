@@ -1,6 +1,6 @@
 {
   "source": "MF Doom",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "2070",
@@ -23,6 +23,33 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17706",
+      "names": [
+        "Gorilla Monsoon"
+      ],
+      "url": "https://www.youtube.com/watch?v=0lFf9YFQLkU",
+      "embedUrl": "https://www.youtube.com/embed/0lFf9YFQLkU",
+      "releases": [
+        {
+          "names": [
+            "WestSide Doom"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        },
+        {
+          "names": [
+            "MF DOOM"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -32,6 +59,14 @@
       "trackCount": 1,
       "tracks": [
         "2070"
+      ]
+    },
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 1,
+      "tracks": [
+        "17706"
       ]
     }
   ]

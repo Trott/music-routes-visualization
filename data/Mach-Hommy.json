@@ -1,0 +1,69 @@
+{
+  "source": "Mach-Hommy",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "17656",
+      "names": [
+        "Best Dressed Demons"
+      ],
+      "url": "https://www.youtube.com/watch?v=_8X5LmUkmdU",
+      "embedUrl": "https://www.youtube.com/embed/_8X5LmUkmdU",
+      "releases": [
+        {
+          "names": [
+            "Hitler Wears Hermes 8: Side B"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17664",
+      "names": [
+        "King City"
+      ],
+      "url": "https://www.youtube.com/watch?v=I8HP3JxtMbQ",
+      "embedUrl": "https://www.youtube.com/embed/I8HP3JxtMbQ",
+      "releases": [
+        {
+          "names": [
+            "Flygod"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 2,
+      "tracks": [
+        "17656",
+        "17664"
+      ]
+    },
+    {
+      "name": "DJ Qbert",
+      "targetId": "DJ Qbert",
+      "trackCount": 1,
+      "tracks": [
+        "17664"
+      ]
+    }
+  ]
+}

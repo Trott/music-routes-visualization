@@ -1,6 +1,6 @@
 {
   "source": "Raekwon",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "6132",
@@ -20,6 +20,63 @@
         {
           "names": [
             "Wu-Tang Clan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17644",
+      "names": [
+        "Science Class"
+      ],
+      "url": "https://music.apple.com/us/song/1651514520",
+      "releases": [
+        {
+          "names": [
+            "10"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17704",
+      "names": [
+        "Wild Corsicans"
+      ],
+      "url": "https://music.apple.com/us/song/1833978180",
+      "releases": [
+        {
+          "names": [
+            "The Emperor's New Clothes"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Raekwon"
+          ]
+        },
+        {
+          "names": [
+            "Conway the Machine"
+          ]
+        },
+        {
+          "names": [
+            "Benny the Butcher"
+          ]
+        },
+        {
+          "names": [
+            "Westside Gunn"
           ]
         }
       ]
@@ -93,9 +150,51 @@
     {
       "name": "Ghostface Killah",
       "targetId": "Ghostface Killah",
+      "trackCount": 2,
+      "tracks": [
+        "6132",
+        "17644"
+      ]
+    },
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 2,
+      "tracks": [
+        "17644",
+        "17704"
+      ]
+    },
+    {
+      "name": "Busta Rhymes",
+      "targetId": "Busta Rhymes",
       "trackCount": 1,
       "tracks": [
-        "6132"
+        "17644"
+      ]
+    },
+    {
+      "name": "Stove God Cooks",
+      "targetId": "Stove God Cooks",
+      "trackCount": 1,
+      "tracks": [
+        "17644"
+      ]
+    },
+    {
+      "name": "Benny the Butcher",
+      "targetId": "Benny the Butcher",
+      "trackCount": 1,
+      "tracks": [
+        "17704"
+      ]
+    },
+    {
+      "name": "Conway the Machine",
+      "targetId": "Conway the Machine",
+      "trackCount": 1,
+      "tracks": [
+        "17704"
       ]
     }
   ]

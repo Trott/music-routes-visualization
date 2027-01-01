@@ -1,0 +1,76 @@
+{
+  "source": "Cartier A. Williams",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "17641",
+      "names": [
+        "LE Djoliba"
+      ],
+      "url": "https://music.apple.com/us/song/1506521928",
+      "releases": [
+        {
+          "names": [
+            "Pray for Paris"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17647",
+      "names": [
+        "Mamas PrimeTime"
+      ],
+      "url": "https://www.youtube.com/watch?v=B1dFwXD5sKM",
+      "embedUrl": "https://www.youtube.com/embed/B1dFwXD5sKM",
+      "releases": [
+        {
+          "names": [
+            "And Then You Pray For Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 2,
+      "tracks": [
+        "17641",
+        "17647"
+      ]
+    },
+    {
+      "name": "JID",
+      "targetId": "JID",
+      "trackCount": 1,
+      "tracks": [
+        "17647"
+      ]
+    },
+    {
+      "name": "Conway the Machine",
+      "targetId": "Conway the Machine",
+      "trackCount": 1,
+      "tracks": [
+        "17647"
+      ]
+    }
+  ]
+}

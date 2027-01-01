@@ -1,6 +1,6 @@
 {
   "source": "El-P",
-  "trackCount": 2,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "9940",
@@ -45,6 +45,28 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17645",
+      "names": [
+        "Switches On Everything"
+      ],
+      "url": "https://www.youtube.com/watch?v=jQtYu1Exxws",
+      "embedUrl": "https://www.youtube.com/embed/jQtYu1Exxws",
+      "releases": [
+        {
+          "names": [
+            "10"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -55,6 +77,30 @@
       "tracks": [
         "9940",
         "9942"
+      ]
+    },
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 1,
+      "tracks": [
+        "17645"
+      ]
+    },
+    {
+      "name": "Killer Mike",
+      "targetId": "Killer Mike",
+      "trackCount": 1,
+      "tracks": [
+        "17645"
+      ]
+    },
+    {
+      "name": "Stove God Cooks",
+      "targetId": "Stove God Cooks",
+      "trackCount": 1,
+      "tracks": [
+        "17645"
       ]
     }
   ]

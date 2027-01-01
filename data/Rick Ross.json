@@ -1,6 +1,6 @@
 {
   "source": "Rick Ross",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "6061",
@@ -23,6 +23,49 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17648",
+      "names": [
+        "DunnHill"
+      ],
+      "url": "https://music.apple.com/us/song/1708507818",
+      "releases": [
+        {
+          "names": [
+            "And Then You Pray For Me"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17703",
+      "names": [
+        "350"
+      ],
+      "url": "https://www.youtube.com/watch?v=oTZ1QxpHgy0",
+      "embedUrl": "https://www.youtube.com/embed/oTZ1QxpHgy0",
+      "releases": [
+        {
+          "names": [
+            "I'm Really Like That"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "DJ Drama"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -40,6 +83,31 @@
       "trackCount": 1,
       "tracks": [
         "6061"
+      ]
+    },
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 2,
+      "tracks": [
+        "17648",
+        "17703"
+      ]
+    },
+    {
+      "name": "Lule",
+      "targetId": "Lule",
+      "trackCount": 1,
+      "tracks": [
+        "17703"
+      ]
+    },
+    {
+      "name": "DJ Drama",
+      "targetId": "DJ Drama",
+      "trackCount": 1,
+      "tracks": [
+        "17703"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "source": "Ghostface Killah",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "6132",
@@ -20,6 +20,27 @@
         {
           "names": [
             "Wu-Tang Clan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17644",
+      "names": [
+        "Science Class"
+      ],
+      "url": "https://music.apple.com/us/song/1651514520",
+      "releases": [
+        {
+          "names": [
+            "10"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
           ]
         }
       ]
@@ -93,9 +114,34 @@
     {
       "name": "Raekwon",
       "targetId": "Raekwon",
+      "trackCount": 2,
+      "tracks": [
+        "6132",
+        "17644"
+      ]
+    },
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
       "trackCount": 1,
       "tracks": [
-        "6132"
+        "17644"
+      ]
+    },
+    {
+      "name": "Busta Rhymes",
+      "targetId": "Busta Rhymes",
+      "trackCount": 1,
+      "tracks": [
+        "17644"
+      ]
+    },
+    {
+      "name": "Stove God Cooks",
+      "targetId": "Stove God Cooks",
+      "trackCount": 1,
+      "tracks": [
+        "17644"
       ]
     }
   ]

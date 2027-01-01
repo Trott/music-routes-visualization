@@ -1,0 +1,77 @@
+{
+  "source": "2 Chainz",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "17657",
+      "names": [
+        "Forest Lawn"
+      ],
+      "url": "https://www.youtube.com/watch?v=jqyl4Y78yXs",
+      "embedUrl": "https://www.youtube.com/embed/jqyl4Y78yXs",
+      "releases": [
+        {
+          "names": [
+            "Hitler Wears Hermes 8: Side B"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17700",
+      "names": [
+        "Strong"
+      ],
+      "url": "https://www.youtube.com/watch?v=5xyrpR_n_Gw",
+      "embedUrl": "https://www.youtube.com/embed/5xyrpR_n_Gw",
+      "releases": [
+        {
+          "names": [
+            "Playaz Only Live Once"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "2 Chainz"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 2,
+      "tracks": [
+        "17657",
+        "17700"
+      ]
+    },
+    {
+      "name": "Armani Caesar",
+      "targetId": "Armani Caesar",
+      "trackCount": 1,
+      "tracks": [
+        "17657"
+      ]
+    },
+    {
+      "name": "Macy Gray",
+      "targetId": "Macy Gray",
+      "trackCount": 1,
+      "tracks": [
+        "17700"
+      ]
+    }
+  ]
+}

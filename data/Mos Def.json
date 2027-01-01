@@ -1,6 +1,6 @@
 {
   "source": "Mos Def",
-  "trackCount": 1,
+  "trackCount": 2,
   "tracks": [
     {
       "_id": "6767",
@@ -23,6 +23,28 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17643",
+      "names": [
+        "Peppas"
+      ],
+      "url": "https://www.youtube.com/watch?v=u2aM9sb5bUM",
+      "embedUrl": "https://www.youtube.com/embed/u2aM9sb5bUM",
+      "releases": [
+        {
+          "names": [
+            "10"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Westside Gunn"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -40,6 +62,22 @@
       "trackCount": 1,
       "tracks": [
         "6767"
+      ]
+    },
+    {
+      "name": "Westside Gunn",
+      "targetId": "Westside Gunn",
+      "trackCount": 1,
+      "tracks": [
+        "17643"
+      ]
+    },
+    {
+      "name": "Talib Kweli",
+      "targetId": "Talib Kweli",
+      "trackCount": 1,
+      "tracks": [
+        "17643"
       ]
     }
   ]
