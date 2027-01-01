@@ -1,6 +1,6 @@
 {
   "source": "Chaka Khan",
-  "trackCount": 4,
+  "trackCount": 8,
   "tracks": [
     {
       "_id": "4067",
@@ -94,6 +94,94 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17535",
+      "names": [
+        "Higher Love"
+      ],
+      "url": "https://www.youtube.com/watch?v=PagMEUbbBcs",
+      "embedUrl": "https://www.youtube.com/embed/PagMEUbbBcs",
+      "releases": [
+        {
+          "names": [
+            "Back in the High Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Steve Winwood"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17541",
+      "names": [
+        "Masterjam"
+      ],
+      "url": "https://www.youtube.com/watch?v=lHnPJtVZPGQ",
+      "embedUrl": "https://www.youtube.com/embed/lHnPJtVZPGQ",
+      "releases": [
+        {
+          "names": [
+            "Masterjam"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rufus & Chaka Khan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17543",
+      "names": [
+        "Through the Fire"
+      ],
+      "url": "https://www.youtube.com/watch?v=TmtkLP_jcEI",
+      "embedUrl": "https://www.youtube.com/embed/TmtkLP_jcEI",
+      "releases": [
+        {
+          "names": [
+            "I Feel for You"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Chaka Khan"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17558",
+      "names": [
+        "Ain't Nobody"
+      ],
+      "url": "https://www.youtube.com/watch?v=uBnISf3Rjx8",
+      "embedUrl": "https://www.youtube.com/embed/uBnISf3Rjx8",
+      "releases": [
+        {
+          "names": [
+            "Stompin' at the Savoy"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rufus & Chaka Khan"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -124,10 +212,11 @@
     {
       "name": "Larry Williams",
       "targetId": "Larry Williams",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4067",
-        "4071"
+        "4071",
+        "17541"
       ]
     },
     {
@@ -166,9 +255,13 @@
     {
       "name": "John \"J. R.\" Robinson",
       "targetId": "John \"J. R.\" Robinson",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "4067"
+        "4067",
+        "17535",
+        "17541",
+        "17543",
+        "17558"
       ]
     },
     {
@@ -198,37 +291,41 @@
     {
       "name": "Jerry Hey",
       "targetId": "Jerry Hey",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4067",
-        "4071"
+        "4071",
+        "17541"
       ]
     },
     {
       "name": "Kim Hutchcroft",
       "targetId": "Kim Hutchcroft",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4067",
-        "4071"
+        "4071",
+        "17541"
       ]
     },
     {
       "name": "Gary Grant",
       "targetId": "Gary Grant",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4067",
-        "4071"
+        "4071",
+        "17541"
       ]
     },
     {
       "name": "Bill Reichenbach",
       "targetId": "Bill Reichenbach",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "4067",
-        "4071"
+        "4071",
+        "17541"
       ]
     },
     {
@@ -627,6 +724,196 @@
       "trackCount": 1,
       "tracks": [
         "16501"
+      ]
+    },
+    {
+      "name": "Steve Winwood",
+      "targetId": "Steve Winwood",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Andrew Thomas",
+      "targetId": "Andrew Thomas",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Philippe Saisse",
+      "targetId": "Philippe Saisse",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Nile Rodgers",
+      "targetId": "Nile Rodgers",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Eddie Martinez",
+      "disambiguation": "Guitarist on Steve Winwood’s Higher Love",
+      "targetId": "Eddie Martinez",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Carol Steele",
+      "targetId": "Carol Steele",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Jimmy Bralower",
+      "targetId": "Jimmy Bralower",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "David Frank",
+      "targetId": "David Frank",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Tony Maiden",
+      "targetId": "Tony Maiden",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Kevin Murphy",
+      "targetId": "Kevin Murphy",
+      "trackCount": 2,
+      "tracks": [
+        "17541",
+        "17558"
+      ]
+    },
+    {
+      "name": "Bobby Watson",
+      "targetId": "Bobby Watson",
+      "trackCount": 2,
+      "tracks": [
+        "17541",
+        "17558"
+      ]
+    },
+    {
+      "name": "David \"Hawk\" Wolinski",
+      "targetId": "David \"Hawk\" Wolinski",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Lew McCreary",
+      "targetId": "Lew McCreary",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Louis Johnson",
+      "targetId": "Louis Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "George Johnson",
+      "disambiguation": "Recorded with the Brothers Johnson",
+      "targetId": "George Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Richard Heath",
+      "targetId": "Richard Heath",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Larry Hall",
+      "disambiguation": "Recorded with Ray Charles and Buddy Rich",
+      "targetId": "Larry Hall",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Sid Sharp",
+      "targetId": "Sid Sharp",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "David Foster",
+      "targetId": "David Foster",
+      "trackCount": 1,
+      "tracks": [
+        "17543"
+      ]
+    },
+    {
+      "name": "Marcus Ryle",
+      "targetId": "Marcus Ryle",
+      "trackCount": 1,
+      "tracks": [
+        "17543"
+      ]
+    },
+    {
+      "name": "Michael Landau",
+      "targetId": "Michael Landau",
+      "trackCount": 1,
+      "tracks": [
+        "17543"
+      ]
+    },
+    {
+      "name": "Nathan East",
+      "targetId": "Nathan East",
+      "trackCount": 1,
+      "tracks": [
+        "17543"
+      ]
+    },
+    {
+      "name": "David Williams",
+      "disambiguation": "American session guitarist with Michael Jackson",
+      "targetId": "David Williams (American session guitarist)",
+      "trackCount": 1,
+      "tracks": [
+        "17558"
       ]
     }
   ]

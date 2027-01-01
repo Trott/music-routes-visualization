@@ -1,6 +1,6 @@
 {
   "source": "Nile Rodgers",
-  "trackCount": 18,
+  "trackCount": 21,
   "tracks": [
     {
       "_id": "2027",
@@ -387,6 +387,72 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17535",
+      "names": [
+        "Higher Love"
+      ],
+      "url": "https://www.youtube.com/watch?v=PagMEUbbBcs",
+      "embedUrl": "https://www.youtube.com/embed/PagMEUbbBcs",
+      "releases": [
+        {
+          "names": [
+            "Back in the High Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Steve Winwood"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17538",
+      "names": [
+        "Wake Me Up on Judgment Day"
+      ],
+      "url": "https://www.youtube.com/watch?v=74KMNJ1VsJU",
+      "embedUrl": "https://www.youtube.com/embed/74KMNJ1VsJU",
+      "releases": [
+        {
+          "names": [
+            "Back in the High Life"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Steve Winwood"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17554",
+      "names": [
+        "Give Life Back to Music"
+      ],
+      "url": "https://www.youtube.com/watch?v=zKSsP2084nU",
+      "embedUrl": "https://www.youtube.com/embed/zKSsP2084nU",
+      "releases": [
+        {
+          "names": [
+            "Random Access Memories"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Daft Punk"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -726,14 +792,15 @@
     {
       "name": "Philippe Saisse",
       "targetId": "Philippe Saisse",
-      "trackCount": 6,
+      "trackCount": 7,
       "tracks": [
         "6734",
         "6739",
         "6740",
         "6741",
         "6742",
-        "6743"
+        "6743",
+        "17535"
       ]
     },
     {
@@ -854,17 +921,19 @@
     {
       "name": "Thomas Bangalter",
       "targetId": "Thomas Bangalter",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "16815"
+        "16815",
+        "17554"
       ]
     },
     {
       "name": "Guy-Manuel de Homem-Christo",
       "targetId": "Guy-Manuel de Homem-Christo",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "16815"
+        "16815",
+        "17554"
       ]
     },
     {
@@ -878,17 +947,164 @@
     {
       "name": "Nathan East",
       "targetId": "Nathan East",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "16815"
+        "16815",
+        "17554"
       ]
     },
     {
       "name": "John \"J. R.\" Robinson",
       "targetId": "John \"J. R.\" Robinson",
+      "trackCount": 4,
+      "tracks": [
+        "16815",
+        "17535",
+        "17538",
+        "17554"
+      ]
+    },
+    {
+      "name": "Steve Winwood",
+      "targetId": "Steve Winwood",
+      "trackCount": 2,
+      "tracks": [
+        "17535",
+        "17538"
+      ]
+    },
+    {
+      "name": "Andrew Thomas",
+      "targetId": "Andrew Thomas",
+      "trackCount": 2,
+      "tracks": [
+        "17535",
+        "17538"
+      ]
+    },
+    {
+      "name": "Eddie Martinez",
+      "disambiguation": "Guitarist on Steve Winwood’s Higher Love",
+      "targetId": "Eddie Martinez",
       "trackCount": 1,
       "tracks": [
-        "16815"
+        "17535"
+      ]
+    },
+    {
+      "name": "Carol Steele",
+      "targetId": "Carol Steele",
+      "trackCount": 2,
+      "tracks": [
+        "17535",
+        "17538"
+      ]
+    },
+    {
+      "name": "Jimmy Bralower",
+      "targetId": "Jimmy Bralower",
+      "trackCount": 2,
+      "tracks": [
+        "17535",
+        "17538"
+      ]
+    },
+    {
+      "name": "David Frank",
+      "targetId": "David Frank",
+      "trackCount": 2,
+      "tracks": [
+        "17535",
+        "17538"
+      ]
+    },
+    {
+      "name": "Chaka Khan",
+      "targetId": "Chaka Khan",
+      "trackCount": 1,
+      "tracks": [
+        "17535"
+      ]
+    },
+    {
+      "name": "Robert Kilgore",
+      "targetId": "Robert Kilgore",
+      "trackCount": 1,
+      "tracks": [
+        "17538"
+      ]
+    },
+    {
+      "name": "Ira Siegel",
+      "targetId": "Ira Siegel",
+      "trackCount": 1,
+      "tracks": [
+        "17538"
+      ]
+    },
+    {
+      "name": "Jocelyn Brown",
+      "targetId": "Jocelyn Brown",
+      "trackCount": 1,
+      "tracks": [
+        "17538"
+      ]
+    },
+    {
+      "name": "Connie Harvey",
+      "targetId": "Connie Harvey",
+      "trackCount": 1,
+      "tracks": [
+        "17538"
+      ]
+    },
+    {
+      "name": "Mark Stevens",
+      "targetId": "Mark Stevens",
+      "trackCount": 1,
+      "tracks": [
+        "17538"
+      ]
+    },
+    {
+      "name": "Quinn",
+      "disambiguation": "Percussionist on Daft Punk’s Random Access Memories",
+      "targetId": "Quinn",
+      "trackCount": 1,
+      "tracks": [
+        "17554"
+      ]
+    },
+    {
+      "name": "Paul Jackson, Jr.",
+      "targetId": "Paul Jackson, Jr.",
+      "trackCount": 1,
+      "tracks": [
+        "17554"
+      ]
+    },
+    {
+      "name": "Greg Leisz",
+      "targetId": "Greg Leisz",
+      "trackCount": 1,
+      "tracks": [
+        "17554"
+      ]
+    },
+    {
+      "name": "Chris Caswell",
+      "targetId": "Chris Caswell",
+      "trackCount": 1,
+      "tracks": [
+        "17554"
+      ]
+    },
+    {
+      "name": "Gonzales",
+      "targetId": "Gonzales",
+      "trackCount": 1,
+      "tracks": [
+        "17554"
       ]
     }
   ]

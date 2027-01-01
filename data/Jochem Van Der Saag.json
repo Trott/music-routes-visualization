@@ -1,6 +1,6 @@
 {
   "source": "Jochem Van Der Saag",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "14730",
@@ -28,6 +28,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17544",
+      "names": [
+        "Stand by Me"
+      ],
+      "url": "https://www.youtube.com/watch?v=zRafBMo9t_A",
+      "embedUrl": "https://www.youtube.com/embed/zRafBMo9t_A",
+      "releases": [
+        {
+          "names": [
+            "Soul"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Seal"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17551",
+      "names": [
+        "Perfidia"
+      ],
+      "url": "https://www.youtube.com/watch?v=fFGtYfnGveM",
+      "embedUrl": "https://www.youtube.com/embed/fFGtYfnGveM",
+      "releases": [
+        {
+          "names": [
+            "Pasión"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Andrea Bocelli"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -51,9 +95,11 @@
     {
       "name": "David Foster",
       "targetId": "David Foster",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "14730"
+        "14730",
+        "17544",
+        "17551"
       ]
     },
     {
@@ -188,9 +234,10 @@
     {
       "name": "Rafael Padilla",
       "targetId": "Rafael Padilla",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "14730"
+        "14730",
+        "17551"
       ]
     },
     {
@@ -367,6 +414,55 @@
       "trackCount": 1,
       "tracks": [
         "14730"
+      ]
+    },
+    {
+      "name": "John \"J. R.\" Robinson",
+      "targetId": "John \"J. R.\" Robinson",
+      "trackCount": 2,
+      "tracks": [
+        "17544",
+        "17551"
+      ]
+    },
+    {
+      "name": "Seal",
+      "targetId": "Seal",
+      "trackCount": 1,
+      "tracks": [
+        "17544"
+      ]
+    },
+    {
+      "name": "Dean Parks",
+      "targetId": "Dean Parks",
+      "trackCount": 1,
+      "tracks": [
+        "17544"
+      ]
+    },
+    {
+      "name": "Andrea Bocelli",
+      "targetId": "Andrea Bocelli",
+      "trackCount": 1,
+      "tracks": [
+        "17551"
+      ]
+    },
+    {
+      "name": "Ramon Stagnaro",
+      "targetId": "Ramon Stagnaro",
+      "trackCount": 1,
+      "tracks": [
+        "17551"
+      ]
+    },
+    {
+      "name": "Nathan East",
+      "targetId": "Nathan East",
+      "trackCount": 1,
+      "tracks": [
+        "17551"
       ]
     }
   ]

@@ -1,7 +1,29 @@
 {
   "source": "Louis Johnson",
-  "trackCount": 7,
+  "trackCount": 11,
   "tracks": [
+    {
+      "_id": "18",
+      "names": [
+        "We Are The World"
+      ],
+      "url": "https://open.spotify.com/track/3Z2tPWiNiIpg8UMMoowHIk",
+      "embedUrl": "https://open.spotify.com/embed/track/3Z2tPWiNiIpg8UMMoowHIk",
+      "releases": [
+        {
+          "names": [
+            "We Are The World"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "USA For Africa"
+          ]
+        }
+      ]
+    },
     {
       "_id": "3089",
       "names": [
@@ -155,6 +177,72 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17531",
+      "names": [
+        "The Dude"
+      ],
+      "url": "https://www.youtube.com/watch?v=qHDny3772ww",
+      "embedUrl": "https://www.youtube.com/embed/qHDny3772ww",
+      "releases": [
+        {
+          "names": [
+            "The Dude"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Quincy Jones"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17532",
+      "names": [
+        "Ai No Corrida"
+      ],
+      "url": "https://www.youtube.com/watch?v=NVTVheyDY4s",
+      "embedUrl": "https://www.youtube.com/embed/NVTVheyDY4s",
+      "releases": [
+        {
+          "names": [
+            "The Dude"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Quincy Jones"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17541",
+      "names": [
+        "Masterjam"
+      ],
+      "url": "https://www.youtube.com/watch?v=lHnPJtVZPGQ",
+      "embedUrl": "https://www.youtube.com/embed/lHnPJtVZPGQ",
+      "releases": [
+        {
+          "names": [
+            "Masterjam"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Rufus & Chaka Khan"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -167,13 +255,314 @@
       ]
     },
     {
+      "name": "Bob Dylan",
+      "targetId": "Bob Dylan",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
       "name": "Michael Jackson",
       "targetId": "Michael Jackson",
-      "trackCount": 3,
+      "trackCount": 5,
       "tracks": [
+        "18",
         "3649",
         "9008",
-        "9178"
+        "9178",
+        "17531"
+      ]
+    },
+    {
+      "name": "Lionel Richie",
+      "targetId": "Lionel Richie",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Bob Geldof",
+      "targetId": "Bob Geldof",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Dan Aykroyd",
+      "targetId": "Dan Aykroyd",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Harry Belafonte",
+      "targetId": "Harry Belafonte",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Lindsey Buckingham",
+      "targetId": "Lindsey Buckingham",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Kim Carnes",
+      "targetId": "Kim Carnes",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Ray Charles",
+      "targetId": "Ray Charles",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Sheila E.",
+      "targetId": "Sheila E.",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Daryl Hall",
+      "targetId": "Daryl Hall",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "James Ingram",
+      "targetId": "James Ingram",
+      "trackCount": 2,
+      "tracks": [
+        "18",
+        "17531"
+      ]
+    },
+    {
+      "name": "Jackie Jackson",
+      "disambiguation": "Singer with the Jackson 5",
+      "targetId": "Jackie Jackson (Jackson 5 singer)",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Marlon Jackson",
+      "targetId": "Marlon Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "LaToya Jackson",
+      "targetId": "LaToya Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Tito Jackson",
+      "targetId": "Tito Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Al Jarreau",
+      "targetId": "Al Jarreau",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Waylon Jennings",
+      "targetId": "Waylon Jennings",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Billy Joel",
+      "targetId": "Billy Joel",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Cyndi Lauper",
+      "targetId": "Cyndi Lauper",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Huey Lewis",
+      "targetId": "Huey Lewis",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Kenny Loggins",
+      "targetId": "Kenny Loggins",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Bette Midler",
+      "targetId": "Bette Midler",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Willie Nelson",
+      "targetId": "Willie Nelson",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "John Oates",
+      "targetId": "John Oates",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Jeffrey Osborne",
+      "targetId": "Jeffrey Osborne",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Steve Perry",
+      "targetId": "Steve Perry",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Anita Pointer",
+      "targetId": "Anita Pointer",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Ruth Pointer",
+      "targetId": "Ruth Pointer",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "June Pointer",
+      "targetId": "June Pointer",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Smokey Robinson",
+      "targetId": "Smokey Robinson",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Kenny Rogers",
+      "targetId": "Kenny Rogers",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Diana Ross",
+      "targetId": "Diana Ross",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Paul Simon",
+      "targetId": "Paul Simon",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Bruce Springsteen",
+      "targetId": "Bruce Springsteen",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Tina Turner",
+      "targetId": "Tina Turner",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Dionne Warwick",
+      "targetId": "Dionne Warwick",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Stevie Wonder",
+      "targetId": "Stevie Wonder",
+      "trackCount": 2,
+      "tracks": [
+        "18",
+        "17531"
       ]
     },
     {
@@ -187,25 +576,30 @@
     {
       "name": "Michael Boddicker",
       "targetId": "Michael Boddicker",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "3649"
+        "3649",
+        "18",
+        "17531"
       ]
     },
     {
       "name": "David Paich",
       "targetId": "David Paich",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9178"
+        "9178",
+        "18"
       ]
     },
     {
       "name": "Steve Lukather",
       "targetId": "Steve Lukather",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9178"
+        "9178",
+        "17531",
+        "17532"
       ]
     },
     {
@@ -229,46 +623,60 @@
     {
       "name": "Paulinho da Costa",
       "targetId": "Paulinho da Costa",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "3092",
         "6346",
-        "9008"
+        "9008",
+        "18",
+        "17531",
+        "17532"
       ]
     },
     {
       "name": "Larry Williams",
       "targetId": "Larry Williams",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9008"
+        "9008",
+        "17531",
+        "17541"
       ]
     },
     {
       "name": "Greg Phillinganes",
       "targetId": "Greg Phillinganes",
-      "trackCount": 3,
+      "trackCount": 6,
       "tracks": [
         "3649",
         "9008",
-        "9178"
+        "9178",
+        "18",
+        "17531",
+        "17532"
       ]
     },
     {
       "name": "John \"J. R.\" Robinson",
       "targetId": "John \"J. R.\" Robinson",
-      "trackCount": 2,
+      "trackCount": 6,
       "tracks": [
         "3089",
-        "9008"
+        "9008",
+        "18",
+        "17531",
+        "17532",
+        "17541"
       ]
     },
     {
       "name": "Ian Underwood",
       "targetId": "Ian Underwood",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "7614"
+        "7614",
+        "18",
+        "17532"
       ]
     },
     {
@@ -282,10 +690,11 @@
     {
       "name": "Herbie Hancock",
       "targetId": "Herbie Hancock",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "3089",
-        "3092"
+        "3092",
+        "17532"
       ]
     },
     {
@@ -307,17 +716,23 @@
     {
       "name": "Jerry Hey",
       "targetId": "Jerry Hey",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "9008"
+        "9008",
+        "17531",
+        "17532",
+        "17541"
       ]
     },
     {
       "name": "Kim Hutchcroft",
       "targetId": "Kim Hutchcroft",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "9008"
+        "9008",
+        "17531",
+        "17532",
+        "17541"
       ]
     },
     {
@@ -331,17 +746,20 @@
     {
       "name": "Gary Grant",
       "targetId": "Gary Grant",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "9008"
+        "9008",
+        "17541"
       ]
     },
     {
       "name": "Bill Reichenbach",
       "targetId": "Bill Reichenbach",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9008"
+        "9008",
+        "17532",
+        "17541"
       ]
     },
     {
@@ -379,9 +797,11 @@
     {
       "name": "James Gilstrap",
       "targetId": "James Gilstrap",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "7614"
+        "7614",
+        "17531",
+        "17532"
       ]
     },
     {
@@ -413,11 +833,12 @@
       "name": "George Johnson",
       "disambiguation": "Recorded with the Brothers Johnson",
       "targetId": "George Johnson",
-      "trackCount": 3,
+      "trackCount": 4,
       "tracks": [
         "3089",
         "3092",
-        "7614"
+        "7614",
+        "17541"
       ]
     },
     {
@@ -468,6 +889,15 @@
       "trackCount": 1,
       "tracks": [
         "9008"
+      ]
+    },
+    {
+      "name": "Randy Jackson",
+      "disambiguation": "Singer with the Jackson 5",
+      "targetId": "Randy Jackson (Jackson 5 singer)",
+      "trackCount": 1,
+      "tracks": [
+        "18"
       ]
     },
     {
@@ -532,6 +962,186 @@
       "trackCount": 1,
       "tracks": [
         "9178"
+      ]
+    },
+    {
+      "name": "John Barnes",
+      "targetId": "John Barnes",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Steve Porcaro",
+      "targetId": "Steve Porcaro",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Michael Omartian",
+      "targetId": "Michael Omartian",
+      "trackCount": 1,
+      "tracks": [
+        "18"
+      ]
+    },
+    {
+      "name": "Patti Austin",
+      "targetId": "Patti Austin",
+      "trackCount": 2,
+      "tracks": [
+        "17531",
+        "17532"
+      ]
+    },
+    {
+      "name": "Ernie Watts",
+      "targetId": "Ernie Watts",
+      "trackCount": 2,
+      "tracks": [
+        "17531",
+        "17532"
+      ]
+    },
+    {
+      "name": "Quincy Jones",
+      "targetId": "Quincy Jones",
+      "trackCount": 1,
+      "tracks": [
+        "17531"
+      ]
+    },
+    {
+      "name": "Lenny Castro",
+      "targetId": "Lenny Castro",
+      "trackCount": 1,
+      "tracks": [
+        "17531"
+      ]
+    },
+    {
+      "name": "LaLomie Washburn",
+      "targetId": "LaLomie Washburn",
+      "trackCount": 1,
+      "tracks": [
+        "17531"
+      ]
+    },
+    {
+      "name": "Syreeta Wright",
+      "targetId": "Syreeta Wright",
+      "trackCount": 1,
+      "tracks": [
+        "17531"
+      ]
+    },
+    {
+      "name": "Charles May",
+      "targetId": "Charles May",
+      "trackCount": 1,
+      "tracks": [
+        "17532"
+      ]
+    },
+    {
+      "name": "Tom Bahler",
+      "targetId": "Tom Bahler",
+      "trackCount": 1,
+      "tracks": [
+        "17532"
+      ]
+    },
+    {
+      "name": "Chuck Findley",
+      "targetId": "Chuck Findley",
+      "trackCount": 1,
+      "tracks": [
+        "17532"
+      ]
+    },
+    {
+      "name": "Craig Huxley",
+      "targetId": "Craig Huxley",
+      "trackCount": 1,
+      "tracks": [
+        "17532"
+      ]
+    },
+    {
+      "name": "David \"Hawk\" Wolinski",
+      "targetId": "David \"Hawk\" Wolinski",
+      "trackCount": 2,
+      "tracks": [
+        "17532",
+        "17541"
+      ]
+    },
+    {
+      "name": "Chaka Khan",
+      "targetId": "Chaka Khan",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Tony Maiden",
+      "targetId": "Tony Maiden",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Kevin Murphy",
+      "targetId": "Kevin Murphy",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Bobby Watson",
+      "targetId": "Bobby Watson",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Lew McCreary",
+      "targetId": "Lew McCreary",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Richard Heath",
+      "targetId": "Richard Heath",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Larry Hall",
+      "disambiguation": "Recorded with Ray Charles and Buddy Rich",
+      "targetId": "Larry Hall",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
+      ]
+    },
+    {
+      "name": "Sid Sharp",
+      "targetId": "Sid Sharp",
+      "trackCount": 1,
+      "tracks": [
+        "17541"
       ]
     }
   ]

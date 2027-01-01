@@ -1,6 +1,6 @@
 {
   "source": "Dean Parks",
-  "trackCount": 26,
+  "trackCount": 28,
   "tracks": [
     {
       "_id": "123",
@@ -593,6 +593,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17544",
+      "names": [
+        "Stand by Me"
+      ],
+      "url": "https://www.youtube.com/watch?v=zRafBMo9t_A",
+      "embedUrl": "https://www.youtube.com/embed/zRafBMo9t_A",
+      "releases": [
+        {
+          "names": [
+            "Soul"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Seal"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "17552",
+      "names": [
+        "After Tonight"
+      ],
+      "url": "https://www.youtube.com/watch?v=27Sklzz0StI",
+      "embedUrl": "https://www.youtube.com/embed/27Sklzz0StI",
+      "releases": [
+        {
+          "names": [
+            "Rainbow"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mariah Carey"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1128,9 +1172,11 @@
     {
       "name": "David Foster",
       "targetId": "David Foster",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "9178"
+        "9178",
+        "17544",
+        "17552"
       ]
     },
     {
@@ -1521,6 +1567,48 @@
       "trackCount": 1,
       "tracks": [
         "16503"
+      ]
+    },
+    {
+      "name": "John \"J. R.\" Robinson",
+      "targetId": "John \"J. R.\" Robinson",
+      "trackCount": 3,
+      "tracks": [
+        "2082",
+        "17544",
+        "17552"
+      ]
+    },
+    {
+      "name": "Seal",
+      "targetId": "Seal",
+      "trackCount": 1,
+      "tracks": [
+        "17544"
+      ]
+    },
+    {
+      "name": "Jochem Van Der Saag",
+      "targetId": "Jochem Van Der Saag",
+      "trackCount": 1,
+      "tracks": [
+        "17544"
+      ]
+    },
+    {
+      "name": "Mariah Carey",
+      "targetId": "Mariah Carey",
+      "trackCount": 1,
+      "tracks": [
+        "17552"
+      ]
+    },
+    {
+      "name": "Felipe Elgueta",
+      "targetId": "Felipe Elgueta",
+      "trackCount": 1,
+      "tracks": [
+        "17552"
       ]
     }
   ]
