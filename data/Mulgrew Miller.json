@@ -1,6 +1,6 @@
 {
   "source": "Mulgrew Miller",
-  "trackCount": 4,
+  "trackCount": 7,
   "tracks": [
     {
       "_id": "15500",
@@ -82,6 +82,66 @@
         {
           "names": [
             "James Spaulding"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18069",
+      "names": [
+        "8/4 Beat"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Acoustic Masters II"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bobby Hutcherson, Craig Handy, Lenny White & Jerry Gonzalez"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18070",
+      "names": [
+        "Concrete Blues"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Acoustic Masters II"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bobby Hutcherson, Craig Handy, Lenny White & Jerry Gonzalez"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18071",
+      "names": [
+        "Pablo"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Acoustic Masters II"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Bobby Hutcherson, Craig Handy, Lenny White & Jerry Gonzalez"
           ]
         }
       ]
@@ -203,12 +263,15 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 4,
+      "trackCount": 7,
       "tracks": [
         "15500",
         "15547",
         "15595",
-        "15596"
+        "15596",
+        "18069",
+        "18070",
+        "18071"
       ]
     },
     {
@@ -239,9 +302,12 @@
     {
       "name": "Bobby Hutcherson",
       "targetId": "Bobby Hutcherson",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "15547"
+        "15547",
+        "18069",
+        "18070",
+        "18071"
       ]
     },
     {
@@ -306,6 +372,36 @@
       "trackCount": 1,
       "tracks": [
         "15596"
+      ]
+    },
+    {
+      "name": "Craig Handy",
+      "targetId": "Craig Handy",
+      "trackCount": 3,
+      "tracks": [
+        "18069",
+        "18070",
+        "18071"
+      ]
+    },
+    {
+      "name": "Jerry Gonzalez",
+      "targetId": "Jerry Gonzalez",
+      "trackCount": 3,
+      "tracks": [
+        "18069",
+        "18070",
+        "18071"
+      ]
+    },
+    {
+      "name": "Lenny White",
+      "targetId": "Lenny White",
+      "trackCount": 3,
+      "tracks": [
+        "18069",
+        "18070",
+        "18071"
       ]
     }
   ]

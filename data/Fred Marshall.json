@@ -1,6 +1,6 @@
 {
   "source": "Fred Marshall",
-  "trackCount": 3,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "15661",
@@ -68,6 +68,26 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "17892",
+      "names": [
+        "Watermelon Man"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Recorded in Person at the Trident"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jon Hendricks"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -92,10 +112,11 @@
     {
       "name": "Jerry Granelli",
       "targetId": "Jerry Granelli",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "15661",
-        "15680"
+        "15680",
+        "17892"
       ]
     },
     {
@@ -129,6 +150,30 @@
       "trackCount": 1,
       "tracks": [
         "15680"
+      ]
+    },
+    {
+      "name": "Noel Jewkes",
+      "targetId": "Noel Jewkes",
+      "trackCount": 1,
+      "tracks": [
+        "17892"
+      ]
+    },
+    {
+      "name": "Jon Hendricks",
+      "targetId": "Jon Hendricks",
+      "trackCount": 1,
+      "tracks": [
+        "17892"
+      ]
+    },
+    {
+      "name": "Flip Nuñez",
+      "targetId": "Flip Nuñez",
+      "trackCount": 1,
+      "tracks": [
+        "17892"
       ]
     }
   ]

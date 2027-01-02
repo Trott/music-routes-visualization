@@ -1,7 +1,7 @@
 {
   "source": "Dave Holland",
   "sourceDisambiguation": "British jazz bassist with Miles Davis",
-  "trackCount": 13,
+  "trackCount": 14,
   "tracks": [
     {
       "_id": "1161",
@@ -293,6 +293,28 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18096",
+      "names": [
+        "Thieves in the Temple"
+      ],
+      "url": "https://www.youtube.com/watch?v=JjnxsG8tp9s",
+      "embedUrl": "https://www.youtube.com/embed/JjnxsG8tp9s",
+      "releases": [
+        {
+          "names": [
+            "Live at Jazz à Vienne, July 10, 1996"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Herbie Hancock Quartet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -350,9 +372,10 @@
     {
       "name": "Herbie Hancock",
       "targetId": "Herbie Hancock",
-      "trackCount": 1,
+      "trackCount": 2,
       "tracks": [
-        "12832"
+        "12832",
+        "18096"
       ]
     },
     {
@@ -510,6 +533,22 @@
       "trackCount": 1,
       "tracks": [
         "12832"
+      ]
+    },
+    {
+      "name": "Craig Handy",
+      "targetId": "Craig Handy",
+      "trackCount": 1,
+      "tracks": [
+        "18096"
+      ]
+    },
+    {
+      "name": "Gene Jackson",
+      "targetId": "Gene Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "18096"
       ]
     }
   ]

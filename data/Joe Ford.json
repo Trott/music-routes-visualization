@@ -1,0 +1,105 @@
+{
+  "source": "Joe Ford",
+  "trackCount": 2,
+  "tracks": [
+    {
+      "_id": "18218",
+      "names": [
+        "Native Son"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Native Son"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Gerry Eastman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18280",
+      "names": [
+        "Peace"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Spirit Speaks"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Ed Cherry"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "name": "Dr. Lonnie Smith",
+      "targetId": "Dr. Lonnie Smith",
+      "trackCount": 2,
+      "tracks": [
+        "18218",
+        "18280"
+      ]
+    },
+    {
+      "name": "Frank Foster",
+      "targetId": "Frank Foster",
+      "trackCount": 1,
+      "tracks": [
+        "18218"
+      ]
+    },
+    {
+      "name": "Patience Higgins",
+      "targetId": "Patience Higgins",
+      "trackCount": 1,
+      "tracks": [
+        "18218"
+      ]
+    },
+    {
+      "name": "Gerry Eastman",
+      "targetId": "Gerry Eastman",
+      "trackCount": 1,
+      "tracks": [
+        "18218"
+      ]
+    },
+    {
+      "name": "Ed Cherry",
+      "targetId": "Ed Cherry",
+      "trackCount": 1,
+      "tracks": [
+        "18280"
+      ]
+    },
+    {
+      "name": "Nasheet Waits",
+      "targetId": "Nasheet Waits",
+      "trackCount": 1,
+      "tracks": [
+        "18280"
+      ]
+    },
+    {
+      "name": "Laird Jackson",
+      "targetId": "Laird Jackson",
+      "trackCount": 1,
+      "tracks": [
+        "18280"
+      ]
+    }
+  ]
+}

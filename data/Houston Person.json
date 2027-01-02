@@ -1,6 +1,6 @@
 {
   "source": "Houston Person",
-  "trackCount": 5,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "14118",
@@ -106,6 +106,86 @@
         {
           "names": [
             "Ron Carter Sextet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18208",
+      "names": [
+        "Eric's Gale"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In a Jazz Tradition"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Gale"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18209",
+      "names": [
+        "Bloomdido"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In a Jazz Tradition"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Gale"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18215",
+      "names": [
+        "Come on Down"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Come on Down"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Jimmy Ponder"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18216",
+      "names": [
+        "Cherokee"
+      ],
+      "releases": [
+        {
+          "names": [
+            "The Turbanator"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
           ]
         }
       ]
@@ -274,9 +354,11 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "15494"
+        "15494",
+        "18208",
+        "18209"
       ]
     },
     {
@@ -293,6 +375,76 @@
       "trackCount": 1,
       "tracks": [
         "15494"
+      ]
+    },
+    {
+      "name": "Dr. Lonnie Smith",
+      "targetId": "Dr. Lonnie Smith",
+      "trackCount": 4,
+      "tracks": [
+        "18208",
+        "18209",
+        "18215",
+        "18216"
+      ]
+    },
+    {
+      "name": "Eric Gale",
+      "targetId": "Eric Gale",
+      "trackCount": 2,
+      "tracks": [
+        "18208",
+        "18209"
+      ]
+    },
+    {
+      "name": "Grady Tate",
+      "targetId": "Grady Tate",
+      "trackCount": 2,
+      "tracks": [
+        "18208",
+        "18209"
+      ]
+    },
+    {
+      "name": "Jimmy Ponder",
+      "targetId": "Jimmy Ponder",
+      "trackCount": 2,
+      "tracks": [
+        "18215",
+        "18216"
+      ]
+    },
+    {
+      "name": "Winard Harper",
+      "targetId": "Winard Harper",
+      "trackCount": 1,
+      "tracks": [
+        "18215"
+      ]
+    },
+    {
+      "name": "Sammy Figueroa",
+      "targetId": "Sammy Figueroa",
+      "trackCount": 1,
+      "tracks": [
+        "18215"
+      ]
+    },
+    {
+      "name": "Buster Williams",
+      "targetId": "Buster Williams",
+      "trackCount": 1,
+      "tracks": [
+        "18216"
+      ]
+    },
+    {
+      "name": "Buddy Williams",
+      "targetId": "Buddy Williams",
+      "trackCount": 1,
+      "tracks": [
+        "18216"
       ]
     }
   ]

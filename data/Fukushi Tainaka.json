@@ -1,6 +1,6 @@
 {
   "source": "Fukushi Tainaka",
-  "trackCount": 2,
+  "trackCount": 9,
   "tracks": [
     {
       "_id": "17451",
@@ -45,16 +45,168 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18225",
+      "names": [
+        "What Now My Love"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sentimental Journey"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lou Donaldson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18226",
+      "names": [
+        "My Little Suede Shoes"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Sentimental Journey"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Lou Donaldson"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18323",
+      "names": [
+        "Too Damn Hot"
+      ],
+      "url": "https://music.apple.com/us/song/947709472",
+      "releases": [
+        {
+          "names": [
+            "Too Damn Hot"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18329",
+      "names": [
+        "The Whip"
+      ],
+      "url": "https://music.apple.com/us/song/947709474",
+      "releases": [
+        {
+          "names": [
+            "Too Damn Hot"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18331",
+      "names": [
+        "Silver Serenade"
+      ],
+      "url": "https://music.apple.com/us/song/947709476",
+      "releases": [
+        {
+          "names": [
+            "Too Damn Hot"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18340",
+      "names": [
+        "Someday My Prince Will Come"
+      ],
+      "url": "https://music.apple.com/us/song/947709489",
+      "releases": [
+        {
+          "names": [
+            "Too Damn Hot"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18346",
+      "names": [
+        "Evil Turn"
+      ],
+      "url": "https://music.apple.com/us/song/947709511",
+      "releases": [
+        {
+          "names": [
+            "Too Damn Hot"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Peter Bernstein",
       "targetId": "Peter Bernstein",
-      "trackCount": 2,
+      "trackCount": 9,
       "tracks": [
         "17451",
-        "17456"
+        "17456",
+        "18225",
+        "18226",
+        "18323",
+        "18329",
+        "18331",
+        "18340",
+        "18346"
       ]
     },
     {
@@ -76,9 +228,11 @@
     {
       "name": "Lou Donaldson",
       "targetId": "Lou Donaldson",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "17456"
+        "17456",
+        "18225",
+        "18226"
       ]
     },
     {
@@ -95,6 +249,41 @@
       "trackCount": 1,
       "tracks": [
         "17456"
+      ]
+    },
+    {
+      "name": "Dr. Lonnie Smith",
+      "targetId": "Dr. Lonnie Smith",
+      "trackCount": 7,
+      "tracks": [
+        "18225",
+        "18226",
+        "18323",
+        "18329",
+        "18331",
+        "18340",
+        "18346"
+      ]
+    },
+    {
+      "name": "Ray Mantilla",
+      "targetId": "Ray Mantilla",
+      "trackCount": 2,
+      "tracks": [
+        "18225",
+        "18226"
+      ]
+    },
+    {
+      "name": "Rodney Jones",
+      "targetId": "Rodney Jones",
+      "trackCount": 5,
+      "tracks": [
+        "18323",
+        "18329",
+        "18331",
+        "18340",
+        "18346"
       ]
     }
   ]

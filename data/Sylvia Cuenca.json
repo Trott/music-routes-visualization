@@ -1,6 +1,6 @@
 {
   "source": "Sylvia Cuenca",
-  "trackCount": 8,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "16652",
@@ -327,16 +327,61 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18094",
+      "names": [
+        "Craig Handy Trio - live jazz at Bird & Beckett"
+      ],
+      "url": "https://www.youtube.com/watch?v=oBvjlibUdys",
+      "embedUrl": "https://www.youtube.com/embed/oBvjlibUdys",
+      "releases": [
+        {
+          "names": [
+            "Live at Bird & Beckett, August 31, 2025"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Craig Handy Trio"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18095",
+      "names": [
+        "Craig Handy Quartet - Live @ B&B"
+      ],
+      "url": "https://www.youtube.com/watch?v=Us-h1jMVLu0",
+      "embedUrl": "https://www.youtube.com/embed/Us-h1jMVLu0",
+      "releases": [
+        {
+          "names": [
+            "Live at Bird & Beckett, February 1, 2026"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Craig Handy Quartet"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Matt Clark",
       "targetId": "Matt Clark",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "16652",
-        "16653"
+        "16653",
+        "18095"
       ]
     },
     {
@@ -350,10 +395,11 @@
     {
       "name": "Essiet Okon Essiet",
       "targetId": "Essiet Okon Essiet",
-      "trackCount": 2,
+      "trackCount": 3,
       "tracks": [
         "16652",
-        "16653"
+        "16653",
+        "18094"
       ]
     },
     {
@@ -428,6 +474,23 @@
         "16659",
         "16660",
         "16661"
+      ]
+    },
+    {
+      "name": "Craig Handy",
+      "targetId": "Craig Handy",
+      "trackCount": 2,
+      "tracks": [
+        "18094",
+        "18095"
+      ]
+    },
+    {
+      "name": "Billy Edwards",
+      "targetId": "Billy Edwards",
+      "trackCount": 1,
+      "tracks": [
+        "18095"
       ]
     }
   ]

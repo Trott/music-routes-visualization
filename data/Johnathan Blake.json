@@ -1,6 +1,6 @@
 {
   "source": "Johnathan Blake",
-  "trackCount": 4,
+  "trackCount": 10,
   "tracks": [
     {
       "_id": "17410",
@@ -89,29 +89,162 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18059",
+      "names": [
+        "Epitaph"
+      ],
+      "url": "https://www.charlesmingus.com/epitaph",
+      "releases": [
+        {
+          "names": [
+            "Live at Walt Disney Concert Hall, Los Angeles, May 16, 2007"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Mingus Epitaph Orchestra"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18366",
+      "names": [
+        "Falling in Love"
+      ],
+      "url": "https://music.apple.com/us/song/1090464549",
+      "releases": [
+        {
+          "names": [
+            "In the Beginning, Vol. 1 & 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith Octet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18367",
+      "names": [
+        "Turning Point"
+      ],
+      "url": "https://music.apple.com/us/song/1090465272",
+      "releases": [
+        {
+          "names": [
+            "In the Beginning, Vol. 1 & 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith Octet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18368",
+      "names": [
+        "In the Beginning"
+      ],
+      "url": "https://music.apple.com/us/song/1090465274",
+      "releases": [
+        {
+          "names": [
+            "In the Beginning, Vol. 1 & 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith Octet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18369",
+      "names": [
+        "Call of the Wild"
+      ],
+      "url": "https://music.apple.com/us/song/1090465280",
+      "releases": [
+        {
+          "names": [
+            "In the Beginning, Vol. 1 & 2"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith Octet"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18372",
+      "names": [
+        "World Weeps"
+      ],
+      "url": "https://www.youtube.com/watch?v=R4qMPoMwF_I",
+      "embedUrl": "https://www.youtube.com/embed/R4qMPoMwF_I",
+      "releases": [
+        {
+          "names": [
+            "Breathe"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Jonathan Kreisberg",
       "targetId": "Jonathan Kreisberg",
-      "trackCount": 4,
+      "trackCount": 5,
       "tracks": [
         "17410",
         "17411",
         "17412",
-        "17413"
+        "17413",
+        "18372"
       ]
     },
     {
       "name": "Dr. Lonnie Smith",
       "targetId": "Dr. Lonnie Smith",
-      "trackCount": 4,
+      "trackCount": 9,
       "tracks": [
         "17410",
         "17411",
         "17412",
-        "17413"
+        "17413",
+        "18366",
+        "18367",
+        "18368",
+        "18369",
+        "18372"
       ]
     },
     {
@@ -126,11 +259,15 @@
     {
       "name": "John Ellis",
       "targetId": "John Ellis",
-      "trackCount": 3,
+      "trackCount": 7,
       "tracks": [
         "17410",
         "17411",
-        "17412"
+        "17412",
+        "18366",
+        "18367",
+        "18368",
+        "18369"
       ]
     },
     {
@@ -176,9 +313,13 @@
     {
       "name": "Jason Marshall",
       "targetId": "Jason Marshall",
-      "trackCount": 1,
+      "trackCount": 5,
       "tracks": [
-        "17412"
+        "17412",
+        "18366",
+        "18367",
+        "18368",
+        "18369"
       ]
     },
     {
@@ -211,6 +352,290 @@
       "trackCount": 1,
       "tracks": [
         "17413"
+      ]
+    },
+    {
+      "name": "Craig Handy",
+      "targetId": "Craig Handy",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Sam Burtis",
+      "targetId": "Sam Burtis",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Ku-umba Frank Lacy",
+      "targetId": "Ku-umba Frank Lacy",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Andre Hayward",
+      "targetId": "Andre Hayward",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Conrad Herwig",
+      "targetId": "Conrad Herwig",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Earl McIntyre",
+      "targetId": "Earl McIntyre",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "David Taylor",
+      "targetId": "David Taylor",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Howard Johnson",
+      "targetId": "Howard Johnson",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Kenny Drew Jr.",
+      "targetId": "Kenny Drew Jr.",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "George Colligan",
+      "targetId": "George Colligan",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Boris Kozlov",
+      "targetId": "Boris Kozlov",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Christian McBride",
+      "targetId": "Christian McBride",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Ryan Kisor",
+      "targetId": "Ryan Kisor",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Walter White",
+      "targetId": "Walter White",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Jack Walrath",
+      "targetId": "Jack Walrath",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Dave Ballou",
+      "targetId": "Dave Ballou",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Alex Sipiagin",
+      "targetId": "Alex Sipiagin",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Kenny Rampton",
+      "targetId": "Kenny Rampton",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Michael Rabinowitz",
+      "targetId": "Michael Rabinowitz",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Douglas Yates",
+      "targetId": "Douglas Yates",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Mark Belair",
+      "targetId": "Mark Belair",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "David Nyberg",
+      "targetId": "David Nyberg",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Steve Slagle",
+      "targetId": "Steve Slagle",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Abraham Burton",
+      "targetId": "Abraham Burton",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Kathy Halvorson",
+      "targetId": "Kathy Halvorson",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Wayne Escoffery",
+      "targetId": "Wayne Escoffery",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Ronnie Cuber",
+      "targetId": "Ronnie Cuber",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Lauren Sevian",
+      "targetId": "Lauren Sevian",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Christos Rafalides",
+      "targetId": "Christos Rafalides",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Jack Wilkins",
+      "targetId": "Jack Wilkins",
+      "trackCount": 1,
+      "tracks": [
+        "18059"
+      ]
+    },
+    {
+      "name": "Ed Cherry",
+      "targetId": "Ed Cherry",
+      "trackCount": 4,
+      "tracks": [
+        "18366",
+        "18367",
+        "18368",
+        "18369"
+      ]
+    },
+    {
+      "name": "Andy Gravish",
+      "targetId": "Andy Gravish",
+      "trackCount": 4,
+      "tracks": [
+        "18366",
+        "18367",
+        "18368",
+        "18369"
+      ]
+    },
+    {
+      "name": "Ian Hendrickson-Smith",
+      "targetId": "Ian Hendrickson-Smith",
+      "trackCount": 4,
+      "tracks": [
+        "18366",
+        "18367",
+        "18368",
+        "18369"
+      ]
+    },
+    {
+      "name": "Johnny Rivero",
+      "targetId": "Johnny Rivero",
+      "trackCount": 4,
+      "tracks": [
+        "18366",
+        "18367",
+        "18368",
+        "18369"
       ]
     }
   ]

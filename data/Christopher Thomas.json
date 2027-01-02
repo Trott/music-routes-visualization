@@ -1,6 +1,6 @@
 {
   "source": "Christopher Thomas",
-  "trackCount": 1,
+  "trackCount": 3,
   "tracks": [
     {
       "_id": "17446",
@@ -20,6 +20,49 @@
         {
           "names": [
             "Joshua Redman"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18370",
+      "names": [
+        "Flipside"
+      ],
+      "url": "https://music.apple.com/us/song/1440849889",
+      "releases": [
+        {
+          "names": [
+            "Day Breaks"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Norah Jones"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18371",
+      "names": [
+        "Carry On"
+      ],
+      "url": "https://www.youtube.com/watch?v=XsV2Sprytys",
+      "embedUrl": "https://www.youtube.com/embed/XsV2Sprytys",
+      "releases": [
+        {
+          "names": [
+            "Day Breaks"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Norah Jones"
           ]
         }
       ]
@@ -53,9 +96,45 @@
     {
       "name": "Brian Blade",
       "targetId": "Brian Blade",
+      "trackCount": 3,
+      "tracks": [
+        "17446",
+        "18370",
+        "18371"
+      ]
+    },
+    {
+      "name": "Dr. Lonnie Smith",
+      "targetId": "Dr. Lonnie Smith",
+      "trackCount": 2,
+      "tracks": [
+        "18370",
+        "18371"
+      ]
+    },
+    {
+      "name": "Norah Jones",
+      "targetId": "Norah Jones",
+      "trackCount": 2,
+      "tracks": [
+        "18370",
+        "18371"
+      ]
+    },
+    {
+      "name": "Daniel Sadownick",
+      "targetId": "Daniel Sadownick",
       "trackCount": 1,
       "tracks": [
-        "17446"
+        "18370"
+      ]
+    },
+    {
+      "name": "Jon Cowherd",
+      "targetId": "Jon Cowherd",
+      "trackCount": 1,
+      "tracks": [
+        "18371"
       ]
     }
   ]

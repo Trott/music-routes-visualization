@@ -1,6 +1,6 @@
 {
   "source": "Harold Ousley",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "17209",
@@ -21,15 +21,79 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18123",
+      "names": [
+        "Keep Talkin'"
+      ],
+      "url": "https://music.apple.com/us/song/1497208142",
+      "releases": [
+        {
+          "names": [
+            "Finger Lickin' Good"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18124",
+      "names": [
+        "Lonnie's Blues"
+      ],
+      "url": "https://music.apple.com/us/song/1497208145",
+      "releases": [
+        {
+          "names": [
+            "Finger Lickin' Good"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Dr. Lonnie Smith"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18214",
+      "names": [
+        "Keep Talkin'"
+      ],
+      "releases": [
+        {
+          "names": [
+            "Live in New York"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "The Harlem Art Ensemble"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
     {
       "name": "Blue Mitchell",
       "targetId": "Blue Mitchell",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "17209"
+        "17209",
+        "18123",
+        "18124"
       ]
     },
     {
@@ -78,6 +142,59 @@
       "trackCount": 1,
       "tracks": [
         "17209"
+      ]
+    },
+    {
+      "name": "Dr. Lonnie Smith",
+      "targetId": "Dr. Lonnie Smith",
+      "trackCount": 3,
+      "tracks": [
+        "18123",
+        "18124",
+        "18214"
+      ]
+    },
+    {
+      "name": "Howard Johnson",
+      "targetId": "Howard Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "18123",
+        "18124"
+      ]
+    },
+    {
+      "name": "Al Michelle",
+      "targetId": "Al Michelle",
+      "trackCount": 2,
+      "tracks": [
+        "18123",
+        "18124"
+      ]
+    },
+    {
+      "name": "Charlie Persip",
+      "targetId": "Charlie Persip",
+      "trackCount": 2,
+      "tracks": [
+        "18123",
+        "18124"
+      ]
+    },
+    {
+      "name": "Jimmy Ponder",
+      "targetId": "Jimmy Ponder",
+      "trackCount": 1,
+      "tracks": [
+        "18214"
+      ]
+    },
+    {
+      "name": "Bruno Carr",
+      "targetId": "Bruno Carr",
+      "trackCount": 1,
+      "tracks": [
+        "18214"
       ]
     }
   ]

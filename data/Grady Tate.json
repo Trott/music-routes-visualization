@@ -1,6 +1,6 @@
 {
   "source": "Grady Tate",
-  "trackCount": 15,
+  "trackCount": 17,
   "tracks": [
     {
       "_id": "15506",
@@ -323,6 +323,46 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18208",
+      "names": [
+        "Eric's Gale"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In a Jazz Tradition"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Gale"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18209",
+      "names": [
+        "Bloomdido"
+      ],
+      "releases": [
+        {
+          "names": [
+            "In a Jazz Tradition"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Eric Gale"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -373,7 +413,7 @@
     {
       "name": "Ron Carter",
       "targetId": "Ron Carter",
-      "trackCount": 15,
+      "trackCount": 17,
       "tracks": [
         "15506",
         "15519",
@@ -389,7 +429,9 @@
         "15632",
         "15635",
         "15644",
-        "15645"
+        "15645",
+        "18208",
+        "18209"
       ]
     },
     {
@@ -536,10 +578,12 @@
     {
       "name": "Eric Gale",
       "targetId": "Eric Gale",
-      "trackCount": 2,
+      "trackCount": 4,
       "tracks": [
         "15555",
-        "15630"
+        "15630",
+        "18208",
+        "18209"
       ]
     },
     {
@@ -1411,6 +1455,24 @@
       "trackCount": 1,
       "tracks": [
         "15645"
+      ]
+    },
+    {
+      "name": "Dr. Lonnie Smith",
+      "targetId": "Dr. Lonnie Smith",
+      "trackCount": 2,
+      "tracks": [
+        "18208",
+        "18209"
+      ]
+    },
+    {
+      "name": "Houston Person",
+      "targetId": "Houston Person",
+      "trackCount": 2,
+      "tracks": [
+        "18208",
+        "18209"
       ]
     }
   ]
