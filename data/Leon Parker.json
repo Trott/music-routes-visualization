@@ -1,6 +1,6 @@
 {
   "source": "Leon Parker",
-  "trackCount": 1,
+  "trackCount": 4,
   "tracks": [
     {
       "_id": "17425",
@@ -23,6 +23,72 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18390",
+      "names": [
+        "Bemsha Swing"
+      ],
+      "url": "https://sunnysiderecords.bandcamp.com/track/bemsha-swing-4",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3764126683/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Foundations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Leon Parker Trio 93"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18391",
+      "names": [
+        "Brad Original"
+      ],
+      "url": "https://sunnysiderecords.bandcamp.com/track/brad-original",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2949050255/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Foundations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Leon Parker Trio 93"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18392",
+      "names": [
+        "Straight, No Head"
+      ],
+      "url": "https://sunnysiderecords.bandcamp.com/track/straight-no-head",
+      "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3783789083/size=large/tracklist=false/artwork=small/",
+      "releases": [
+        {
+          "names": [
+            "Foundations"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Leon Parker Trio 93"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -37,9 +103,12 @@
     {
       "name": "Brad Mehldau",
       "targetId": "Brad Mehldau",
-      "trackCount": 1,
+      "trackCount": 4,
       "tracks": [
-        "17425"
+        "17425",
+        "18390",
+        "18391",
+        "18392"
       ]
     },
     {
@@ -56,6 +125,16 @@
       "trackCount": 1,
       "tracks": [
         "17425"
+      ]
+    },
+    {
+      "name": "Ugonna Okegwo",
+      "targetId": "Ugonna Okegwo",
+      "trackCount": 3,
+      "tracks": [
+        "18390",
+        "18391",
+        "18392"
       ]
     }
   ]

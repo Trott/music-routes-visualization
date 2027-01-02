@@ -1,6 +1,6 @@
 {
   "source": "Bill Frisell",
-  "trackCount": 36,
+  "trackCount": 38,
   "tracks": [
     {
       "_id": "4221",
@@ -853,6 +853,50 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "18411",
+      "names": [
+        "Quase Choro"
+      ],
+      "url": "https://www.youtube.com/watch?v=CQr55FlC1ac&t=1113s",
+      "embedUrl": "https://www.youtube.com/embed/CQr55FlC1ac?start=1113",
+      "releases": [
+        {
+          "names": [
+            "Vinicius"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vinícius Cantuária"
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "18412",
+      "names": [
+        "Nova de Sete"
+      ],
+      "url": "https://www.youtube.com/watch?v=CQr55FlC1ac&t=1913s",
+      "embedUrl": "https://www.youtube.com/embed/CQr55FlC1ac?start=1913",
+      "releases": [
+        {
+          "names": [
+            "Vinicius"
+          ]
+        }
+      ],
+      "artists": [
+        {
+          "names": [
+            "Vinícius Cantuária"
+          ]
+        }
+      ]
     }
   ],
   "targets": [
@@ -1213,9 +1257,11 @@
     {
       "name": "Brad Mehldau",
       "targetId": "Brad Mehldau",
-      "trackCount": 1,
+      "trackCount": 3,
       "tracks": [
-        "14744"
+        "14744",
+        "18411",
+        "18412"
       ]
     },
     {
@@ -1280,6 +1326,24 @@
       "trackCount": 1,
       "tracks": [
         "17568"
+      ]
+    },
+    {
+      "name": "Vinícius Cantuária",
+      "targetId": "Vinícius Cantuária",
+      "trackCount": 2,
+      "tracks": [
+        "18411",
+        "18412"
+      ]
+    },
+    {
+      "name": "Marc Johnson",
+      "targetId": "Marc Johnson",
+      "trackCount": 2,
+      "tracks": [
+        "18411",
+        "18412"
       ]
     }
   ]
